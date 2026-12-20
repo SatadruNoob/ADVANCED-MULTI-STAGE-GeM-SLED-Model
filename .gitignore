@@ -1,0 +1,15 @@
+.venv/
+.venv_broken_copied/
+__pycache__/
+*.py[cod]
+.tmp/
+debug_artifacts/
+*.log
+data/*.log
+data/*.csv
+data/*.json
+data/*.xlsx
+data/tenders/
+data/exact_search_test/
+PQ_TQ_Credentials.xlsx
+
