@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:25",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261",
+  "gate": "Gate 2 Keywords",
+  "verdict": "CLEAR",
+  "evidence": [],
+  "excluded_evidence": [],
+  "scan_coverage": [
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 7,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_specification_battery_2026-12-17-15-07-21_01eb70084b23298c6105e66eafc27089.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "No true-positive restricted keyword found",
+  "summary": {
+    "files_found": 2,
+    "files_read": 2,
+    "pages_read": 8,
+    "true_positive_hits": 0,
+    "excluded_hits": 0
+  }
+}

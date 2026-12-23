@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:36",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876",
+  "tender_file": "GEM_2026_B_8407876_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 31-12-2026 17:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 01-01-2027 17:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Education \u0001वभाग का नाम/Department Name Department Of Higher Education",
+        "value": "31-12-2026 17:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 01-01-2027 17:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Education \u0001वभाग का नाम/Department Name Department Of Higher Education संगठन का नाम/Organisation Name National Institute Of Technology (nit)",
+        "value": "01-01-2027 17:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 3,
+        "quote": "indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 7. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 8. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 9,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 9 / 11"
+      }
+    ],
+    "estimated_value": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 2,
+        "quote": "अनुमािनत \u0001बड मूXय / Estimated Bid Value 151040 मूXयांकन प[ित/Evaluation Method Total value wise evaluation \u0001बड \u0001ववरण/Bid Details ईएमड\u0013 \u0001ववरण/EMD Detail आवQयकता/Required No ईपीबीजी \u0001ववरण /ePBG Detail 2 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 3,
+        "quote": "8. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc. This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of quoted prices which would be determined by the buyer based on its own assessment of reasonableness and based on competitive prices received in Bid / RA process. 9. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 40% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of cumulative order quantity in any one financial year) to be submitted along with bid in support of quantity supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having highest bid value should meet this criterion."
+      }
+    ],
+    "emd": [],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. 5 / 11"
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 1,
+        "quote": "MSE Relaxation for Years Of Experience and Turnover Yes | Complete 'टाट%अप के िलए अनुभव के वष. और टन%ओवर से छूट :दान क\u0010 गई है / Startup Relaxation for Years Of Experience and Turnover Yes | Complete \u0001बड सं<या/Bid Number: GEM/2026/B/8407876 =दनांक /Dated: 17-12-2026 \u0001बड द'तावेज़ / Bid Document 1 / 11"
+      },
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 10,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 14. In a category based bid, adding additional items, through buyer added, additional scope of work/ additional terms and conditions/or any other document. If buyer needs more items along with the main item, the same must be added through bunching category based items or by bunching custom catalogues or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope of Work. Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of this bid, they can raise their representation against the same by using the Representation window provided in"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 10 व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) \u0001पछले 3 \u0001व,ीय वष. का \u0001बडर का /यूनतम औसत वा\u0001ष%क \u0001व,ीय टन%ओवर/Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 0.75 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष. का)/OEM Average Turnover (Last 3 Years)",
+        "value": "10"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) \u0001पछले 3 \u0001व,ीय वष. का \u0001बडर का /यूनतम औसत वा\u0001ष%क \u0001व,ीय टन%ओवर/Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 0.75 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष. का)/OEM Average Turnover (Last 3 Years) 6 Lakh (s) उ/ह\u0013ं/समान सेवा के िलए अपे78त \u0001वगत अनुभव के"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 3,
+      "quote": "आवQयकता/Required No बोली \u0001वभाजन लागू नह\u0013ं =कया गया/Bid splitting not applied. 1. If the bidder is a Micro or Small Enterprise as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Experience Criteria\" as defined above subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 2. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Bidder Turnover\" as defined above subject to meeting of quality and technical specifications. If the bidder itself is MSE OEM of the offered products, it would be relaxed from the \"OEM Average Turnover\" criteria also subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Turnover, shall upload the supporting documents to prove his eligibility for Relaxation. 3. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of \"Experience Criteria\" as defined above subject to their meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 4. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria o"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 4,
+      "quote": "i. If number of technically qualified bidders are only 2 or 3. ii. If Buyer has chosen to split the bid amongst N sellers, and H1 bid is coming within N. iii. In case Primary product of only one OEM is left in contention for participation in RA on elimination of H-1. iv. If L-1 is non-MSE and H-1 is eligible MSE and H-1 price is coming within price band of 15% of Non-MSE L-1 v. If L-1 is non-MII and H-1 is eligible MII and H-1 price is coming within price band of 20% of Non-MII L-1 Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 10 pieces ) तकनीक\u0010 \u0001विश\u0001Zयाँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001Z के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001Z का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूXय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 150 Container Material F(Fibre Reinforced Plastics) परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Gujre Amey 575025,NATIONAL INSTITUTE OF TECHNOLOGY KARNATAKA SURATHKAL SRINIVASANAGAR 10 30 Buyback Detail Item Name UPS Batteries Item Description UPS Batteries Serial No. MY1812101 Model 3DS TMP Brand Prime Year of Manufacturing 2018 Purchase On 2018-12-24 Age Size Rating Quantity 10 4 / 11"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 9,
+      "quote": "20. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 21. Financial Criteria NET WORTH: Net Worth of the OEM should be positive as per the last audited financial statement. 22. Turnover OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. In case of bunch bids, the OEM of CATEGORY RELATED TO primary product having highest bid value should meet this criterion. 23. Warranty Successful bidder will have to ensure that adequate number of dedicated technical service personals / engineers are designated / deployed for attending to the Service Request in a time bound manner and for ensuring Timely Servicing / recti"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 4,
+      "quote": "i. If number of technically qualified bidders are only 2 or 3. ii. If Buyer has chosen to split the bid amongst N sellers, and H1 bid is coming within N. iii. In case Primary product of only one OEM is left in contention for participation in RA on elimination of H-1. iv. If L-1 is non-MSE and H-1 is eligible MSE and H-1 price is coming within price band of 15% of Non-MSE L-1 v. If L-1 is non-MII and H-1 is eligible MII and H-1 price is coming within price band of 20% of Non-MII L-1 Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 10 pieces ) तकनीक\u0010 \u0001विश\u0001Zयाँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001Z के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001Z का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूXय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 150 Container Material F(Fibre Reinforced Plastics) परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Gujre Amey 575025,NATIONAL INSTITUTE OF TECHNOLOGY KARNATAKA SURATHKAL SRINIVASANAGAR 10 30 Buyback Detail Item Name UPS Batteries Item Description UPS Batteries Serial No. MY1812101 Model 3DS TMP Brand Prime Year of Manufacturing 2018 Purchase On 2018-12-24 Age Size Rating Quantity 10 4 / 11"
+    }
+  ],
+  "buyback": [
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 4,
+      "quote": "i. If number of technically qualified bidders are only 2 or 3. ii. If Buyer has chosen to split the bid amongst N sellers, and H1 bid is coming within N. iii. In case Primary product of only one OEM is left in contention for participation in RA on elimination of H-1. iv. If L-1 is non-MSE and H-1 is eligible MSE and H-1 price is coming within price band of 15% of Non-MSE L-1 v. If L-1 is non-MII and H-1 is eligible MII and H-1 price is coming within price band of 20% of Non-MII L-1 Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 10 pieces ) तकनीक\u0010 \u0001विश\u0001Zयाँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001Z के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001Z का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूXय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 150 Container Material F(Fibre Reinforced Plastics) परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=ट_ग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Gujre Amey 575025,NATIONAL INSTITUTE OF TECHNOLOGY KARNATAKA SURATHKAL SRINIVASANAGAR 10 30 Buyback Detail Item Name UPS Batteries Item Description UPS Batteries Serial No. MY1812101 Model 3DS TMP Brand Prime Year of Manufacturing 2018 Purchase On 2018-12-24 Age Size Rating Quantity 10 4 / 11"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 5,
+      "quote": "Unit Nos Remark Uploaded Image View Uploaded Image अ'वीकरण/Disclaimer The vendor will be responsible for the un-installation of Buyback items. Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, instruction manual requirements shall conform to the IS 13369 standard. Fेता Jारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शतb/Buyer Added Bid Specific Terms and Conditions 1. Generic Documents required for payments: Document Name Submitted by Source Contract copy Buyer System Generated Invoice / GST Invoice (as applicable) Seller Upload By Seller on GeM Delivery Challan / Proof of Delivery/PRC Consignee System Generated on GeM CRAC for product or SDAC for services as generated Consignee System Generated on GeM Excise/Customs Duty Documents (if applicable) - In case of imports or excisable goods. Seller Seller Confirmation of receipt of Security Deposit if required as per contract Buyer Buyer Price Variation related documents (If PVC is applicable) Seller Seller Statutory Variation related documents (If SVC is applicable) Seller Seller Bill cum sanction Document (only for PFMS) DDO/Buyer/PA O System Generated Claim document (RPR 49) & Bill cum Sanction document (RPR 100) (Only for PF"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 6,
+      "quote": "3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing Commissioning of Goods and Training of operators and providing Statutory Clearances required (if any) 4. Generic Actual delivery (and Installation & Commissioning (if covered in scope of supply)) is to be done at following address Dr. Sachin S Nadh Health Care Centre National Institute of Technology Karnataka (NITK), Surathkal P. O. Srinivasnagar, Mangaluru - 575 025 Karnataka, India Email- hcc@nitk.edu.in, sachinsnadh@nitk.edu.in, Ph- 08242473070 / 3092 . 5. Warranty Warranty period of the supplied products shall be as given in specifications from the date of final acceptance of goods or after completion of installation, commissioning & testing of goods (if included in the scope of supply), at consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during the guarantee period. Seller should have well established Installation, Commissioning, Training, Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of Service Centres near consignee destinations are to be uploaded along with the bid. 6. Warranty Timely Servicing / rectification of defects during warranty period: After having been notified of the defects / service requirement during warranty period, Seller has to complete the r"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 7,
+      "quote": "9. Buyback for Non PFMS / Non GPA Buyback for Non PFMS/Non GPA: 1. GST will apply on the value of buyback and separate invoice is to be prepared by Government buyer/Consignee for buyback items offline outside the GeM system. Vendor should work out input credit for that GST applicable on the buy back while quoting the product/services. 2. Input GST Credit consideration by seller- seller shall offer the prices in the bid by the total amount of new goods including GST- total amount of old goods quoted by the firm excluding GST. This is because GST charged by buyer on buy-back value will be available for full ITC (input tax credit) on the hands of bidder. Therefore, for the purpose of quoting in the bid and evaluation, value as quoted by the bidder (excluding any GST on buy back) as indicated in column G below will be considered. Illustrative examples for bidders are as under for understanding of the seller. Excel sheet for explanation to Buyback ATC S . n o Cost of Fresh Good (A) %age of GST on Fresh Good as considered by seller at the time of quote (B). GST Amount on Fresh Good (C) Cost of Buyba ck item (D) %age of GST on Buyback items (E) as fixed by buyer in the bid GST Amount on Buyback item (F) as applicable at the time of invoice by buyer Quote of the Bidder (G= {A+C- D}) 1 100 28 28 20 8 1.6 108 2 100 9 9 20 8 1.6 89 3 110 10 11 24 8 1.92 97 Seller after the award of the GeM contract, will indicate all column A to G which will not alter their quoted price indicated in Col"
+    }
+  ],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 4,
+      "quote": "Serial No. MY1812101 Model 3DS TMP Brand Prime Year of Manufacturing",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 4,
+      "quote": "Model 3DS TMP Brand Prime Year of Manufacturing 2018 Purchase On",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 7,
+      "quote": "2. Item Description 3. Serial Number 4. Model 5. Brand 6. Year of manufacturing 7. Purchased on 8. Age",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 7,
+      "quote": "3. Serial Number 4. Model 5. Brand 6. Year of manufacturing 7. Purchased on 8. Age 9. Size, Rating, Designation",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 9,
+      "quote": "20. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 21. Financial Criteria NET WORTH: Net Worth of the OEM should be positive as per the last audited financial statement.",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "page": 9,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 11,
+  "ocr_pages": 0,
+  "notes": []
+}

@@ -1,0 +1,260 @@
+{
+  "GEM/2026/B/8122155": {
+    "state": "ERROR",
+    "message": "Deep Dive run failed: Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\chromium\\chromium-1243\\chrome-win64\\chrome.exe\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550",
+    "updated": "2026-10-18 00:18:27"
+  },
+  "GEM/2026/B/8138702": {
+    "state": "ERROR",
+    "message": "Deep Dive run failed: Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\chromium\\chromium-1243\\chrome-win64\\chrome.exe\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550",
+    "updated": "2026-10-18 00:18:27"
+  },
+  "GEM/2026/B/8162365": {
+    "state": "ERROR",
+    "message": "Deep Dive run failed: Error: BrowserType.launch: Executable doesn't exist at C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\chromium\\chromium-1243\\chrome-win64\\chrome.exe\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550",
+    "updated": "2026-10-18 00:18:27"
+  },
+  "GEM/2026/B/8073706": {
+    "state": "DOWNLOADED",
+    "message": "",
+    "updated": "2026-10-18 00:27:12",
+    "started": "2026-10-18 00:27:05",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8073706",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8073706\\GEM_2026_B_8073706_TenderDoc.pdf"
+  },
+  "GEM/2026/B/8141623": {
+    "state": "DOWNLOADED",
+    "message": "",
+    "updated": "2026-10-18 00:27:23",
+    "started": "2026-10-18 00:27:15",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8141623",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8141623\\GEM_2026_B_8141623_TenderDoc.pdf"
+  },
+  "GEM/2026/B/8302553": {
+    "state": "DOWNLOADED",
+    "message": "",
+    "updated": "2026-11-22 21:34:07",
+    "started": "2026-11-22 21:33:54",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\GEM_2026_B_8302553_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 58,
+      "ocr_pages": 0,
+      "links_found": 10,
+      "links_downloaded": 7,
+      "links_skipped_by_rule": 3,
+      "links_failed": 0,
+      "flags": 3
+    }
+  },
+  "GEM/2026/B/8273681": {
+    "state": "DOWNLOADED",
+    "message": "Gate 2: restricted keyword found; review evidence",
+    "updated": "2026-12-24 00:18:45",
+    "started": "2026-12-24 00:17:52",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\GEM_2026_B_8273681_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 67,
+      "ocr_pages": 0,
+      "links_found": 5,
+      "links_downloaded": 3,
+      "links_skipped_by_rule": 2,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\brand_gate.json",
+    "brand_verdict": "ALTERNATIVES ALLOWED",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\keyword_gate.json",
+    "keyword_verdict": "BLOCKED"
+  },
+  "GEM/2026/B/8302747": {
+    "state": "DOWNLOADED",
+    "message": "corrigendum check: ERROR TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#other-details-10199097\").locator(\"span[onclick*=\\\"view_representation_mod Gate 1: brand review needed",
+    "updated": "2026-12-24 00:19:32",
+    "started": "2026-12-24 00:18:48",
+    "corrigendum": "UNKNOWN",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\GEM_2026_B_8302747_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 60,
+      "ocr_pages": 0,
+      "links_found": 8,
+      "links_downloaded": 3,
+      "links_skipped_by_rule": 5,
+      "links_failed": 0,
+      "flags": 1
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\brand_gate.json",
+    "brand_verdict": "UNSURE",
+    "keyword_gate": "",
+    "keyword_verdict": ""
+  },
+  "GEM/2026/B/8363413": {
+    "state": "DOWNLOADED",
+    "message": "",
+    "updated": "2026-12-24 00:20:02",
+    "started": "2026-12-24 00:19:35",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8363413",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8363413\\GEM_2026_B_8363413_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 6,
+      "ocr_pages": 0,
+      "links_found": 3,
+      "links_downloaded": 0,
+      "links_skipped_by_rule": 3,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8363413\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8363413\\brand_gate.json",
+    "brand_verdict": "PASS",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8363413\\keyword_gate.json",
+    "keyword_verdict": "CLEAR"
+  },
+  "GEM/2026/B/8373874": {
+    "state": "DOWNLOADED",
+    "message": "Gate 2: restricted keyword found; review evidence",
+    "updated": "2026-12-24 00:20:13",
+    "started": "2026-12-24 00:20:05",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874\\GEM_2026_B_8373874_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 12,
+      "ocr_pages": 0,
+      "links_found": 5,
+      "links_downloaded": 2,
+      "links_skipped_by_rule": 3,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874\\brand_gate.json",
+    "brand_verdict": "PASS",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874\\keyword_gate.json",
+    "keyword_verdict": "BLOCKED"
+  },
+  "GEM/2026/B/8407261": {
+    "state": "DOWNLOADED",
+    "message": "",
+    "updated": "2026-12-24 00:20:25",
+    "started": "2026-12-24 00:20:16",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261\\GEM_2026_B_8407261_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 8,
+      "ocr_pages": 1,
+      "links_found": 3,
+      "links_downloaded": 1,
+      "links_skipped_by_rule": 2,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261\\brand_gate.json",
+    "brand_verdict": "PASS",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261\\keyword_gate.json",
+    "keyword_verdict": "CLEAR"
+  },
+  "GEM/2026/B/8407876": {
+    "state": "DOWNLOADED",
+    "message": "1 linked document(s) failed; check tender folder Gate 1: brand review needed",
+    "updated": "2026-12-24 00:20:36",
+    "started": "2026-12-24 00:20:28",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876\\GEM_2026_B_8407876_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 12,
+      "ocr_pages": 0,
+      "links_found": 4,
+      "links_downloaded": 1,
+      "links_skipped_by_rule": 2,
+      "links_failed": 1,
+      "flags": 1
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876\\brand_gate.json",
+    "brand_verdict": "UNSURE",
+    "keyword_gate": "",
+    "keyword_verdict": ""
+  },
+  "GEM/2026/B/8410353": {
+    "state": "DOWNLOADED",
+    "message": "1 linked document(s) failed; check tender folder Gate 2: restricted keyword found; review evidence",
+    "updated": "2026-12-24 00:20:47",
+    "started": "2026-12-24 00:20:39",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353\\GEM_2026_B_8410353_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 13,
+      "ocr_pages": 0,
+      "links_found": 4,
+      "links_downloaded": 1,
+      "links_skipped_by_rule": 2,
+      "links_failed": 1,
+      "flags": 1
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353\\brand_gate.json",
+    "brand_verdict": "PASS",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353\\keyword_gate.json",
+    "keyword_verdict": "BLOCKED"
+  },
+  "GEM/2026/B/8417909": {
+    "state": "DOWNLOADED",
+    "message": "Gate 2: restricted keyword found; review evidence",
+    "updated": "2026-12-24 00:20:56",
+    "started": "2026-12-24 00:20:50",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909\\GEM_2026_B_8417909_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 6,
+      "ocr_pages": 0,
+      "links_found": 2,
+      "links_downloaded": 0,
+      "links_skipped_by_rule": 2,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909\\brand_gate.json",
+    "brand_verdict": "PASS",
+    "keyword_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909\\keyword_gate.json",
+    "keyword_verdict": "BLOCKED"
+  },
+  "GEM/2026/B/8424872": {
+    "state": "DOWNLOADED",
+    "message": "Gate 1: brand review needed",
+    "updated": "2026-12-24 00:21:16",
+    "started": "2026-12-24 00:20:59",
+    "corrigendum": "NONE",
+    "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872",
+    "tender_doc": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872\\GEM_2026_B_8424872_TenderDoc.pdf",
+    "document_summary": {
+      "pages": 11,
+      "ocr_pages": 3,
+      "links_found": 5,
+      "links_downloaded": 1,
+      "links_skipped_by_rule": 4,
+      "links_failed": 0,
+      "flags": 0
+    },
+    "tender_card": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872\\tender_card.json",
+    "brand_gate": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872\\brand_gate.json",
+    "brand_verdict": "UNSURE",
+    "keyword_gate": "",
+    "keyword_verdict": ""
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:18:45",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+  "tender_file": "GEM_2026_B_8273681_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 28-12-2026 11:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 29-12-2026 11:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 120 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Finance \u0001वभाग का नाम/Department Name Department Of Economic Affairs",
+        "value": "28-12-2026 11:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 29-12-2026 11:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 120 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Finance \u0001वभाग का नाम/Department Name Department Of Economic Affairs संगठन का नाम/Organisation Name Security Printing And Minting Corporation Of India Limited",
+        "value": "29-12-2026 11:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 7,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be determined and redressed by the concerned Buyer Organisation only. 8. Seeking experience from specific organization / department / institute only or from foreign / export experience. 9. Creating bid for items from incorrect categories."
+      }
+    ],
+    "estimated_value": [],
+    "emd": [],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 4. Buyback for Non PFMS / Non GPA"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 4. Buyback for Non PFMS / Non GPA Buyback for Non PFMS/Non GPA:"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 4. Buyback for Non PFMS / Non GPA Buyback for Non PFMS/Non GPA: 1. GST will apply on the value of buyback and separate invoice is to be prepared by Government"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 4. Buyback for Non PFMS / Non GPA Buyback for Non PFMS/Non GPA: 1. GST will apply on the value of buyback and separate invoice is to be prepared by Government buyer/Consignee for buyback items offline outside the GeM system. Vendor should work out input credit"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 4,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. 2. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 3. Scope of Supply Scope of supply (Bid price to include all cost components) : Supply Installation Testing and Commissioning of Goods 4. Buyback for Non PFMS / Non GPA Buyback for Non PFMS/Non GPA: 1. GST will apply on the value of buyback and separate invoice is to be prepared by Government buyer/Consignee for buyback items offline outside the GeM system. Vendor should work out input credit for that GST applicable on the buy back while quoting the product/services."
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 1,
+        "quote": "क\u0010 गई है/MSE Relaxation for Years of Experience and Turnover No 'टाट%अप के िलए अनुभव के वष8 और टन%ओवर से छूट 5दान क\u0010 गई है /Startup Relaxation for Years of Experience and Turnover No \u0001व=ेता से मांगे गए द'तावेज़/Document required from seller Certificate (Requested in ATC) *In case any bidder is seeking exemption from Experience / Turnover Criteria, the supporting documents to prove his"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सू\\म और लघु उ_म मूल उपकरण िनमा%ताओं/सेवा 5दाता को खर\u0013द म* 5ाथिमकता, य@द उनका मूTय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सू\\म और लघु उ_म मूल उपकरण िनमा%ता/सेवा 5दाता को खर\u0013द म* 5ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम 5ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सू\\म और लघु उ_म मूल उपकरण िनमा%ताओं/सेवा 5दाता को खर\u0013द म* 5ाथिमकता, य@द उनका मूTय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सू\\म और लघु उ_म मूल उपकरण िनमा%ता/सेवा 5दाता को खर\u0013द म* 5ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम 5ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference 25"
+      },
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 7,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 14. In a category based bid, adding additional items, through buyer added, additional scope of work/ additional terms and conditions/or any other document. If buyer needs more items along with the main item, the same must be added through bunching category based items or by bunching custom catalogues or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope of Work. Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of this bid, they can raise their representation against the same by using the Representation window provided in"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 1 व'तु (ेणी /Item Category 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification, Lead Acid Traction Batteries (V2) Conforming To IS 5154 (Part 1 and 2), 7 Watt White-LED Based Solar",
+        "value": "1"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification, Lead Acid Traction Batteries (V2) Conforming To IS 5154 (Part 1 and 2), 7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification अिधसूचना के िलए चयिनत 5ासंिगक (े-णयाँ / Relevant"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 4,
+      "quote": "48V 550AH Traction Battery On Buyback Basis ( 1 pieces ) तकनीक\u0010 \u0001विश\u0001Vयाँ /Technical Specifications =ेता \u0001विश\u0001V द'तावेज़ /Buyer Specification Document Download परे\u0001षती/0रपो@टcग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity =.सं./S.N o. परे\u0001षती/0रपो@टcग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity @डलीवर\u0013 के @दन/Delivery Days 1 Sidda Tarun Kumar 500063,Security Printing Press(SPP) Mint Compound, Saifabad Hyderabad , Telangana 1 30 =ेता Kारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शतf/Buyer Added Bid Specific Terms and Conditions 1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery "
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 6,
+      "quote": "The bidder has to submit the documents as per following Checklist with authorized seal and signatory of th e firm:- Sl. No Description 1 Compliance to Technical Specifications/ Scope of work 2 The bidder must submit the following undertakings: i) The bidder should not be suspended / banned by any Ministry / Deptt. of Gover nment of India or by any State Govt. / PSU Undertaking / declaration certiﬁcate f or the same must be submitted along with the bid to this effect. ii) That \"the information given in the documents are correct and the bidder is aw are that in case any information provided is found to be false at a later stage, SP P reserves the right to reject/disqualify the bidder at any stage of the tendering p rocess without assigning any reason\". iii) That \"we agree to withdraw all the deviations, if any, unconditionally and ac cept the terms and conditions of the tender document including the technical s pecifications\". 3 Acceptance of all the terms and conditions of the bid document with authorized seal and signature of the firm. The following documents to be submitted in Technical Bid: a. The bidder should furnish the firm's name, full postal address (works and office), Phone number and Fax number, name of the authorized contact person and email address for manufacturer, agent (if appl icable). b. The bidder firm shall submit GST certificate, bank account details and cancelled bank cheque (photo copy). c. GST % and HSN code for the tendered material. II. “Anti-Bribery "
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 7,
+      "quote": "अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :- 1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted within 5 days of bid opening) in physica"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 4,
+      "quote": "48V 550AH Traction Battery On Buyback Basis ( 1 pieces ) तकनीक\u0010 \u0001विश\u0001Vयाँ /Technical Specifications =ेता \u0001विश\u0001V द'तावेज़ /Buyer Specification Document Download परे\u0001षती/0रपो@टcग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity =.सं./S.N o. परे\u0001षती/0रपो@टcग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity @डलीवर\u0013 के @दन/Delivery Days 1 Sidda Tarun Kumar 500063,Security Printing Press(SPP) Mint Compound, Saifabad Hyderabad , Telangana 1 30 =ेता Kारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शतf/Buyer Added Bid Specific Terms and Conditions 1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery "
+    }
+  ],
+  "buyback": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 1,
+      "quote": "\u0001बड \u0001ववरण/Bid Details \u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 28-12-2026 11:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 29-12-2026 11:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 120 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Finance \u0001वभाग का नाम/Department Name Department Of Economic Affairs संगठन का नाम/Organisation Name Security Printing And Minting Corporation Of India Limited (spmcil) काया%लय का नाम/Office Name 3rd Floor Tower G World Trade Centre Nauroji Nagar िशकायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :ram.sahai@gov.in Buyer Email id: buyer78.spmcils.ts@gembuyer.in कुल मा ा/Total Quantity 1 व'तु (ेणी /Item Category 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification, Lead Acid Traction Batteries (V2) Conforming To IS 5154 (Part 1 and 2), 7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification अिधसूचना के िलए चयिनत 5ासंिगक (े-णयाँ / Relevant Categories selected for notification Lead Acid Traction Batteries (V2) Conforming To IS 5154 (Part 1 and 2) एमएसएमई के िलए अनुभव के वष8 और टन%ओवर से छूट 5दान क\u0010 गई है/MSE Relaxation for Years of Experience and Turnover No 'टाट%अप के िलए अनुभव के वष8 और टन%ओवर से छूट 5दान क\u0010 गई है "
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 4,
+      "quote": "48V 550AH Traction Battery On Buyback Basis ( 1 pieces ) तकनीक\u0010 \u0001विश\u0001Vयाँ /Technical Specifications =ेता \u0001विश\u0001V द'तावेज़ /Buyer Specification Document Download परे\u0001षती/0रपो@टcग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity =.सं./S.N o. परे\u0001षती/0रपो@टcग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity @डलीवर\u0013 के @दन/Delivery Days 1 Sidda Tarun Kumar 500063,Security Printing Press(SPP) Mint Compound, Saifabad Hyderabad , Telangana 1 30 =ेता Kारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शतf/Buyer Added Bid Specific Terms and Conditions 1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery "
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 5,
+      "quote": "(excluding any GST on buy back) as indicated in column G below will be considered. Illustrative examples for bidders are as under for understanding of the seller. Excel sheet for explanation to Buyback ATC S . n o Cost of Fresh Good (A) %age of GST on Fresh Good as considered by seller at the time of quote (B). GST Amount on Fresh Good (C) Cost of Buyba ck item (D) %age of GST on Buyback items (E) as fixed by buyer in the bid GST Amount on Buyback item (F) as applicable at the time of invoice by buyer Quote of the Bidder (G= {A+C- D}) 1 100 28 28 20 8 1.6 108 2 100 9 9 20 8 1.6 89 3 110 10 11 24 8 1.92 97 Seller after the award of the GeM contract, will indicate all column A to G which will not alter their quoted price indicated in Colum-G 3. Successful lowest bidder has to provide detailed cost break up of tendered items as well as buy back items separately after award of contract through email to the government buyer/consignee. 4. The seller of new item /service provider shall deposit the cost of invoiced buy back item with GST to the buyer for allowing seller to lift up the material from the buyer/consignee premise. 5. Transportation of buy back items from buyer premises shall be arranged by the seller itself without any extra cost. 6. Government Buyer organisation /consignee will issue invoice of buy back items to the seller at the cost of buyback to be indicated to the buyer by the seller offline after receipt of order. This in no case will modify the bid in any manner. "
+    }
+  ],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 3,
+      "quote": "by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 3,
+      "quote": "quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted. 2. Reverse Auction would be conducted amongst all the technically qualified bidders except the Highest quoting bidder. The technically qualified Highest Quoting bidder will not be allowed to participate in RA. However, H-1 will also be allowed to participate in RA in following cases:",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 5,
+      "quote": "2. Item Description 3. Serial Number 4. Model 5. Brand 6. Year of manufacturing 7. Purchased on 8. Age",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 5,
+      "quote": "3. Serial Number 4. Model 5. Brand 6. Year of manufacturing 7. Purchased on 8. Age 9. Size, Rating, Designation",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 6,
+      "quote": "The following documents to be submitted in Technical Bid: a. The bidder should furnish the firm's name, full postal address (works and office), Phone number and Fax number, name of the authorized contact person and email address for manufacturer, agent (if appl icable). b. The bidder firm shall submit GST certificate, bank account details and cancelled bank cheque (photo copy). c. GST % and HSN code for the tendered material.",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 7,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 8,
+  "ocr_pages": 0,
+  "notes": []
+}

@@ -1,0 +1,92 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+  "processed": "2026-12-24 00:18:41",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 8,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "role": "Linked",
+      "status": "READ",
+      "pages": 1,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "Linked_2_GIT.pdf",
+      "role": "Linked",
+      "status": "READ",
+      "pages": 36,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "Linked_3_GCC.pdf",
+      "role": "Linked",
+      "status": "READ",
+      "pages": 22,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 3,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 4,
+      "text": "Download",
+      "href": "https://mkp.gem.gov.in/catalog_data/catalog_support_document/buyer_documents/16646998/54/78/703/CatalogAttrs/SpecificationDocument/2026/11/13/specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "bytes": 70842
+    },
+    {
+      "page": 6,
+      "text": "https://www.spmcil.com/spmcil/UploadDocument/GIT.pdf",
+      "href": "https://www.spmcil.com/spmcil/UploadDocument/GIT.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\Linked_2_GIT.pdf",
+      "bytes": 514793
+    },
+    {
+      "page": 6,
+      "text": "https://www.spmcil.com/spmcil/UploadDocument/GCC.pdf",
+      "href": "https://www.spmcil.com/spmcil/UploadDocument/GCC.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\Linked_3_GCC.pdf",
+      "bytes": 447922
+    },
+    {
+      "page": 8,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261127",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [],
+  "summary": {
+    "pages": 67,
+    "ocr_pages": 0,
+    "links_found": 5,
+    "links_downloaded": 3,
+    "links_skipped_by_rule": 2,
+    "links_failed": 0,
+    "flags": 0
+  }
+}

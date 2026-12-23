@@ -1,0 +1,85 @@
+
+===== PAGE 1 (ocr) =====
+Additional Terms and Condition
+
+. Product Quality and Authenticity
+The batteries offered and supplied shall be brand-new, genuine,
+unused and original products manufactured by an established OEM.
+Unbranded, generic, counterfeit, refurbished, reconditioned or used
+batteries shall not be accepted.
+. Brand and OEM Identification
+The bidder shall clearly mention the OEM name, brand name, model
+number and technical details of the offered battery in the technical bid.
+Each battery must bear permanent and legible brand/OEM
+identification and a unique serial number for product traceability.
+. Technical Compliance
+The offered batteries must conform to the following specifications:
+Type: Lead Acid Tubular Battery.
+Nominal Voltage: 12 V
+Rated capacity: 150 Ah at the specified discharge rate.
+Construction: Tubular Positive Plate, Monobloc.
+Application: Inverter
+Standard: IS 13369:2024
+. Technical Documents
+The bidder shall submit the following documents along with the
+technical bid:
+OEM product catalogue/brochure. ’
+Technical datasheet of the offered model.
+Manufacture’s technical compliance declaration.
+Applicable test report and Indian
+Standard compliance documents
+Warranty details of the offered battery.
+. Manufacturing date
+The batteries supplied shall not be older than six months from the date
+of delivery. All batteries must be brand-new and unused.
+
+===== PAGE 2 (ocr) =====
+6. Warranty
+
+The supplied batteries shall carry a minimum comprehensive warranty
+of 12 months from the date of acceptance by the purchaser. The
+warranty shall be supported by the OEM and shall cover manufacturing
+defects and performance-related failures under normal operating
+conditions.
+
+7. Inspection and verification
+The purchaser reserves the right to verify the make, model, serial
+number, manufacturing date, rated capacity and conformity. of the
+batteries with the prescribed technical specifications at the time of
+delivery.
+
+8. Rejection of Non-compliant Batteries
+
+Any battery found to be unbranded, counterfeit, refurbished, damaged,
+defective or not conforming to the prescribed technical specifications
+shall be liable to rejection.
+
+9. Replacement of Defective Batteries
+
+The supplier shall replace rejected or defective batteries with genuine
+and technically compliant batteries, free of cost, within the period
+stipulated by the purchaser.;
+
+10. No Old Battery Buyback
+
+No old battery buyback or exchange is required under this
+procurement. The quoted price shall be for the supply of 12 new
+batteries (10 nos. 150 Ah and 2 nos. 100 Ah) only.
+
+11.Delivery
+
+The supplier shall deliver all 12 batteries (10 nos. 150 Ah and 2 nos.
+100 Ah) at the consignee location (s) mentioned in the GeM bid within
+the prescribed delivery period. The quoted price shall include packing,
+forwarding, freight, transportation and other applicable charges up to
+the consignee location.
+
+===== PAGE 3 (ocr) =====
+12.Compliance with GeM Conditions
+
+All bidders shall comply with the applicable GeM General Terms and
+Conditions, product category specifications and prevailing Government
+procurement policies including MSE and Make in india provisions,
+wherever applicable.
+
+os

@@ -1,0 +1,26 @@
+[2026-12-20 16:18:00] [SESSION 99] Starting scraper - Keyword: 'batter' | Output: diagnostic_single_session.csv
+[2026-12-20 16:18:09] [SESSION 99] Unexpected error - session stopped. Data so far is saved. See traceback below.
+Traceback (most recent call last):
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\gem_all_bids_playwright_csv.py", line 454, in main
+    page.goto(START_URL, timeout=90_000)
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 9903, in goto
+    self._sync(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_page.py", line 562, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_frame.py", line 157, in goto
+    await self._channel.send(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_NETWORK_ACCESS_DENIED at https://bidplus.gem.gov.in/all-bids
+Call log:
+  - navigating to "https://bidplus.gem.gov.in/all-bids", waiting until "load"
+
+
+[2026-12-20 16:18:09] [SESSION 99] Session finished with status FAILED: 0 new bids found, 0 pages processed, failed pages: none

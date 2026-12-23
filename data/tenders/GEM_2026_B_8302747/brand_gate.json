@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:19:31",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747",
+  "gate": "Gate 1 Brand",
+  "verdict": "UNSURE",
+  "evidence": [
+    {
+      "brand": "Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Years",
+      "file": "ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "page": 3,
+      "quote": "ent to be made directly to the vendor by Odisha Grameen Bank through electronic payment mechanism (e-payment) for which the necessary details shall be tied up during execution of the contract. Technical Specification TECHNICAL SPECIFICATIONS REQUIRED FOR THE INVERTER Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Years Of Warranty: 4 Years Warranty (Free replacement)",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    },
+    {
+      "brand": "Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Years",
+      "file": "ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "page": 18,
+      "quote": "ATTERY AT BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 18 Annexure-D-Specification (To be submitted on the letter head of the bidder signed by Authorized Signatory) ODISHA GRAMEEN BANK HEAD OFFICE- BHUBANESWAR 1.TECHNICAL SPECIFICATIONS REQUIRED FOR THE INVERTER Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Years Of Warranty: 4 Years Warranty The technical specifications of a standard Inverter of 2.0KV (Pure sign wave) are detailed in the comprehensive parameters table below. Parameter Category Technical Specification Standard Value / Details Compliance Yes & No Capacity & P",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    },
+    {
+      "brand": "Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Type",
+      "file": "ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "page": 19,
+      "quote": "CLASSIFICATION I PUBLIC TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 19 2.TECHNICAL SPECIFICATIONS REQUIRED FOR THE BATTERY Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA Type of battery: Tall tubular lead acid Years Of Warranty: 4 Years Warranty (Free Replacement) 2.A. General & Electrical Specifications For 200 Ah Battery Parameter Technical Specification Compliance Yes / No Nominal Voltage 12V Rated Capacity 200 Ah @ C10/C20 rat",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    }
+  ],
+  "scan_coverage": [
+    {
+      "file": "ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "status": "READ",
+      "pages": 40,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8302747_Corrigendum_1_GeM-Bidding-Corr-10199097-3.pdf",
+      "status": "READ",
+      "pages": 2,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8302747_corrigendum_modal.html",
+      "status": "NOT_READ",
+      "pages": 0
+    },
+    {
+      "file": "GEM_2026_B_8302747_corrigendum_modal.png",
+      "status": "READ",
+      "pages": 1,
+      "notes": [
+        "image file read by OCR, shown as page 1"
+      ]
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 10,
+      "notes": []
+    },
+    {
+      "file": "IntegrityPact_3_IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai_odishabank.bank.in.pdf",
+      "status": "READ",
+      "pages": 10,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_1795761628.xlsx",
+      "status": "NOT_READ",
+      "pages": 0
+    }
+  ],
+  "flags": [
+    "GEM_2026_B_8302747_corrigendum_modal.html: not read (.html)",
+    "Linked_1_1795761628.xlsx: not read (.xlsx)"
+  ],
+  "reason": "Unread document/page or ambiguous brand-context text needs human review",
+  "summary": {
+    "files_found": 7,
+    "files_read": 5,
+    "pages_read": 63,
+    "brand_evidence": 3
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:24",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407261",
+  "tender_file": "GEM_2026_B_8407261_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 28-12-2026 11:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 29-12-2026 11:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Defence \u0001वभाग का नाम/Department Name Department Of Defence",
+        "value": "28-12-2026 11:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 29-12-2026 11:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Defence \u0001वभाग का नाम/Department Name Department Of Defence संगठन का नाम/Organisation Name Indian Coast Guard",
+        "value": "29-12-2026 11:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 3,
+        "quote": "indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 5. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 6. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs"
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 6,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be determined and redressed by the concerned Buyer Organisation only. 8. Seeking experience from specific organization / department / institute only or from foreign / export experience. 9. Creating bid for items from incorrect categories."
+      }
+    ],
+    "estimated_value": [],
+    "emd": [],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected."
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding."
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding. ."
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding. . 4. Generic"
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding. . 4. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation:"
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding. . 4. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card."
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. 3. Buyer Added Bid Specific ATC Buyer Added text based ATC clauses 1. The Bidders are requested to visit the place as designated in bid prior participation in bidding. 2. Bidders are requested to visit designated date and time only for pre bidding interaction. 3. Bids without valid documents as per bids terms and conditions and ATC will be rejected. 4. Bidders are requested to upload pre visit certificate at the time of bidding. . 4. Generic Bidder shall submit the following documents along with their bid for Vendor Code Creation: a. Copy of PAN Card. b. Copy of GSTIN."
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सूaम और लघु उcम मूल उपकरण िनमा%ताओं/सेवा 5दाता को खर\u0013द म* 5ाथिमकता, यDद उनका मूZय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सूaम और लघु उcम मूल उपकरण िनमा%ता/सेवा 5दाता को खर\u0013द म* 5ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम 5ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference"
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सूaम और लघु उcम मूल उपकरण िनमा%ताओं/सेवा 5दाता को खर\u0013द म* 5ाथिमकता, यDद उनका मूZय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सूaम और लघु उcम मूल उपकरण िनमा%ता/सेवा 5दाता को खर\u0013द म* 5ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम 5ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference 25"
+      },
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 6,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 6 / 7"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 4 व'तु (ेणी /Item Category Lead Acid Battery GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS SEALED TYPE MAINTENANCE FREE BATTERY, PART NUMBER: 12V, 180AH GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Category not available on GeM for the text string uploaded by the buyer",
+        "value": "4"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category Lead Acid Battery GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS SEALED TYPE MAINTENANCE FREE BATTERY, PART NUMBER: 12V, 180AH GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Category not available on GeM for the text string uploaded by the buyer अिधसूचना के िलए चयिनत 5ासंिगक (े-णयाँ / Relevant Categories selected for notification"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 3,
+      "quote": "ईपीबीजी \u0001ववरण /ePBG Detail आवVयकता/Required No बोली \u0001वभाजन लागू नह\u0013ं Dकया गया/ Bid splitting not applied. एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सूaम और लघु उcम मूल उपकरण िनमा%ताओं/सेवा 5दाता को खर\u0013द म* 5ाथिमकता, यDद उनका मूZय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सूaम और लघु उcम मूल उपकरण िनमा%ता/सेवा 5दाता को खर\u0013द म* 5ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम 5ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference 25 1. If the bidder is a Micro or Small Enterprise as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Experience Criteria\" as defined above subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 2. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of \"Experience Criteria\" as defined above subject to their meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 3. The minimum average annual financial turnover of the bidder during the last three years, ending on 31s"
+    },
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 4,
+      "quote": "defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on documentary evidence submitted in case of product bids, whereas in case of services the eligibility is automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterpris"
+    },
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 6,
+      "quote": "Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is lower), subject to the maximum of quoted GST %. 6. Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any. 7. Rate Contract Tax and Duties Toll Tax/ Entry Tax/ Octroi Duty & Local Taxes. No separate payment would be made by the Buyer for Toll Taxes, Entry Taxes, Octroi duty and local Taxes, if any. The Seller should cater for these Taxes/ duties as part of Basic Rate quoted in the Bid. 8. Rate Contract Materials shall be guaranteed for 12 months from the date of commissioning or 18 months from the date of supply whichever is earlier. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buye"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 4,
+      "quote": "defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on documentary evidence submitted in case of product bids, whereas in case of services the eligibility is automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterpris"
+    }
+  ],
+  "buyback": [],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 4,
+      "quote": "by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 4,
+      "quote": "quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted. 7. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 20% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8407261_TenderDoc.pdf",
+      "page": 6,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 7,
+  "ocr_pages": 0,
+  "notes": []
+}

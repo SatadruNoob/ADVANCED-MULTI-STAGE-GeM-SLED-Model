@@ -1,0 +1,338 @@
+
+===== PAGE 1 (text) =====
+बड ववरण/Bid Details
+बड बंद होने क तारख/समय /Bid End Date/Time
+30-12-2026 16:00:00
+बड खुलने क तारख/समय /Bid Opening
+Date/Time
+31-12-2026 16:00:00
+बड पेशकश वैधता (बंद होने क तारख से)/Bid Offer
+Validity (From End Date)
+30 (Days)
+मं ालय/रा!य का नाम/Ministry/State Name
+Jammu & Kashmir
+वभाग का नाम/Department Name
+Power Development Department Jammu And Kashmir
+संगठन का नाम/Organisation Name
+Jammu And Kashmir State Power Development Corporation
+काया%लय का नाम/Office Name
+Exhibition Ground Pdd Complex Srinagar
+िशकायत िनवारण के संपक% ववरण/ Contact details of
+Grievance redressal
+HOD Email id :gmasgr-jkspdc@jk.gov.in 
+Buyer Email id: yahiyamakee-jkspdc@jk.gov.in
+कुल मा ा/Total Quantity
+5
+व'तु (ेणी /Item Category
+Stationary Lead Acid Batteries (with Tubular Positive Plates)
+in Monobloc Container (V2) Conforming To IS 13369 (Q3)
+मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष1
+का)/OEM Average Turnover (Last 3 Years)
+1 Lakh (s)
+उ2हं/समान सेवा के िलए अपे56त वगत अनुभव के
+वष%/Years of Past Experience Required for
+same/similar service
+1 Year (s)
+एमएसएमई के िलए अनुभव के वष1 और टन%ओवर से छूट 9दान
+क गई है/MSE Relaxation for Years of
+Experience and Turnover
+No
+'टाट%अप के िलए अनुभव के वष1 और टन%ओवर से छूट 9दान
+क गई है /Startup Relaxation for Years of
+Experience and Turnover
+No
+व:ेता से मांगे गए द'तावेज़/Document required
+from seller
+Experience Criteria,Past Performance,OEM Authorization
+Certificate,OEM Annual Turnover,Compliance of BoQ
+specification and supporting document
+*In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+ 
+बड सं<या/Bid Number: GEM/2026/B/8417909
+=दनांक /Dated: 20-12-2026
+बड द'तावेज़ / Bid Document
+1 / 6
+
+===== PAGE 2 (text) =====
+Dया आप िनवदाकारF Gारा अपलोड =कए गए द'तावेज़F को
+िनवदा मH भाग लेने वाले सभी िनवदाकारF को =दखाना
+चाहते हJ? संदभ% मेनू है/Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+Yes (Documents submitted as part of a clarification or
+representation during the tender/bid process will also be
+displayed to other participated bidders after log in)
+बड लगाने क समय सीमा 'वतः नहं बढ़ाने के िलए
+आवNयक बड क सं<या। / Minimum number of
+bids required to disable automatic bid
+extension
+3
+=दनF क सं<या, 5जनके िलए बड लगाने क समय-सीमा
+बढ़ाई जाएगी। / Number of days for which Bid
+would be auto-extended
+3
+ऑटो एDसटHशन अिधकतम =कतनी बार =कया जाना है। /
+Number of Auto Extension count
+2
+वगत 9दश%न /Past Performance
+50 %
+बड से Sरवस% नीलामी स=:य =कया/Bid to RA enabled
+No
+बड का 9कार/Type of Bid
+Single Packet Bid
+तकनीक मूTयांकन के दौरान तकनीक 'पVीकरण हेतु
+अनुमत समय /Time allowed for Technical
+Clarifications during technical evaluation
+3 Days
+िनर6ण आवNयक (सूचीबW िनर6ण 9ािधकरण /जेम के साथ
+पूव% पंजीकृत एजHिसयF Gारा)/Inspection Required (By
+Empanelled Inspection Authority / Agencies
+pre-registered with GeM)
+No
+Payment Timelines
+Payments shall be made to the Seller within 45 days of
+issue of consignee receipt-cum-acceptance certificate
+(CRAC) and on-line submission of bills (This is in
+supersession of 10 days time as provided in clause 12 of
+GeM GTC)
+मूTयांकन पWित/Evaluation Method
+Total value wise evaluation
+मZय'थता खंड/Arbitration Clause
+No
+सुलह खंड/Mediation Clause
+No
+बड ववरण/Bid Details
+ईएमड ववरण/EMD Detail
+आवNयकता/Required
+No
+ईपीबीजी ववरण /ePBG Detail
+आवNयकता/Required
+No
+2 / 6
+
+===== PAGE 3 (text) =====
+बोली वभाजन लागू नहं =कया गया/ Bid splitting not applied.
+एमएसई खरद वरयता/MSE Purchase Preference
+एमएसई खरद वरयता/MSE Purchase Preference
+No
+एमआईआई खरद वरयता/MII Purchase Preference
+एमआईआई खरद वरयता/MII Purchase Preference
+No
+1. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product
+offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or
+similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as
+indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery
+acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity
+during each of the Financial year. In case of bunch bids, the category of primary product having highest value
+should meet this criterion. 
+2. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product
+during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid
+document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a
+certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period
+shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old,
+the average turnover in respect of the completed financial years after the date of constitution shall be taken into
+account for this criteria. 
+3. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or
+similar Category Products for 50% of bid quantity, in at least one of the last three Financial years before the bid
+opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of
+cumulative order quantity in any one financial year) to be submitted along with bid in support of quantity
+supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having
+highest bid value should meet this criterion. 
+Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container
+(V2) Conforming To IS 13369 ( 5 pieces )
+तकनीक विशVयाँ /Technical Specifications
+* जेम केटेगर विशV के अनुसार / As per GeM Category Speciﬁcation
+ववरण/Speciﬁcation
+विशV का नाम /Specification
+Name
+बड के िलए आवNयक अनुमत मूTय /Bid Requirement
+(Allowed Values)
+Construction
+Nominal Voltage
+12.0 (Volt)
+Battery Capacity at 10-h
+Rate [C 10] (in Ah)
+200
+Container Material
+P(Plastic)
+Additional Specification Parameters - Stationary Lead Acid Batteries (with Tubular Positive Plates)
+In Monobloc Container (V2) Conforming To IS 13369 ( 5 pieces ) 
+3 / 6
+
+===== PAGE 4 (text) =====
+Specification Parameter
+Name
+Bid Requirement (Allowed Values)
+Warranty
+4 years
+* Bidders offering must also comply with the additional specification parameters mentioned above. 
+परेषती/Sरपो=ट\ग अिधकार तथा मा ा/Consignees/Reporting Officer and Quantity
+:.सं./S.N
+o.
+परेषती/Sरपो=ट\ग
+अिधकार /Consignee
+Reporting/Officer
+पता/Address
+मा ा /Quantity
+=डलीवर के =दन/Delivery
+Days
+1
+Yahya Makee
+191202,Office of the Executive
+Engineer CMD USHP II Kangan.
+contact no.9797818048 GSTIN-
+01AMRP10913A1DJ
+5
+15
+Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid
+Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369
+1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post,
+cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, instruction manual
+requirements shall conform to the IS 13369 standard.
+:ेता Gारा जोड़ गई बड क वशेष शत_/Buyer Added Bid Specific Terms and Conditions
+1. Generic
+Documents required for payments:
+Document Name
+Submitted
+by
+Source
+Contract copy
+Buyer
+System Generated
+Invoice / GST Invoice (as applicable)
+Seller
+Upload By Seller on
+GeM
+Delivery Challan / Proof of Delivery/PRC
+Consignee
+System Generated
+on GeM
+CRAC for product or SDAC for services as generated
+Consignee
+System Generated
+on GeM
+Excise/Customs Duty Documents (if applicable) - In case of imports
+or excisable goods.
+Seller
+Seller
+Confirmation of receipt of Security Deposit if required as per
+contract
+Buyer
+Buyer
+Price Variation related documents (If PVC is applicable)
+Seller
+Seller
+Statutory Variation related documents (If SVC is applicable)
+Seller
+Seller
+Bill cum sanction Document (only for PFMS)
+DDO/Buyer/PA
+O
+System Generated
+Claim document (RPR 49) & Bill cum Sanction document (RPR 100)
+(Only for PFMS)
+System
+Generated
+System Generated
+2. Generic
+Additional Documents required for payments:
+Instalation certificate
+4 / 6
+
+===== PAGE 5 (text) =====
+3. Generic
+OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up
+to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to
+increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at
+the contracted rates. The delivery period of quantity shall commence from the last date of original
+delivery order and in cases where option clause is exercised during the extended delivery period the
+additional time shall commence from the last date of extended delivery period. The additional delivery
+time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to
+minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the
+original delivery period. The Purchaser may extend this calculated delivery duration up to the original
+delivery period while exercising the option clause. Bidders must comply with these terms.
+अ'वीकरण/Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+5 / 6
+
+===== PAGE 6 (text) =====
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+यह बड सामा2य शत1 के अंतग%त भी शािसत है /This Bid is also governed by the General Terms and Conditions
+जेम क सामा2य शत1 के खंड 26 के संदभ% मH भारत के साथ भूिम सीमा साझा करने वाले देश के बडर से खरद पर 9ितबंध के संबंध मH
+भारत के साथ भूिम सीमा साझा करने वाले देश का कोई भी बडर इस िनवदा मH बड देने के िलए तभी पा  होगा जब वह बड देने वाला
+स6म 9ािधकार के पास पंजीकृत हो।बड मH भाग लेते समय बडर को इसका अनुपालन करना होगा और कोई भी गलत घोषणा =कए जाने
+व इसका अनुपालन न करने पर अनुबंध को तcकाल समाd करने और कानून के अनुसार आगे क कानूनी कार%वाई का आधार होगा।/In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+---ध2यवाद/Thank You---
+6 / 6

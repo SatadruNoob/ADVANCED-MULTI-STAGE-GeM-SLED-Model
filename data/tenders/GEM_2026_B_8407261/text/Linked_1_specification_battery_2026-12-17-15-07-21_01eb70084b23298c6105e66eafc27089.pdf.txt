@@ -1,0 +1,11 @@
+
+===== PAGE 1 (ocr) =====
+SPECIFICATION
+
+_Ser | Item Description Part/PattNo. Denom | Qty | Specification
+| Nos | 04 Sealed Type Complete
+| |
+
+| 01 | Lead Acid Battery | 12V, 180AH
+
+Maintenance Free Battery _

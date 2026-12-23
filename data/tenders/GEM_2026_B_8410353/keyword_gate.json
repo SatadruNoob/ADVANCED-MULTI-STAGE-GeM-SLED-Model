@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:46",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8410353",
+  "gate": "Gate 2 Keywords",
+  "verdict": "BLOCKED",
+  "evidence": [
+    {
+      "keyword": "Tubular",
+      "matched_text": "tubular",
+      "file": "ATC_1_ATCBattery_5507c181-ba22-41fa-8e201797580244505_ADMIN_SECTION.pdf",
+      "page": 2,
+      "quote": "priate statutory or professional sources. Bidder's consent and supporting documents. Previous experience and past performance Eligibility condition Documentary evidence required The bidder should have successfully supplied at least 50 lead-acid batteries, tubular batteries, stationary batteries, inverter batteries or similar battery products during the preceding three financial years. Purchase orders and corresponding completion / supply certificates. The bidder should have completed at least one similar supply or"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8410353_TenderDoc.pdf",
+      "page": 1,
+      "quote": "ice Name Bengaluru िशकायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :basubssajjan@gmail.com Buyer Email id: admin@karnatakaapex.bank.in कुल मा ा/Total Quantity 102 व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) \u0001पछले 3 \u0001व,ीय वष. का \u0001बडर का /यूनतम औसत वा\u0001ष%क \u0001व,ीय टन%ओवर/Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 3.5 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8410353_TenderDoc.pdf",
+      "page": 4,
+      "quote": "cial year) to be submitted along with bid in support of quantity supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having highest bid value should meet this criterion. Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 102 pieces ) तकनीक\u0010 \u0001विश\u0001Xयाँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001X के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001X का नाम /Specification Name \u0001बड के िलए आवPय"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8410353_TenderDoc.pdf",
+      "page": 5,
+      "quote": "ough the details Uploaded Image View Uploaded Image अ'वीकरण/Disclaimer The vendor will be responsible for the un-installation of Buyback items. Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, ins"
+    }
+  ],
+  "excluded_evidence": [],
+  "scan_coverage": [
+    {
+      "file": "ATC_1_ATCBattery_5507c181-ba22-41fa-8e201797580244505_ADMIN_SECTION.pdf",
+      "status": "READ",
+      "pages": 3,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8410353_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 10,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Restricted battery keyword found",
+  "summary": {
+    "files_found": 2,
+    "files_read": 2,
+    "pages_read": 13,
+    "true_positive_hits": 4,
+    "excluded_hits": 0
+  }
+}

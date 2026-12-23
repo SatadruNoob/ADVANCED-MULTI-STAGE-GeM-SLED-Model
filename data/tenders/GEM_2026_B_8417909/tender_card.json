@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:56",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909",
+  "tender_file": "GEM_2026_B_8417909_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 30-12-2026 16:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 31-12-2026 16:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 30 (Days) मं ालय/रा!य का नाम/Ministry/State Name Jammu & Kashmir \u0001वभाग का नाम/Department Name Power Development Department Jammu And Kashmir",
+        "value": "30-12-2026 16:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 31-12-2026 16:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 30 (Days) मं ालय/रा!य का नाम/Ministry/State Name Jammu & Kashmir \u0001वभाग का नाम/Department Name Power Development Department Jammu And Kashmir संगठन का नाम/Organisation Name Jammu And Kashmir State Power Development Corporation",
+        "value": "31-12-2026 16:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 3,
+        "quote": "indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 2. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 3. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be determined and redressed by the concerned Buyer Organisation only. 8. Seeking experience from specific organization / department / institute only or from foreign / export experience. 9. Creating bid for items from incorrect categories."
+      }
+    ],
+    "estimated_value": [],
+    "emd": [],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :-"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :- 1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :- 1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item)."
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 1,
+        "quote": "क\u0010 गई है/MSE Relaxation for Years of Experience and Turnover No 'टाट%अप के िलए अनुभव के वष1 और टन%ओवर से छूट 9दान क\u0010 गई है /Startup Relaxation for Years of Experience and Turnover No \u0001व:ेता से मांगे गए द'तावेज़/Document required from seller Experience Criteria,Past Performance,OEM Authorization Certificate,OEM Annual Turnover,Compliance of BoQ specification and supporting document"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No 1. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value"
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No 1. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion."
+      },
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 5,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 14. In a category based bid, adding additional items, through buyer added, additional scope of work/ additional terms and conditions/or any other document. If buyer needs more items along with the main item, the same must be added through bunching category based items or by bunching custom catalogues or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope of Work. Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of 5 / 6"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 5 व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष1 का)/OEM Average Turnover (Last 3 Years) 1 Lakh (s) उ2ह\u0013ं/समान सेवा के िलए अपे56त \u0001वगत अनुभव के वष%/Years of Past Experience Required for same/similar service 1 Year (s)",
+        "value": "5"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष1 का)/OEM Average Turnover (Last 3 Years) 1 Lakh (s) उ2ह\u0013ं/समान सेवा के िलए अपे56त \u0001वगत अनुभव के वष%/Years of Past Experience Required for same/similar service 1 Year (s) एमएसएमई के िलए अनुभव के वष1 और टन%ओवर से छूट 9दान क\u0010 गई है/MSE Relaxation for Years of"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 3,
+      "quote": "बोली \u0001वभाजन लागू नह\u0013ं =कया गया/ Bid splitting not applied. एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No 1. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 2. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average t"
+    },
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 4,
+      "quote": "Specification Parameter Name Bid Requirement (Allowed Values) Warranty 4 years * Bidders offering must also comply with the additional specification parameters mentioned above. परे\u0001षती/Sरपो=ट\\ग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity :.सं./S.N o. परे\u0001षती/Sरपो=ट\\ग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Yahya Makee 191202,Office of the Executive Engineer CMD USHP II Kangan. contact no.9797818048 GSTIN- 01AMRP10913A1DJ 5 15 Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, instruction manual requirements shall conform to the IS 13369 standard. :ेता Gारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शत_/Buyer Added Bid Specific Terms and Conditions 1. Generic Documents required for payments: Document Name Submitted by Source Contract copy Buyer System Generated Invoice / GST Invoice (as applicable) Seller Upload By Seller on GeM Delivery Challan / Proof of Delivery/PRC Consignee System Generated on GeM CRAC for product or SDAC for services as generated Consignee System Generated on GeM Excise/Customs Duty Documents (if applicable) - In case of imports or excisable goods. Seller Seller Confirmation of receipt"
+    },
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 5,
+      "quote": "3. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representa"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 4,
+      "quote": "Specification Parameter Name Bid Requirement (Allowed Values) Warranty 4 years * Bidders offering must also comply with the additional specification parameters mentioned above. परे\u0001षती/Sरपो=ट\\ग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity :.सं./S.N o. परे\u0001षती/Sरपो=ट\\ग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Yahya Makee 191202,Office of the Executive Engineer CMD USHP II Kangan. contact no.9797818048 GSTIN- 01AMRP10913A1DJ 5 15 Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, instruction manual requirements shall conform to the IS 13369 standard. :ेता Gारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शत_/Buyer Added Bid Specific Terms and Conditions 1. Generic Documents required for payments: Document Name Submitted by Source Contract copy Buyer System Generated Invoice / GST Invoice (as applicable) Seller Upload By Seller on GeM Delivery Challan / Proof of Delivery/PRC Consignee System Generated on GeM CRAC for product or SDAC for services as generated Consignee System Generated on GeM Excise/Customs Duty Documents (if applicable) - In case of imports or excisable goods. Seller Seller Confirmation of receipt"
+    }
+  ],
+  "buyback": [],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 5,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 6,
+  "ocr_pages": 0,
+  "notes": []
+}

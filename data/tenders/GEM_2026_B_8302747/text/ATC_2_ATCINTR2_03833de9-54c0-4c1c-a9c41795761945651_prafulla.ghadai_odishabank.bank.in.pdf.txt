@@ -1,0 +1,8019 @@
+
+===== PAGE 1 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 1 
+ 
+HEAD OFFICE: BHUBANESWAR 
+ 
+NOTICE INVITING TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT 
+BRANCHES/OFFICES OF ODISHA GRAMEEN BANK 
+ 
+INTRODUCTION 
+Odisha Grameen Bank, Head office, Gandamunda Bhubaneswar (hereinafter 
+referred to as “Bank”) invites bids (hereinafter referred to as “bid/tender”) for “SUPPLY, 
+INSTALLATION, TESTING & COMMISSIONING OF Inverter and battery system AT 960 (+/-25%) 
+BRANCHES/OFFICES OF ODISHA GRAMEEN BANK”. (“hereinafter also referred to as 
+“System”) based on the requirements, specifications, terms and conditions laid down in 
+this tender and its Annexes. 
+  
+DISCLAIMER 
+• The information contained in this tender document or information provided 
+subsequently to Bidder(s) or applicants whether verbally or in documentary form by or 
+on behalf of Odisha Grameen Bank is provided to the Bidder(s) on the terms and 
+conditions set out in this tender document and all other terms and conditions subject to 
+which such information is provided. 
+• This tender is neither an agreement nor an offer and is only an invitation by Bank to the 
+interested parties for submission of bids. The purpose of this tender is to provide the 
+Bidders(s) with information to assist in formulation of their proposals. This tender does not 
+claim to contain all the information each Bidders may require. Each Bidder should 
+conduct its own investigations and analysis and should check the accuracy, reliability 
+and completeness of the information in this tender and where necessary obtain 
+independent advice. 
+• Bank makes no representation or warranty and shall incur no liability under any law, 
+statute, rules or regulations as to the accuracy, reliability or completeness of this tender. 
+• Bank may in its absolute discretion, but without being under any obligation to do so, 
+update, amend or supplement the information in this tender. 
+• No contractual obligation whatsoever shall arise from the tender process until a formal 
+contract is signed and executed by duly authorized officers of the Bank with the 
+selected Bidders.        
+ 
+Checklist  
+ 
+The following items must be checked before the Bid is submitted: 
+ 
+1. Earnest Money Deposit (EMD) : Rs.5,00,000/- (Rupees Five lakh only) towards cost of EMD 
+in form of Demand Draft issued by any commercial bank in India. The scanned copy of 
+the Demand Draft to be uploaded in GeM portal and the hard copy of the DD must 
+reach at Head Office of OGB before last date of submission of bid along with other 
+documents.  
+2. Integrity Pact: Integrity pact duly signed on stamp paper of Rs.200.00 (Rupees Two 
+hundred only). Copy of the integrity pact must be uploaded in e-Procurement portal 
+and physical copy of integrity pact must be delivered at Head Office of Odisha 
+Grameen Bank on or before last date of bid submission.
+
+===== PAGE 2 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 2 
+3. Prices should be quoted in Indian Rupees (INR).  
+4. All relevant certifications, audit reports, etc. are enclosed to support claims made in the 
+Bid in relevant fields. 
+All the pages of documents submitted as part of Bid are duly sealed and signed by the 
+authorized signatory. 
+ 
+Section 1 - CONTACT DETAILS ON BIDDING PROCESS: 
+ 
+Sl. No Description of Information / 
+Requirement 
+Information / Requirement 
+1 
+Name of contact officials for 
+submission of Integrity Pact (in 
+₹200 Stamp paper) & BG. 
+ODISHA GRAMEEN BANK, HEAD OFFICE 
+GANDAMUNDA, KHANDAGIRI, BHUBANESWAR-
+751030 
+2 
+Address for Communication / 
+Submission of Bids 
+ODISHA GRAMEEN BANK, HEAD OFFICE 
+GANDAMUNDA, KHANDAGIRI, BHUBANESWAR-
+751030 
+3 
+Contact /E-Mail ID 
+gad@odishabank.bank.in 
+GAD-TELEPHONE-0674-2353009 
+4 
+Pre bid Meeting Venue 
+ODISHA GRAMEEN BANK, HEAD OFFICE 
+GANDAMUNDA, KHANDAGIRI, BHUBANESWAR-
+751030 
+5 
+Address for Communication / 
+Submission of Bids 
+The General Manager, 
+General Administration Dept., 
+Odisha Grameen Bank, Head Office,  
+AT- Gandamunda, P.O. – Khandagiri, 
+Bhubaneswar – 751030. 
+ 
+SECTION-2-SCOPE OF WORK & TECHNICAL SPECIFICATION: 
+ 
+Odisha Grameen Bank invites competitive bids from interested bidders for supply, 
+installation, testing and commissioning of Inverter & Battery system at various 
+branches/offices of Odisha Grameen Bank. 
+The selected bidder is responsible for the SITC of Inverter & Battery system at approximately 
+960 branches (+/- 25%) and offices of the Bank across Odisha. All supplied items must 
+conform to the technical specifications, material standards, and safety norms detailed 
+herein.  
+i. All Risks, safety, security should be taken care of by bidder up to installation of the 
+product at the defined destination. 
+ii. Quality Assurance/Inspection/Pre-Delivery Inspection: Bank reserved the right for Pre-
+Delivery inspection all items at vendor location before shipping of items. 
+iii. Locations- Bidder must Supply and install Inverter & Battery system at the locations 
+(across all district of Odisha) which is mentioned in Apendix-1. 
+iv. Quoted Price: Price including Supply, Installation, Testing, Commissioning including 
+wiring (casing-n-caping), transportation and all components of the system. No extra 
+charges will be paid.  
+v. Site visit is scope of the bidder. 
+vi. Bidder should ensure that the Inverter & Battery system shall be installed at a convenient 
+place inside the premises of branches/offices.  
+vii. Shifting: Bank reserves the right to shift Inverter & Battery system from one location to 
+Another and warranty shall be available at the location of the asset. The cost of shifting 
+/transportation from one place to another place will be in Bank’s scope.
+
+===== PAGE 3 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 3 
+viii. Half yearly preventive maintenance is mandatory during the warranty period for 
+battery without any extra cost to Bank (including refilling of distilled water in the 
+battery time to time). The preventive maintenance service report of all locations 
+must be provided failing which the Defect liability will not be released. 
+ix. Work order: 100% work order will be placed to L-1 bidder. In case of non-acceptance of 
+work order by the L-1 bidder, the same shall be offered to the L2. If L2 bidder is not 
+agree to execute the work with L-1 price, the same shall be offered to the L3 bidder and 
+so on. If any of the bidders are not accept the L-1 price, the tender will be canceled 
+and re-tender will be published and bank shall blacklist the L-1 bidder for 3years from 
+the date of the letter. 
+x. Sign the Agreement: Agreement to be signed by the Successful bidder within 15 days of 
+the work order.  
+xi. DELIVERY / COMPLETION PERIOD: 
+  Time is the essence of contract. The entire work is scheduled to be completed within 90 
+Days from the date of issue of Award. Any demurrage and other expenses incurred 
+after the Material reaches destination site, due to delayed furnishing of dispatch 
+documents, delayed clearance or any other reasons attributable to the vendor shall be 
+to the account of the vendor. 
+xii. Pre-payment Inspection: -Bank will do random inspection at installation sites before 
+approving the payment as well as Branch will certify the Installation Report cum 
+Certificate for successful installation and working properly of Inverter & Battery system.  
+xiii. Penalty: During the work order period if the vendor fails to supply, installation, testing 
+and commissioning the Inverter & Battery system at designated site in due course, the 
+penalty of 0.25% of taxable value per week subject to maximum of 5% of the accepted 
+tender amount (taxable amount) will be recovered from bill. 
+xiv. Defect Liability: The bank shall retain 5% defect liability of the total work order value 
+as security for the warranty period i.e.48 months. Defect liability will be released 
+after 3 months to completion of warranty period. 
+xv. Quantity variation: Quantity variation is up to ± 25% of the total quantity. 
+xvi. TERMS OF PAYMENT 
+Bill shall be released as per actual with following payment terms and on submission of 
+Following documents.  
+a. A Single GST invoice shall be generated of all the installed branches. The Serial No., 
+QR code, HSN/SACE code of components installed must be mentioned in the Bill. 
+b. Income Tax and other statutory levies as applicable as per provision of Income Tax 
+Act/Other Taxation laws at the time of payment shall be deducted at source.  
+c. Bill along with all details/documents shall have to be submitted by you to Odisha 
+Grameen Bank for verification and effecting payment by Paying Authority. 
+d. The payment will be made by the Bank after deducting TDS as applicable. GST will be 
+paid as applicable. 
+e. Bill shall be released after 100% completion of work. 
+f. No advance payment or running bill will be allowed. 
+ 
+xvii. MODE OF PAYMENT 
+Payment to be made directly to the vendor by Odisha Grameen Bank through electronic 
+payment mechanism (e-payment) for which the necessary details shall be tied up during 
+execution of the contract. 
+  
+Technical Specification 
+ 
+TECHNICAL SPECIFICATIONS REQUIRED FOR THE INVERTER 
+ 
+Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA 
+Years Of Warranty: 4 Years Warranty (Free replacement)
+
+===== PAGE 4 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 4 
+The technical specifications of a standard Inverter of 2.0KV (Pure sign wave) are detailed in the 
+comprehensive parameters table below. 
+Parameter Category 
+Technical Specification 
+Standard Value / Details 
+Capacity & Power 
+Rated Capacity 
+2.0 kVA / 1600  
+  
+Output Efficiency:  
+80-90% or higher 
+Input Specifications 
+Nominal Input Voltage 
+1 phase 180V -260V, 50 Hz AC mains 
+Output Specifications 
+Output 
+Voltage 
+(Inverter 
+Mode) 
+1 phase 220V +/- 10 V, 50 Hz AC 
+  
+Output Waveform 
+Pure Sine Wave 
+  
+Transfer / Changeover Time 
+≤ 15 milliseconds (Mains to UPS) 
+Battery Configuration 
+DC System Voltage 
+24V DC (02 Nos. 12V Battery) 
+  
+Supported Battery Types 
+Tall Tubular 
+  
+Recommended 
+Battery 
+Capacity 
+200Ah 
+  
+Charging Current 
+Intelligent Auto Charging system 
+Protection Systems 
+Electrical Protection 
+Overload, Short-circuit, Phase-reversal 
+  
+Battery Protection 
+Deep discharge, Over-charge, Low 
+battery cut-off 
+Physical & Environmental 
+Cooling System 
+Intelligent Cooling Fan (Auto-start) 
+  
+Operating Temperature 
+-10°C to +45°C 
+  
+Efficiency 
+> 80% to 90% or higher 
+ 
+Display 
+LCD/LED display for battery status, 
+load and fault indications 
+ 
+Installation  
+Complete 
+with 
+Battery 
+Interconnection 
+Cables 
+and 
+Accessories 
+ 
+TECHNICAL SPECIFICATIONS REQUIRED FOR THE BATTERY 
+ 
+Make Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA 
+Type of battery: Tall tubular lead acid 
+ 
+Years Of Warranty: 4 Years Warranty (Free Replacement)  
+ 
+ 
+General & Electrical Specifications 
+Specifications For 200 Ah Battery 
+Parameter 
+Technical Specification 
+Nominal Voltage 
+12V 
+Rated Capacity 
+200 Ah @ C10/C20 rate 
+Battery Type 
+Tall Tubular / Lead-Acid 
+Number of Cells 
+6 Cells  
+Physical & Structural Specifications 
+Parameter 
+Average Value (Approximate) 
+Length 
+502 mm to 505 mm 
+Width 
+186 mm to 192 mm 
+Height (up to Terminal) 
+420 mm to 440mm 
+Filled Weight (with Electrolyte) 
+60 kg to 65 kg (±5%) 
+Vent Plug Type 
+6 Float/Water Level Indicators for easy monitoring 
+3. Operational & Environmental Parameters 
+Parameter 
+Average Value (Approximate) 
+Water Loss 
+Minimal (Ultra-low maintenance requirements)
+
+===== PAGE 5 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 5 
+General & Electrical Specifications 
+Specifications For 200 Ah Battery 
+Applications 
+Ideal for Office Inverters and heavy-duty backups 
+TECHNICAL SPECIFICATIONS REQUIRED FOR INVERTER BATTERY TROLLEY 
+ 
+SL NO 
+General Specifications 
+Technical Specification 
+1 
+Material Type 
+PVC (Polyvinyl Chloride) 
+2 
+Number of Battery Space 
+2 
+3 
+Suitable Battery Type 
+Tall Tubular 
+4 
+Assembling Required 
+YES 
+5 
+Loading Capacity (in Kg) 
+150-200 or higher 
+6 
+Wheel Lock 
+YES 
+ 
+SECTION-3-EMD 
+ 
+3.1. Earnest Money Deposit (EMD). 
+The bidder must submit an EMD of Rs.5,00,000/- (Rupees Five lakh only) by way of DD 
+drawn in favour of Odisha Grameen Bank, payable at Bhubaneswar along with the 
+Technical Bid. 
+The EMD of unsuccessful Bidder would be returned without any interest within 30 days from 
+the date of completion of tender process. 
+3.2.A. Exemption of EMD: Exemption of EMD will be allowed to bidder registered under 
+MSME / Udyog Aadhar as Micro & Small Enterprises of under category relevant to this 
+tender submission of photo copy of registration certification from relevant authority of 
+Govt. of India along with Technical BID. 
+3.2.B. Return of EMD 
+The EMDs of successful Bidder/s shall be returned / refunded after placing the work order. 
+EMDs furnished by all unsuccessful Bidders will be returned on the expiration of the bid 
+validity / finalization of successful Bidder, whichever is earlier. 
+3.2.C. Forfeiture of EMD 
+The EMD made by the bidder will be forfeited if: 
+a) Bidder withdraws its bid before opening of the bids. 
+b) Bidder withdraws its bid after opening of the bids but before Notification of Award. 
+c) Bidder violates any of the provisions of the tender. 
+d) Selected Bidder fails to accept the order within seven days from the date of receipt of 
+the order. However, Odisha Grameen Bank reserves its right to consider at its sole 
+discretion the late acceptance of the order by selected Bidder. 
+3.3. Extension of Period of Validity 
+In exceptional circumstances, prior to expiry of the bid validity period, Odisha Grameen 
+Bank may request the Bidders consent to an extension of the validity period. The request 
+and response shall be made in writing. Extension of validity period by the Bidder should be 
+unconditional and irrevocable. The EMD provided shall also be suitably extended. A Bidder 
+may refuse the request without forfeiting the bid Security. 
+ 
+SECTION-4-ELIGIBILITY CRITERIA: 
+Technical Bid. Offers received from the bidders who do not fulfil any of the following 
+eligibility criteria are liable to be rejected. 
+ 
+S N Eligibility Criteria 
+Supporting Documents 
+Documents Requirement of Bidder 
+1.  The bidder is registered as a company in 
+India 
+as 
+per 
+Companies 
+Act, 
+1956 
+(operating in the line of business), LLP 
+(Limited Liability Partnership) and should 
+have been in operation for a minimum 3 
+years as on date of RFP. 
+The Certificate of Incorporation with 
+Memorandum/Articles of Association for 
+registered companies and partnership 
+deed/ Certificate of Incorporation for LLP 
+are to be uploaded along with technical 
+bid. (Documentary proof should be 
+attached).
+
+===== PAGE 6 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 6 
+S N Eligibility Criteria 
+Supporting Documents 
+2.  Bidder’s 
+annual 
+turnover 
+average 
+is    
+as per GeM for last 3 financial years as on 
+31st march 2026, FY2023-24, 2024-25 and 
+2025-26.  
+1)Audited 
+statements 
+are 
+typically 
+mandatory for the first two financial years, 
+while provisional or unaudited statements 
+certified by a Chartered Accountant by 
+whom the firm is audited with UDIN NO 
+are accepted for FY 2025-26 if the 
+statutory 
+audit 
+is 
+not 
+yet 
+finalized. 
+2) Certificate from Chartered Accountant 
+for the Financial years 2023-24, 2024-
+25,2025-26 indicating the Turn Over 
+Net worth should be positive during 
+above mentioned FYs. Erosion of net 
+worth is allowed up to 25% maximum. 
+3.  The Bidder must have executed the similar 
+works, 
+same 
+and 
+similar 
+Category 
+Products in any Public Sector Bank 
+/Private Banks/Regional Rural Bank / PSU 
+/State Government /Central Government 
+for last 3years experience in the product 
+offered from publication of the tender. (At 
+least 960 quantity) 
+1. One work order of 80% Quantity 
+(Minimum)   OR 
+2. Two work order of 50% Quantity 
+(Minimum)   OR 
+3. Three work order of 40% Quantity 
+(Minimum) 
+Work Order copies from Public Sector 
+Bank /Private Banks/ Regional Rural 
+Bank/ PSU /State Government /Central 
+Government of last three years. 
+ 
+Performance certificate of work order 
+completion should be submitted. 
+4.  GSTIN Certificate & PAN, IT Return 
+Copy of GSTIN certificate& PAN to be 
+enclosed. Latest GST filing proof-3(B).IT 
+return 
+for 
+Assessment 
+Year 
+FY2024-
+25,2025-26 and 2026-27. 
+5.  The bidder must have presence with direct 
+service centres or exclusive franchisee 
+service 
+centres 
+or 
+authorized 
+service 
+centres in at least 16 locations (Balasore, 
+Baripada, 
+Chandikhole, 
+Cuttack, 
+Dhenkanal, Keonjhar, Khurda, Pipli / Puri, 
+Bargarh, Berhampur, Rayagada, Bolangir, 
+Bhawanipatna, 
+Sambalpur, 
+Jeypore, 
+Phulbani) of Odisha. These locations should 
+be staffed with support personnel with 
+experience in 
+service support of Inverter and battery 
+system proposed to be procured under this 
+bid. Bidder to submit the service centre 
+details as per Annexure - G of the TENDER 
+along with ESI & PF statement of the 
+service personnels. 
+(Documentary proof should be attached) 
+Details of service support centre with the 
+name and contact details of support 
+staff at 16 locations of Odisha on OEM’s 
+letter head and or Self- Declaration on 
+Bidder’s letter head and ESI & PF 
+statement of the service personnels as 
+per Annexure G.
+
+===== PAGE 7 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 7 
+S N Eligibility Criteria 
+Supporting Documents 
+6.  Bidder should not blacklisted / debarred / 
+Not satisfactory performance by any 
+RBI/PSUs/PSBs/Odisha 
+Grameen 
+Bank/ 
+Private Banks/any Organization during last 
+3 years as on date of bid submission. 
+Bidder has to submit the undertaking as 
+per format provided in “Annexure-B - 
+Declaration for Clean Track Record” of 
+the tender along with the technical bid. 
+7.  Earnest Money Deposit in the form of DD 
+Original DD shall be submitted. 
+8.  Annexure A - Bidder Information” (to be 
+filled and signed copy) 
+Seal and Signed copy to be submitted. 
+9.  Annexure-B-Declaration for clean track 
+(No blacklisting) Record (Filled and signed 
+copy) 
+10.  Annexure-C- Declaration of Acceptance 
+of Tender Scope of Work & Terms and 
+Conditions” (Filled and signed copy) 
+11.  Specification-Annexure-D 
+12.  No Relation Certificate- Annexure-E 
+13.  Integrity Pact-(Attached in GeM) Paper-
+Rs.200/- 
+To be submitted Original Integrity pact. 
+ 
+SECTION -5- INSTRUCTION TO BIDDERS 
+ 
+A.BID DOCUMENTS 
+ 
+5.1. Tender/Bid 
+ 
+I. Bid, Tender are used to mean the same.  
+II. The Bidder is expected to examine all instructions, forms, terms and conditions and 
+technical specifications in the Bidding document. Submission of a bid not responsive to 
+the Bidding Document in every respect will be at the Bidders risk and may result in the 
+rejection of its bid without any further reference to the bidder. 
+5.2. Clarifications of Bidding Documents and quarries: 
+A prospective Bidder requiring any clarification of the Bidding Documents may notify 
+Odisha Grameen Bank in writing at Odisha Grameen Bank’s address or through email 
+before one day prior to pre-bid meeting. Pre-bid meeting of the intending tenderers 
+will be held as per the scheduled in GeM portal. 
+Bidders should submit the queries only in the format given below: 
+ 
+Sr. No. Document 
+Reference 
+Page 
+No 
+Clause 
+No 
+Description in 
+tender 
+Clarification 
+Sought 
+Additional 
+Remarks (if any) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Replies to all the clarifications, modifications received through mail and GeM, will be 
+posted on our bank website as well as GeM portal. Any modification to the bidding 
+documents which may become necessary shall be made by Odisha Grameen Bank by 
+issuing an Addendum. 
+5.3. Amendment of Bidding Documents  
+1.At any time prior to the deadline for submission of bids, Odisha Grameen Bank may for 
+any reason, whether at its own initiative or in response to a clarification requested by a 
+Bidder, amend the Bidding Documents in Bank’s website/ GeM portal.  
+2. Amendments will be provided in the form of Addenda to the Bidding Documents, which 
+will be posted on Bank Website. Addenda will be binding on Bidders. It will be assumed
+
+===== PAGE 8 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 8 
+that the amendments contained in such Addenda had been taken into account by the 
+Bidder in its bid.  
+3. In order to afford Bidders reasonable time to take the amendment into account in 
+preparing their bids, Odisha Grameen Bank may, at its discretion, extend the deadline for 
+the submission of bids, in which case, the extended deadline will be posted on Bank 
+website/ GeM portal.  
+4. From the date of issue, the Addenda to the tender shall be deemed to form an integral 
+part of the tender. 
+B. SUBMISSION OF BID 
+5.4. Bid Submission modes 
+ 
+Bid to be submitted in GeM portal. 
+ 
+1. Original Demand Draft, in form of EMD and Original Integrity Pact (Non-Judicial Stamp-
+Rs.200/-) must be submitted as part of technical bid in envelope to the following 
+communication address. 
+ 
+   “The General Manager, 
+    General Administration Dept.,  
+    Odisha Grameen Bank, Head Office,  
+    AT- Gandamunda, P.O. – Khandagiri, Bhubaneswar – 751030  
+ 
+2. The Bidder should bear all the costs associated with the preparation and submission of 
+their bid and Odisha Grameen Bank will in no case be responsible or liable for these 
+costs, regardless of the conduct or outcome of the bidding process. 
+ 
+3. All page of the documents shall be duly signed and seal by the bidder. 
+ 
+5.5. Bid Currency 
+     All prices shall be expressed in Indian Rupees (INR) only. 
+5.6. Bid Language 
+      The bid shall be in English Language. 
+5.7. Rejection of Bid 
+      The bid is liable to be rejected if the bid document: 
+1.   Does not bear signature of authorized person. 
+2.   Is received through E-mail. 
+3.   Is received after expiry of the due date and time stipulated for Bid submission. 
+4.   Is incomplete / incorrect. 
+5.   Does not include requisite documents. 
+6.   Is Conditional. 
+7.   Does not confirm to the terms and conditions stipulated in this tender. 
+No bid shall be rejected at the time of bid opening, except for those do not conform to 
+bidding terms. 
+5.8. Deadline for Submission 
+The last date of submission of bids is given in GeM Portal however the last date of 
+submission may be amended by Odisha Grameen Bank and shall be notified through Bank 
+website. 
+5.9. Modifications and Withdrawal of Bids 
+Bids once submitted will be treated, as final and no further correspondence will be 
+entertained on this. No bid will be modified after the deadline for submission of bids. 
+5.10. Right to Reject, Accept/Cancel the bid
+
+===== PAGE 9 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 9 
+Odisha Grameen Bank reserves the right to accept or reject, in full or in part, any or all the 
+offers without assigning any reason whatsoever. 
+Odisha Grameen Bank does not bind itself to accept the lowest or any tender and 
+reserves the right to reject all or any bid or cancel the Tender without assigning any reason 
+whatsoever. Odisha Grameen Bank also reserves the right to re-issue the Tender without 
+the Bidders having the right to object to such re-issue. 
+5.11. Tender Abandonment 
+Odisha Grameen Bank may at its discretion abandon the process of the selection of 
+bidder at any time before notification of award. 
+Section- 6- Bid Opening 
+6.1. Opening of Bids 
+Bids will be opened in 2 stages: 
+Stage 1 – In the first stage the ‘Technical’ Bids will be opened. 
+Stage 2 – “Commercial bids” will be opened for technically qualified bidders and will be 
+converted to RA in GeM for selection of L1 bidder. 
+6.2. Opening of Eligibility and Technical Bids 
+Odisha Grameen Bank will open Technical bid in presence of technical committee 
+members. 
+In the event of the specified date bid opening being declared a holiday for Odisha 
+Grameen Bank, the Schedule bids shall be opened at the next working day. 
+6.3. Opening of Commercial Bids 
+Bank will open the Commercial bids to the bidders satisfying eligibility criteria as per 
+technical bid for this tender. 
+ 
+Section-7-Evaluation of Bid 
+7.1. Tender Evaluation Process: The offers received from various bidders shall be evaluated 
+in 2(Two) stages: - 
+7.1.A. Technical Bid.  
+The selection criteria for qualifying the Technical Bid i.e. Eligibility Criteria. 
+7.1.A.1. Verification of the Technical Details / Specification submitted by the bidder. Bank 
+shall verify the technical details of and eligibility criteria for finalization of the Technical Bid. 
+Kindly note that tender documents submitted by a bidder may be rejected if the tender is 
+incomplete. 
+Mandatory document(s) as mentioned in this Tender is/ are not attached. Documents are 
+not stamped and not signed by the competent authority. Not fulfilling any other condition 
+as mentioned in this tender. 
+7.2. If the bank comes to know of any wrong information furnished by the bidder or an 
+adverse fact, purposely hidden, then the contract executed with the selected Bidder will 
+be terminated along with invocation of the PBG. In addition, the agency may be 
+blacklisted for a period of minimum 3 (Three) years and a fraud case may be filed against 
+the Directors/ Owners of the bidder. 
+7.3. Commercial BID: 
+The commercial bid will be opened and evaluated only the technically qualified bidders. 
+The commercial bid will be evaluated by proceedings of RA on L-1 price of net total price 
+basis and Bank reserve the right to negotiate with L-1 price to finalize the negotiated L-1 
+price. Bank does not bind itself to accept the lowest or any tender at all. Bank also reserves 
+the right to negotiate with L-1 bidder without assigning any reasons thereof. 
+ 
+Section-8-LIABILITY, OBLIGATION AND COMPLIANCE 
+8.1. LIABILITIES OF THE BANK: 
+This tender is not an offer of the Bank, but an invitation for Bidder’s responses.  No 
+contractual obligations on behalf of the Bank, whatsoever, shall arise from the tender 
+process unless and until a formal contract is signed and executed by duly authorized 
+officers of the Bank and the Bidder.  However, until a formal contract is prepared and
+
+===== PAGE 10 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 10 
+executed, this offers together, notification of award of contract and Bidder’s written 
+acceptance thereof shall constitute a binding contract with the vendor. 
+ 
+8.2. FURNISHING OF INFORMATION 
+The Bidder is expected to examine all instructions, forms, terms and specifications in these 
+documents.  Failure to furnish all information required by the documents or to submit a bid 
+not substantially responsive to the documents in every respect, will be at the Bidder's risk 
+and may result in the rejection of its bid.  
+8.3. AUTHENTICATION OF ERASURES / OVERWRITING ETC 
+Any inter-lineation, erasures, or overwriting shall be valid only if the person or persons 
+signing the bid initial them. 
+8.4. AMENDMENTS TO TENDER TERMS AND CONDITIONS 
+Banks reserves its right to issue any amendments to the terms and conditions, specification 
+of the tender at any time prior to the deadline for opening of the technical bids.  
+8.5. CONFIDENTIALITY & NON-DISCLOSURE AGREEMENT: 
+Successful bidder and its employees will strictly under no circumstances, to communicate 
+or allow to be communicated to any person or divulge in any way, any information 
+relating to the ideas, the concepts, know-how, techniques, data, facts, figures and 
+information whatsoever concerning or relating to the Bank and its affairs to which the said 
+employees have access in the course of the performance of the contract.   
+8.6. CONTACTING THE BANK 
+Any effort by a Bidder to influence the Bank in its decisions on bid evaluation, bid 
+comparison or contract award will result in the rejection of the Bidder's bid. 
+8.7. FORMATION OF CONTRACT & EXECUTION OF AGREEMENT.  
+Acceptance of the offer letter constitutes a valid contract. Successful bidder shall enter 
+into a formal agreement with the Bank detailing terms and conditions set out in this tender 
+and in offer letter. However, until an agreement is signed by both the parties, contract so 
+constituted as detailed in this clause shall be construed as Agreement and shall be 
+applicable, after which both will be applicable. 
+8.8. ASSIGNMENT & SUBCONTRACTING 
+The Successful Bidder/s shall not assign or subcontract, in whole or in part, its obligations to 
+perform under this Contract, except with the Bank's prior written consent. 
+8.9. TERMINATION CLAUSE 
+A. TERMINATION FOR DEFAULT 
+The Bank, without prejudice to any other remedy for breach of Contract, shall give 
+written notice of default to the Bidder with a cure period of 30 days. After 30 days if Bank 
+is not satisfied with the response, may terminate the Contract in whole or in part: 
+a) 
+If the Bidder fails to deliver any or all of the solution within the period(s) specified in 
+the Purchase Order, or within any extension thereof granted by the Bank or  
+ 
+b) 
+If the Bidder fails to perform any other obligations(s) under the Contract. 
+In the event of the Bank terminating the Contract in whole or in part pursuant to clause 
+related to project timelines, the Bank may procure, upon such terms and in such manner, 
+as it deems appropriate, goods and related services, similar to those undelivered, and 
+the vendor shall be liable to the Bank for any excess costs for such work subject to the
+
+===== PAGE 11 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 11 
+maximum cap of 10% of the undelivered portion. However, the vendor shall continue 
+performance of the Contract to the extent not terminated. 
+B. TERMINATION FOR INSOLVENCY 
+ The Bank may at any time terminate the Contract by giving written notice with a cure 
+period of 30 days to the Bidder, if the Bidder becomes bankrupt or otherwise insolvent. If 
+the bank is not satisfied with the bidder’s reply, bank may terminate the contract. 
+Termination in this case will be without compensation to the Bidder, provided that such 
+termination will not prejudice or affect any right of action or remedy, which has accrued 
+or will accrue thereafter to the Bank. 
+C. TERMINATION FOR CONVENIENCE 
+The Bank, by written notice of not less than 90 (ninety) days, may terminate the Contract, 
+in whole or in part, for its convenience. In the event of termination of the Agreement for the 
+Bank’s convenience, bidder shall be entitled to receive payment for delivering and 
+installation of the Inverter & Battery system up to the effective date of termination. It is also 
+clarified that the Vendor shall not be entitled to terminate the contract. 
+D. TERMINATION FOR OTHER ACTIONS 
+The bank has the right to terminate the agreement with immediate effect if the Bidder is 
+blacklisted or in case any fraud, forgery, theft, robbery or any wrongful action/ inaction or 
+breach of this agreement caused by Bidder or its agents or its employees.  
+E. TERMINATION FOR VIOLATION OF INTEGRITY PACT 
+The bank has the right to terminate the agreement with immediate effect if Integrity Pact is 
+violated by the bidder during the currency of the contract. 
+8.10. FORCE MAJEURE 
+Notwithstanding the provisions of the clauses, the Bidder shall not be liable for penalty or 
+termination for default if and to the extent that it’s delay in performance or other failure to 
+perform its obligations under the Contract is the result of an event of Force Majeure. For 
+purposes of this clause, "Force Majeure" means an event beyond the control of the Bidder 
+and not involving the Bidder's fault or negligence and not foreseeable. Such events may 
+include, but are not restricted to, wars or revolutions, fires, floods and epidemics. 
+If a Force Majeure situation arises, the Bidder shall promptly notify the Bank in writing of 
+such condition and the cause thereof.  Unless otherwise directed by the Bank in writing, 
+the Bidder shall continue to perform its obligations under the Contract as far as is 
+reasonably practical and shall seek all reasonable alternative means of performance not 
+prevented by the Force Majeure event. 
+Similarly, Bank shall also be not liable for any delay or failure in providing required 
+infrastructure or support to the successful bidder to perform its obligations under the 
+contract where such delay or failure is the result of an event of Force Majeure. For 
+purposes of this clause, "Force Majeure" means an event beyond the control of the Bank 
+and not involving the Bank's fault or negligence and not foreseeable. Such events may 
+include, but are not restricted to, wars or revolutions, fires, floods, pandemic and 
+epidemics. 
+ 
+8.11. LIMITATION OF LIABILITY: 
+The liability of bidder under the scope of this tender (including all indemnities) is limited to 
+the value of the relevant order.
+
+===== PAGE 12 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 12 
+8.12. COMPLIANCE TO LABOUR ACT:  
+As per Government (Central / State) Minimum Wages Act in force, it is imperative that all 
+the employees engaged by the bidder are being paid wages / salaries as stipulated by 
+government in the Act.  
+8.13. OTHER TERMS AND CONDITIONS  
+a. The Bank shall have the right to withhold any payment due to the successful bidder(s) in 
+case of delays or defaults on the part of the successful bidder. Such withholding of 
+payment shall not amount to a default on the part of the Bank.  
+ 
+b. Successful bidder shall hold the Bank, its successors, Assignees and administrators fully 
+indemnified and harmless against loss or liability, claims actions or proceedings, if any, 
+that may arise from whatsoever nature caused to the Bank through the action of its 
+technical resources, employees, agents, contractors, subcontractors (if permitted by 
+the bank) etc. However, the successful bidder(s) would be given an opportunity to be 
+heard by the Bank prior to making of a decision in respect of such loss or damage.  
+c. Successful bidder(s) shall be responsible for managing the activities of its personnel and 
+will be accountable for both.  
+d. The indemnification is only a remedy for the Bank. The successful bidder(s) is not 
+absolved from its responsibility of complying with the statutory obligations as specified 
+above. Indemnity would be limited to court awarded damages and shall exclude 
+indirect, consequential and incidental damages. However, indemnity would cover 
+damages, loss or liabilities suffered by the Bank arising out of claims made by its 
+customers and/or regulatory authorities.  
+e. Successful bidder(s) shall be held entirely responsible for the security and the protection 
+of their workers at all times inclusive of non-working hours. They shall be deemed to 
+have included for all costs associated therewith, including cost of insurance, medical 
+expenses etc. if any. Successful bidder(s) shall inform all his employees, technical 
+resources, employees, agents, contractors, subcontractors etc. associated in execution 
+of the work awarded under this tender to work in the specified area and they should not 
+move around at other places of premises without any specific reason.  
+f. Successful bidder(s) or its employees / technical resources shall not store or allow to 
+store in the Bank’s premises any goods, articles or things of a hazardous, inflammable, 
+combustible, corrosive, explosive or toxic nature.  
+g. Successful bidder(s) and its employees, technical resources shall provide full co-
+operation to other agencies working in the premises and shall follow the instruction of 
+site in charge. No extra claims shall be entertained on account of any hindrance in 
+work.  
+h. Successful bidder(s) shall not be entitled to any compensation for any loss suffered by it 
+on account of delays in commencing or executing the work, whatever the cause of 
+delays may be including delays arising out of modifications to the work entrusted to it 
+for other trades of the Project or in commencement or completion of such works or for 
+any other reason whatsoever and the Bank shall not be liable for any claim in respect 
+thereof.  
+i. It is well defined and understood that the labour or any employee or technical 
+resources of the successful bidder(s) will have no right for claim of employment on the 
+Bank.  
+j. No extra claim shall be entertained on account of all the redo of work on account of 
+successful bidder(s)’s negligence and resulting into make good of the damages or 
+damaged portions during executing the job. All such cost shall be borne by the 
+successful bidder(s).  
+k. Successful bidder(s) shall indemnify the Bank from all the acts & deeds on account of 
+negligence by his employees, or any person acting on his behalf.
+
+===== PAGE 13 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 13 
+l. Successful bidder(s) shall take all risk Insurance coverage for its employees, technical 
+resources or any person acting on his behalf during the contract period to cover 
+damages, accidents and death or whatever may be.  
+m. Successful bidder(s) should indemnify the Bank for Intellectual Property Rights (IPR) / 
+copy right violation, confidentiality breach, etc., if any.  
+n. Successful bidder(s) should indemnify the Bank from any accident and/or loss of life and 
+property and/or physically incapacitating of Staff, Vendor, or any Visitor due to 
+accidents caused by the system, if any, especially during process of its testing and 
+commissioning. 
+o. The Bank ascertains and concludes that everything as mentioned in the tender 
+document or its addendum circulated to the bidders and responded by the bidders 
+have been quoted for by the bidders, and there will be no extra cost associated with 
+the same in case the successful bidder(s) has not quoted for the same. 
+8.14. RESOLUTION OF DISPUTES 
+The Bank and the successful bidder(s) shall make every effort to resolve amicably by direct 
+informal negotiations any disagreement or dispute between them on any matter 
+connected with the contract or in regard to the interpretation of the context thereof. 
+In case of any disagreement or dispute between the Bank and the successful bidder 
+which remains unresolved after discussions, the dispute will be resolved in a manner as 
+outlined hereunder. 
+In the event of any dispute between the bank and the contractor relating to those 
+contracts where Integrity Pact is applicable, in case both the parties are agreeable, they 
+shall try to settle dispute through mediation before the IEM in a time bound manner. The 
+fees/expenses for dispute resolution shall be equally shared by both Bank and successful 
+bidder. 
+In case the dispute remains unresolved even after mediation by the panel of Independent 
+External Monitors,  such differences and disputes shall be referred, at the option of either 
+party, to the arbitration of one single arbitrator to be mutually agreed upon and in the 
+event of no consensus, the arbitration shall be done by three arbitrators, one to be 
+nominated by the Bank, one to be nominated by the successful bidder and the third 
+arbitrator shall be nominated by the two arbitrators nominated as above. Such submission 
+to arbitration will be in accordance with the Arbitration and Conciliation Act 1996. Upon 
+every or any such reference the cost of and incidental to the references and award shall 
+be at the discretion of the arbitrator or arbitrators or Umpire appointed for the purpose, 
+who may determine the amount thereof and shall direct by whom and to whom and in 
+what manner the same shall be borne and paid. In case of Arbitration the same shall be 
+done in accordance with the Rules of Arbitration of the “SCOPE” and the award made in 
+pursuance thereof shall be final and binding on the parties. Courts of Bhubaneswar city 
+shall alone have jurisdiction to the exclusion of all other courts, in respect of all differences 
+and disputes envisaged above. 
+8.15. CORRUPT AND FRAUDULENT PRACTICES: 
+ 
+a) 
+As per Central Vigilance Commission (CVC) directives, it is required that 
+Bidders/Suppliers/Contractors observe the highest standard of ethics during the 
+procurement and execution of such contracts in pursuance of this policy:  
+b) 
+“Corrupt Practice” means the offering, giving, receiving or soliciting of anything of 
+values to influence the action of an official in the procurement process or in contract 
+execution  
+AND 
+c) 
+“Fraudulent Practice” means a misrepresentation of facts in order to influence a 
+procurement process or the execution of contract to the detriment of the Bank and
+
+===== PAGE 14 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 14 
+includes collusive practice among Bidders (prior to or after bid submission) designed to 
+establish bid prices at artificial non-competitive levels and to deprive the Bank of the 
+benefits of free and open competition.  
+d) 
+The Bank reserves the right to reject a proposal for award if it determines that the 
+Bidder recommended for award has engaged in corrupt or fraudulent practices in 
+competing for the contract in question.  
+ 
+Bank reserves the right to declare a firm ineligible, either indefinitely or for a stated period 
+of time, to be awarded a contract if at any time it determines that the firm has engaged in 
+corrupt or fraudulent practices in competing for or in executing the contract. 
+8.16. EXIT CLAUSE 
+ 
+The Bank reserves the right to cancel the contract in the event of happening one or more 
+of the following conditions: 
+1. Failure of the successful bidder to accept the contact/work order.  
+2. Delay in completing implementation/customization and acceptance tests/ checks 
+beyond the specified periods; 
+3. Serious discrepancy in functionality to be provided or the performance levels which 
+have an impact on the functioning of the solution. 
+ 
+I/We hereby declare that I/We have read carefully and understood the above instructions 
+and terms and conditions for the guidance and the same will be binding upon me/we in 
+case the work is entrusted to me/us.  
+ 
+ 
+ 
+ 
+Signature of Authorized Person
+
+===== PAGE 15 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 15 
+Section-9 
+Annexure- A 
+Bidder Information 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+Details of the Bidder 
+1 
+Name of the Bidder  
+ 
+2 
+Proprietary / Partnership / 
+Private Limited /LLP/ Public 
+Limited / 
+Please enclose a copy Certificate of incorporation/ 
+Registration / Partnership deed 
+3 
+Year of Establishment/Details 
+of Incorporation of the 
+Company. (NB: Date of 
+Commencement of Business – 
+In case of Company) 
+Date: 
+Ref# 
+4 
+Details 
+of 
+Key 
+/ 
+Senior 
+Officials 
+/ 
+Directors 
+/ 
+Technical Officer 
+Name  Designation 
+Qualification Experience 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5 
+Registered Office Address 
+with details (in anywhere in 
+Odisha) 
+Address 
+ 
+Mobile No. 
+ 
+Phone No 
+ 
+Email ID 
+ 
+6 
+Contact 
+details 
+for 
+correspondence 
+in 
+connection with tender 
+Address 
+ 
+Mobile No. 
+ 
+Phone No 
+ 
+Email ID 
+ 
+7 
+Valid Goods and Service 
+Tax registration no.  
+(Please enclose copy of Registration Certificate) 
+ 8 
+Permanent 
+Account 
+Number (PAN) 
+ 
+ 
+ 
+ 
+ 
+ 
+(Signature of the Bidder) 
+Name 
+Designation 
+Seal 
+Date:
+
+===== PAGE 16 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 16 
+Annexure- B  
+Declaration for Clean Track Record (No black listed) 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+To 
+The General Manager, 
+General Administration Department  
+Odisha Grameen Bank, Head Office,  
+AT- Gandamunda, P.O. – Khandagiri,  
+Bhubaneswar – 751030. 
+ 
+Sir, 
+I have carefully gone through the Terms & Conditions contained in the TENDER document 
+for 
+selection 
+of 
+vendor 
+for 
+“TENDER 
+FOR 
+SUPPLY, 
+INSTALLATION, 
+TESTING 
+& 
+COMMISSIONING OF INVERTER & BATTERY SYSTEM AT VARIOUS BRANCHES/OFFICES OF 
+ODISHA GRAMEEN BANK. 
+ 
+I hereby declare that my company has not been debarred/black listed by 
+RBI/PSUs/PSBs/Odisha Grameen Bank/Private Banks/any Organization during last 3 
+years in India / abroad. I further certify that I am competent officer and duly 
+authorized by my company to make this declaration. 
+ 
+Yours faithfully, 
+ 
+ 
+ 
+(Signature of the Bidder) 
+Name 
+Designation 
+Seal 
+Date: 
+Business Address:
+
+===== PAGE 17 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 17 
+Annexure- C 
+ Declaration for Acceptance of scope of work and tender Terms and Conditions 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+To 
+The General Manager, 
+General Administration Dept, 
+Odisha Grameen Bank, Head Office,  
+AT- Gandamunda, P.O. – Khandagiri,  
+Bhubaneswar – 751030. 
+ 
+Dear Sir, 
+ 
+I have carefully gone through the scope of work and tender Terms and Conditions 
+contained in the tender document for selection of vendor for “TENDER FOR 
+SUPPLY, INSTALLATION, TESTING & COMMISSIONING OF INVERTER & BATTERY SYSTEM 
+AT VARIOUS BRANCHES/OFFICES OF ODISHA GRAMEEN BANK”. 
+ 
+I declare that all the provisions of this Tender Document are acceptable to my 
+company/Firm. I further certify that I am an authorized signatory of my 
+company/Firm and am, therefore, competent to make this declaration. 
+ 
+Yours faithfully, 
+ 
+ 
+(Signature of the Bidder) 
+Name 
+Designation 
+Seal 
+Date: 
+Business Address:
+
+===== PAGE 18 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 18 
+ 
+Annexure-D-Specification 
+ 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+ODISHA GRAMEEN BANK 
+HEAD OFFICE- BHUBANESWAR 
+ 
+1.TECHNICAL SPECIFICATIONS REQUIRED FOR THE INVERTER 
+ 
+Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA 
+Years Of Warranty: 4 Years Warranty 
+ 
+The technical specifications of a standard Inverter of 2.0KV (Pure sign wave) are 
+detailed in the comprehensive parameters table below. 
+ 
+Parameter 
+Category 
+Technical Specification 
+Standard Value / Details 
+Compliance 
+Yes & No 
+Capacity & Power 
+Rated Capacity 
+2.0 kVA / 1600  
+  
+  
+Output Efficiency:  
+80-90% or Higher 
+  
+Input Specifications 
+Nominal Input Voltage 
+1 phase 180V -260V, 50 Hz AC 
+mains 
+  
+Output 
+Specifications 
+Output Voltage (Inverter 
+Mode) 
+1 phase 220V +/- 10 V, 50 Hz AC 
+  
+  
+Output Waveform 
+Pure Sine Wave 
+  
+  
+Transfer 
+/ 
+Changeover 
+Time 
+≤ 15 milliseconds (Mains to UPS) 
+  
+Battery 
+Configuration 
+DC System Voltage 
+24V DC (02 Nos. 12V Battery) 
+  
+  
+Supported Battery Types 
+Tall Tubular 
+  
+  
+Recommended 
+Battery 
+Capacity 
+200Ah 
+  
+  
+Charging Current 
+Intelligent Auto Charging system 
+  
+Protection Systems 
+Electrical Protection 
+Overload, Short-circuit, Phase-
+reversal 
+  
+  
+Battery Protection 
+Deep discharge, Over-charge, 
+Low battery cut-off 
+  
+Physical 
+& 
+Environmental 
+Cooling System 
+Intelligent Cooling Fan (Auto-
+start) 
+  
+  
+Operating Temperature 
+-10°C to +45°C 
+  
+  
+Efficiency 
+> 80% to 90% or Higher 
+  
+ 
+Display 
+LCD/LED 
+display 
+for 
+battery 
+status, load and fault indications
+
+===== PAGE 19 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 19 
+ 
+2.TECHNICAL SPECIFICATIONS REQUIRED FOR THE BATTERY 
+ 
+Make: Exide/Luminous/V-Guard/Microtek/Amara raja/ UTL/ KALORIE/OKAYA 
+Type of battery: Tall tubular lead acid 
+Years Of Warranty: 4 Years Warranty (Free Replacement) 
+ 
+ 
+2.A. General & Electrical Specifications For 200 Ah Battery 
+ 
+Parameter 
+Technical Specification 
+Compliance  
+Yes / No 
+Nominal Voltage 
+12V 
+  
+Rated Capacity 
+200 Ah @ C10/C20 rates 
+  
+Battery Type 
+Tall Tubular /Lead-Acid 
+  
+Number of Cells 
+6 Cells  
+  
+Physical & Structural Specifications  
+Parameter 
+Average Value (Approximate) 
+  
+Length 
+502 mm to 505 mm 
+  
+Width 
+186 mm to 192 mm 
+  
+Height (up to Terminal) 
+420 mm to 440mm 
+  
+Filled Weight (with Electrolyte) 
+60 kg to 65 kg (±5%) 
+  
+Vent Plug Type 
+6 Float/Water Level Indicators for easy monitoring 
+  
+3. Operational & Environmental Parameters 
+Parameter 
+Average Value (Approximate) 
+  
+Self-Discharge Rate 
+Extremely low (< 3% per month at 27°C) 
+  
+Water Loss 
+Minimal (Ultra-low maintenance requirements) 
+  
+Applications 
+Ideal for Office Inverters and heavy-duty backups 
+  
+ 
+TECHNICAL SPECIFICATIONS REQUIRED FOR INVERTER BATTERY TROLLEY 
+ 
+SL 
+NO 
+General Specifications 
+Technical Specification 
+Compliance 
+Yes / No 
+1 
+Material Type 
+PVC (Polyvinyl Chloride) 
+ 
+2 
+Number of Battery Space 
+2 
+ 
+3 
+Suitable Battery Type 
+Tall Tubular 
+ 
+4 
+Assembling Required 
+YES 
+ 
+5 
+Loading Capacity (in Kg) 
+150-200 or Higher 
+ 
+6 
+Wheel Lock 
+YES 
+ 
+ 
+ 
+NOTE: 
+ 
+Tenderer is to essentially give the name of the company whose product is to be supplied. 
+The product brochure which indicates the specification must be submitted with the 
+technical bids. 
+ 
+ 
+ 
+ 
+ 
+Signature of Authorized Signatory
+
+===== PAGE 20 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 20 
+ 
+No Relationship Certificate- Annexure-E 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+To 
+The General Manager, 
+General Administration Department  
+Odisha Grameen Bank, Head Office,  
+AT- Gandamunda, P.O. – Khandagiri,  
+Bhubaneswar – 751030. 
+ 
+ 
+                                                           (On Bidder’s Letterhead) 
+1. I/We hereby certify that I/We* am/are* related/not related (*) to any officer of 
+Odisha Grameen bank/Indian Overseas Bank. (If related provide the details of the 
+employee) 
+2. I/We* am/are* aware that, if the facts subsequently proved to be false, Bank 
+shall blacklist for 3years. 
+3. I/We also note that non-submission of this certificate will render my / our tender 
+liable for rejection. 
+ 
+ 
+Date: 
+Authorized Signatory 
+Name: 
+Place: 
+Designation: 
+Contact No.:
+
+===== PAGE 21 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 21 
+Annexure -F 
+ 
+                          PROFORMA OF BANK GUARANTEE (PERFORMANCE) 
+To 
+General Manager  
+Odisha Grameen Bank, 
+General Administration Department  
+Gandamunda, Bhubaneswar - 751030 
+ 
+THIS GUARANTEE AGREEMENT executed at ___________ this ________ day of   ________ Two Thousand 
+Eighteen  BY: ______________________ Bank, (*) a body corporate constituted under Banking 
+Companies Acquisition and Transfer of Undertakings Act, 1970, having its Registered Office/ Head 
+Office at ______________, and a Branch Office at ______________________________________________ 
+(hereinafter referred to as “the Guarantor”, which expression shall, unless it be repugnant to the 
+subject, meaning or context thereof, be deemed to mean and include its successors and assigns) 
+IN FAVOUR OF: 
+ 
+Odisha Grameen Bank, a body corporate constituted under Regional Rural Bank  Act, 1976, having 
+its Head Office at Gandamunda ,Khandagiri, Bhubaneswar 751030 (hereinafter referred to as 
+“Bank”, which expression shall unless it be repugnant to the subject, meaning or context thereof, be 
+deemed to mean and include its successors and assigns), 
+1. 
+WHEREAS the Bank,  on  _____________________  has  concluded  a  Contract  with  
+___________________ a company within the meaning of the Companies Act, 1956 (1 of 1956) and 
+having its registered office at ______________________________ for supply of Inverter and battery 
+system and installation at its Branches/Offices and other offices located across the State of Odisha. 
+2. 
+AND WHEREAS pursuant to the Bid Documents, purchase order, and the other related 
+documents (hereinafter collectively referred to as “the said documents”), the Bank has agreed to 
+purchase from M/s…………………………….………………………who has agreed to provide to the Bank 
+…………………. the said Inverter and battery system, more particularly described in the said 
+documents, subject to payment of the price as stated in the said documents and also subject to the 
+terms, conditions, covenants, provisions and stipulations contained in the said documents. 
+3. 
+AND WHEREAS pursuant to the above arrangement, the Bank, has concluded a Contract, 
+with M/s. ………………………… on ………. (Hereinafter referred to as “the Vendor” which expression 
+shall unless it be repugnant to the subject, meaning or context thereof, be deemed to mean and 
+include its successors and assigns), subject to the terms and conditions contained in the said 
+documents and the vendor has duly confirmed the same.  
+4. 
+AND WHEREAS in terms of the Contract stated in the said documents, the vendor has agreed 
+to warrant comprehensive maintenance of the entire Inverter and battery system including the 
+System, software, components and accessories supplied and to provide an unconditional and 
+irrevocable performance bank guarantee, in favour of the Bank, from a Scheduled Commercial 
+Bank other than Odisha Grameen Bank acceptable to the Bank for securing the Bank towards 
+faithful observance and performance by the vendor of the terms, conditions, covenants, stipulations, 
+provisions of the Contract/the said documents.  
+5. 
+AND WHEREAS at the request of the Vendor, the Guarantor has agreed to guarantee the 
+Bank, payment of Rs. ___________ (Rupees _________ __________________ only) being 8% of the 
+contract value towards faithful observance and performance by the Vendor of the terms of the 
+Contract.  
+NOW THEREFORE THIS AGREEMENT WITNESSETH AS FOLLOWS: 
+In consideration of the premises, the Guarantor hereby unconditionally, absolutely and irrevocably 
+guarantees the Bank as follows:  
+6. 
+The Guarantor hereby guarantees and undertakes to pay, on demand, to the Bank at its 
+office at Bhubaneswar forthwith, an amount of Rs ………………..(the amount equal to 10% of the 
+order value or any part thereof, as the case may be), as aforesaid due to the Bank from the Vendor, 
+towards any loss, costs, damages, etc. suffered by the Bank on account of default of the Vendor in 
+providing comprehensive maintenance as per the warranty and contractual terms and in the 
+observance and performance of other terms, conditions, covenants, stipulations, provisions of the 
+Contract, without any demur, reservation, contest, recourse or protest or without any reference to 
+the 
+Vendor. Any such demand or claim made by the Bank, on the Guarantor shall be final, conclusive 
+and binding notwithstanding any difference or any dispute between the Bank and the Vendor or
+
+===== PAGE 22 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 22 
+any dispute between the Bank and the Vendor pending before any Court, Tribunal, Arbitrator, or any 
+other authority. 
+1. 
+The Guarantor agrees and undertakes not to revoke this Guarantee during the currency of 
+these presents, without the previous written consent of the Bank and further agrees that the 
+Guarantee herein contained shall continue to be enforceable until and unless it is discharged earlier 
+by the Bank, in writing.  
+2. 
+The Bank shall be the sole judge to decide whether the Vendor has failed to perform the 
+terms of the Contract in providing comprehensive maintenance as per the warranty and 
+contractual terms by the Vendor to the Bank, and on account of the said failure what amount has 
+become payable by the Vendor to the Bank under this Guarantee. The decision of the Bank in this 
+behalf shall be final, conclusive and binding on the Guarantor and the Guarantor shall not be 
+entitled to demand the Bank to establish its claim under this Guarantee but shall pay the sums 
+demanded without any objection, whatsoever.  
+3. 
+To give effect to this Guarantee, the Bank, may act as though the Guarantor was the 
+principal debtor to the Bank  
+4. 
+The liability of the Guarantor, under this Guarantee shall not be affected by  
+i) 
+any change in the constitution or winding up of the Vendor or any absorption, merger or 
+amalgamation of the Vendor with any other company, corporation or concern; or  
+ii) 
+any change in the management of the Vendor or takeover of the management of the 
+Vendor by the Government or by any other authority; or  
+iii) 
+acquisition or nationalization of the Vendor and/or of any of its undertaking(s) pursuant to 
+any law; or  
+iv) 
+any change in the constitution of the Bank / Vendor; or  
+v) 
+any change in the set up of the Guarantor which may be by way of change in the 
+constitution, winding up, voluntary or otherwise, absorption, merger or amalgamation or otherwise; 
+or  
+vi) 
+the absence or deficiency of powers on the part of the Guarantor to give Guarantees 
+and/or Indemnities or any irregularity in the exercise of such powers.  
+5. Notwithstanding anything contained herein: 
+i)  Our liability under this Bank guarantee shall not exceed   Rs___________  (Rupees __________________ 
+only);  
+ii) This Bank guarantee shall be valid up to ………..; and   
+iii) We are liable to pay the guaranteed amount or any part thereof under this Bank guarantee only 
+and only if you serve upon us a written claim or demand on or before _____________(**)   
+6. 
+For all purposes connected with this Guarantee and in respect of all disputes and differences 
+under or in respect of these presents or arising there from the courts of Bhubaneswar city where the 
+Bank has its Head Office shall alone have jurisdiction to the exclusion of all other courts.  
+IN WITNESS WHEREOF the Guarantor has caused these presents to be executed on the day, month 
+and year first herein above written as hereinafter appearing.  
+ 
+SIGNED AND DELIVERED BY the within named Guarantor, 
+ 
+______________________, by the hand of Shri.___________________________, its authorised official. (*) To 
+be suitably altered depending on the nature of constitution of the bank that issues the guarantee. 
+(**) There shall be a claim period of 60 Days from the date of expiry of the guarantee. Hence the 
+date should be 60 Days from the date of expiry of guarantee.
+
+===== PAGE 23 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 23 
+Annexure G - Details of support infrastructure available with Bidder 
+(To be submitted on the letter head of the bidder signed by Authorized Signatory) 
+ 
+To 
+General Manager  
+Odisha Grameen Bank, 
+General Administration Department  
+Gandamunda, Bhubaneswar - 751030 
+ 
+DETAILS OF SUPPORT INFRASTRUCTURE AVAILABLE WITH BIDDER 
+ 
+S N 
+ 
+Location Details 
+Contact details 
+with names, 
+address, contact 
+Number, e-mail 
+ID etc. 
+Specify whether direct 
+service centres or 
+exclusive franchisee 
+service centres or 
+authorized service 
+centres 
+Number of 
+Service 
+Engineers 
+attached 
+ 
+PF No. of 
+The Service 
+Engineer 
+ 
+1 
+BALASORE 
+ 
+ 
+ 
+ 
+2 
+BARIPADA 
+ 
+ 
+ 
+ 
+3 
+CHANDIKHOLE 
+ 
+ 
+ 
+ 
+4 
+CUTTACK 
+ 
+ 
+ 
+ 
+5 
+DHENKANAL 
+ 
+ 
+ 
+ 
+6 
+KEONJHAR 
+ 
+ 
+ 
+ 
+7 
+KHURDA 
+ 
+ 
+ 
+ 
+8 
+PIPLI/PURI 
+ 
+ 
+ 
+ 
+9 
+BARGARH 
+ 
+ 
+ 
+ 
+10 
+BERHAMPUR 
+ 
+ 
+ 
+ 
+11 
+RAYAGADA 
+ 
+ 
+ 
+ 
+12 
+BOLANGIR 
+ 
+ 
+ 
+ 
+13 
+BHAWANIPATNA 
+ 
+ 
+ 
+ 
+14 
+SAMBALPUR 
+ 
+ 
+ 
+ 
+15 
+JEYPORE 
+ 
+ 
+ 
+ 
+16 
+PHULBANI 
+ 
+ 
+ 
+ 
+ 
+ 
+We hereby certify that the details of direct service centres or exclusive franchisee service 
+centres or authorized service centres mentioned above are of our own. 
+ 
+ 
+Authorized Signatory                              Name and Designation                        Office Seal 
+ 
+Place: 
+Date:
+
+===== PAGE 24 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 24 
+Section-10                                                                                
+Annexure-H-Commercial Bid 
+(This letter should be on letter head of bidder duly signed and stamped by authorized 
+signatory) 
+TO, 
+The General Manager  
+Odisha Grameen Bank 
+General Administration Department 
+Head Office, Gandamunda, Bhubaneswar-751030  
+ 
+Dear Sir, 
+ 
+Subject: Commercial Price for Procurement of Inverter & Battery system. 
+Bid Reference Number:  
+ Dated:  
+ for 
+Supply, 
+installation and commissioning of Inverter & Battery system at various Branches/ Offices 
+of Odisha Grameen Bank 
+We confirm that we have quoted Rs.  
+ (Price quoted on Total cost to 
+Odisha Grameen Bank ) as our final lump sum price during the Commercial 
+Bid through tender. The price breakup for the same is as under: 
+* Including all applicable taxes and GST. 
+We understand and note that quantity mentioned above is notional and for illustration 
+purpose only to arrive at L-1 bidder. Actual quantity may vary at the time of issue of work 
+order which shall be issued to L-1 vendor separately though letter/e-mail by Bank. 
+We confirm that we have quoted price per unit inclusive of all taxes, levies, duties (if any) 
+including charges related to freight, insurance, forwarding, packing, pickup, labour, 
+transportation, 
+and 
+visiting 
+charges for 
+Supply, 
+Transportation 
+Installation, 
+Testing, 
+Commissioning of Inverter & Battery system. 
+selected bidder. 
+Place: 
+Date: 
+Seal & Signature of the bidder 
+ 
+ 
+S N 
+DESCRIPTION OF ITEMS 
+QTY/UNIT 
+(A) 
+UNIT RATE 
+(IN RS.) (B) 
+TOTAL AMOUNT 
+EXCL. GST 
+(A)X(B)=(C) 
+GST 
+(D) 
+TOTAL AMOUNT 
+INCL. GST (IN RS.) 
+(C+D) =(E) 
+1 
+2.0 VA Pure Sine 
+wave Inverter 
+960 
+ 
+ 
+ 
+ 
+2 
+Lead Acid Tall tubular 
+Battery 200Ah 
+1920 
+ 
+ 
+ 
+ 
+3 
+Inverter Battery Trolley 
+(for 2 batteries) 
+960 
+ 
+ 
+ 
+ 
+4 
+Supply, Installation, testing & commissioning of Inverter & Battery system at 960 
+locations. This work includes every work and materials related to the job including Half 
+yearly preventive maintenance of battery system. As this is an All-inclusive job, no 
+extra payment shall be made on any account. 
+5 
+Total 
+ 
+ 
+ 
+ 
+ 
+Total figures in words:
+
+===== PAGE 25 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 25 
+APENDIX-1-LIST OF BRANCHES/OFFICES ADDRESS  
+ 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+1 
+BALASORE 
+RO BALASORE 
+AT - KUTCHERY ROAD, POST - BALASORE 
+BALASORE SADAR 
+756001 
+2 
+NIZAMPUR 
+RO BALASORE 
+AT - AT/PO-NIZAMPUR, POST - NIZAMPUR 
+REMUNA 
+756003 
+3 
+KHANTAPADA 
+RO BALASORE 
+AT - KHANTAPADA, POST - KHANTAPADA 
+REMUNA 
+756043 
+4 
+HALADIPADA 
+RO BALASORE 
+AT - HALADIPADA, POST - HALADIPADA 
+BALASORE SADAR 
+756027 
+5 
+DHARAMPUR 
+RO BALASORE 
+AT - DHARAMPUR, POST - RAJ BERHAMPUR 
+NILAGIRI 
+756058 
+6 
+BALARAMGUDI 
+RO BALASORE 
+AT - BALARAMGUDI, POST - BALARAMGUDI 
+BALASORE SADAR 
+756025 
+7 
+AVANA 
+RO BALASORE 
+AT - AVANA, POST - AVANA 
+BAHANAGA 
+756051 
+8 
+SANTARAGADIA 
+RO BALASORE 
+AT - SANTARAGADIA, POST - SANTARAGADIA 
+OUPADA 
+756042 
+9 
+BETADA 
+RO BALASORE 
+AT - BETADA, POST - BETADA 
+BASUDEVPUR 
+756168 
+10 
+SAJANAGARH 
+RO BALASORE 
+AT - AT-SAJANAGARH, POST - PO-SAJANAGARH 
+NILAGIRI 
+756041 
+11 
+DUNGURA 
+RO BALASORE 
+AT/PO - DUNGURA 
+KHAIRA 
+756182 
+12 
+BARIKPUR 
+RO BALASORE 
+AT - BARIKPUR, POST - BARIKPUR 
+BHANDARIPOKHARI 
+756112 
+13 
+SINGLA 
+RO BALASORE 
+AT - SINGLA, POST - SINGLA 
+BALIAPAL 
+756023 
+14 
+ANANTAPUR 
+RO BALASORE 
+AT - ANANTAPUR, NEAR ANANTAPUR CHOWK, 
+POST - ANANTAPUR 
+SORO 
+756046 
+15 
+MITRAPUR 
+RO BALASORE 
+AT - MITRAPUR, POST - MITRAPUR 
+NILAGIRI 
+756020 
+16 
+AJODHYA 
+RO BALASORE 
+AT - AJODHYA, POST - AJODHYA 
+AJODHYA 
+756021 
+17 
+RASALPUR 
+RO BALASORE 
+AT - RASALPUR, POST - RASALPUR 
+BALASORE SADAR 
+756021 
+18 
+BORI 
+RO BALASORE 
+AT - AT-BARI, POST - BARI 
+SIMULIA 
+756126 
+19 
+ANKO 
+RO BALASORE 
+AT - ANKO, POST - ANKO 
+BALASORE SADAR 
+756028 
+20 
+MANDARI 
+RO BALASORE 
+AT - AT BASUDEVPUR, POST - PO BASUDEVPUR 
+BASUDEVPUR 
+756125 
+21 
+PAUNSHAKULI 
+RO BALASORE 
+AT - PAUNSHAKULI, POST - PAUNSHAKULI 
+JALESWAR 
+756081 
+22 
+PURUSOTTOMPUR 
+RO BALASORE 
+AT - PURUSOTTAMPUR, POST - BALIKHAND 
+SIMULIA 
+756166 
+23 
+CHHATRAPUR 
+RO BALASORE 
+AT - CHHATRAPUR, POST - CHHATRAPUR 
+NILAGIRI 
+756058 
+24 
+PADMAPUR 
+RO BALASORE 
+AT - PADMAPUR, POST - PADMAPUR 
+BASUDEVPUR 
+756124 
+25 
+SABRANG 
+RO BALASORE 
+AT /PO-SABRANG 
+BHADRAK 
+756123 
+26 
+KAITHAKHOLA 
+RO BALASORE 
+AT - AT/PO- KAITHAKHOLA, DIST-
+BHADRAK,756171, POST - KAITHAKHOLA 
+CHANDABALI 
+756171 
+27 
+KAMARAGAON 
+RO BALASORE 
+AT - KAMARGAON, POST - GUAGADIA 
+BASUDEVPUR 
+756124 
+28 
+BILANA 
+RO BALASORE 
+AT - NAYAPATANA, POST - GALAGANDAPUR 
+TIHIDI 
+756163 
+29 
+PALIABINDHA 
+RO BALASORE 
+AT - PALIA, POST - PALIABINDHA 
+TIHIDI 
+756167 
+30 
+CHUDAMANI 
+RO BALASORE 
+AT - CHUDAMANI, POST - CHUDAMANI 
+BASUDEVPUR 
+756125 
+31 
+GOVINDAPUR (B) 
+RO BALASORE 
+AT - GOVINDPUR, POST - GOVINDPUR 
+DHAMNAGAR 
+756116 
+32 
+KASAFAL 
+RO BALASORE 
+AT - KASAFAL, POST - KASAFAL 
+BALASORE SADAR 
+756024 
+33 
+SARTHA 
+RO BALASORE 
+AT - AT-SARTHA, POST - PO-SARTHA 
+BALASORE SADAR 
+756027 
+34 
+GANIJANG 
+RO BALASORE 
+AT/PO-GANIJANG, VIA-BONTH 
+BONTH 
+756114 
+35 
+GANDIBEDA 
+RO BALASORE 
+AT-SHYAMSUNDARPUR, PO-GANDIBED, 
+KHAIRA 
+756047 
+36 
+CHHANUA 
+RO BALASORE 
+AT - BAHABALPUR, POST - BAHABALPUR 
+BALASORE SADAR 
+756027 
+37 
+CHANDABALI 
+RO BALASORE 
+AT/PO-CHANDABALI, 
+BHOGRAI 
+756133 
+38 
+ARNAPAL 
+RO BALASORE 
+AT - ARNAPAL CHHAK, POST - ARNAPAL 
+BHADRAK 
+756116 
+39 
+NAMPO 
+RO BALASORE 
+AT - NAMPO, POST - NAMPO 
+JALESWAR 
+756034 
+40 
+KAMARDA 
+RO BALASORE 
+AT - KAMARDA, POST - KAMARDA 
+JALESWAR 
+756035 
+41 
+CHANDANESWAR 
+RO BALASORE 
+AT - CHANDANESWAR, POST - CHANDANESWAR 
+CHANDABALI 
+756085 
+42 
+BHOGARAIHAT 
+RO BALASORE 
+AT - AT- BHOGRAI, POST - PO- BHOGRAI 
+BHOGRAI 
+756038 
+43 
+KHIRACHORA 
+GOPINATH 
+RO BALASORE 
+AT - AT-DIHAREMUNA, POST - PO-KHIRACHORA 
+REMUNA 
+756018 
+44 
+VELLORA 
+RO BALASORE 
+AT - VELLORA, POST - VELLORA 
+JALESWAR 
+756030 
+45 
+KHAPARAPADA 
+RO BALASORE 
+AT - AT-KHAPARAPADA, POST - PO-SRIRAMPUR 
+ROAD 
+BALIAPAL 
+756023 
+46 
+RATEI 
+RO BALASORE 
+AT - RATEI, POST - BADAKAURDA 
+BALIAPAL 
+756024 
+47 
+DAHAMUNDA 
+RO BALASORE 
+AT - DAHAMUNDA, POST - DAHAMUNDA 
+JALESWAR 
+756079 
+48 
+RAJPUR 
+RO BALASORE 
+AT - SEKHBAD JALESWAR NEAR STATION BAZAR, 
+POST - JALESWAR 
+JALESWAR 
+756032 
+49 
+BASANTIA 
+RO BALASORE 
+AT - BASANTIA, POST - BASANTIA 
+BONTH 
+756144 
+50 
+BARUNSINGH 
+RO BALASORE 
+AT - SERGARH, POST - SERGARH 
+REMUNA 
+756060 
+51 
+AMCHUA 
+RO BALASORE 
+AT - AT-JUGADIHA PO-JAMATKULA 
+BALIAPAL 
+756083 
+52 
+JAGANNATHPUR (B) 
+RO BALASORE 
+AT/PO-JAGANNTHPUR, 
+BHADRAK 
+756100 
+53 
+MAHATABNAGAR 
+RO BALASORE 
+AT - BETALIGAON, POST - BETALIGAON 
+DHAMNAGAR 
+756119 
+54 
+SADANANDAPUR 
+RO BALASORE 
+AT - BARAMADIHA, POST - BASTA 
+BASTA 
+756029 
+55 
+LAKHANNATH 
+RO BALASORE 
+AT - LAKHANNATH, POST - LAKHANNATH 
+JALESWAR 
+756032 
+56 
+RANAKOTHA 
+RO BALASORE 
+AT-RANAKOTHA, PO-TUKURIHAZIRA 
+BHOGRAI 
+756037 
+57 
+TUDIGADIA 
+RO BALASORE 
+AT - AT-TUDIGADIA, POST - PO-TUDIGADIA 
+KHAIRA 
+756047 
+58 
+ANJI 
+RO BALASORE 
+AT - ANJI, POST - SAHASPURA 
+BAHANAGA 
+756046 
+59 
+KHIRKONA 
+RO BALASORE 
+AT - KHIRKONA, POST - KHIRKONA 
+SIMULIA 
+756168 
+60 
+BIDU 
+RO BALASORE 
+AT - KESHPUR, POST - GANDASTHAPUR 
+OUPADA 
+756042 
+61 
+OLMARA 
+RO BALASORE 
+AT - AT-BRAHMAPUR, POST - POST- OLMARA 
+JALESWAR 
+756033 
+62 
+BRAHMAPUR 
+RO BALASORE 
+AT-BRAHMAPUR,PO-ICHHAPUR, 
+BHADRAK 
+756127 
+63 
+ITI SQUIRE 
+RO BALASORE 
+AT - ITI SQUARE, POST - ITI SQUARE NEAR 
+CENTRAL SCHOOL 
+BALASORE SADAR 
+756001
+
+===== PAGE 26 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 26 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+64 
+CHOUMUKHA 
+RO BALASORE 
+AT - AT-CHOUMUKHA, POST - PO-CHOUMUKHA 
+BALIAPAL 
+756083 
+65 
+BHANDARIPOKHARI 
+RO BALASORE 
+AT - BHANDARIPOKHARI, POST - 
+BHANDARIPOKHARI 
+BHANDARIPOKHARI 
+756120 
+66 
+SORO 
+RO BALASORE 
+AT - SORO, POST - SORO 
+SORO 
+756045 
+67 
+PORT ROAD 
+RO BALASORE 
+AT -HEMKAPADA CHAKA, POST - PO-SUNHAT 
+BALASORE SADAR 
+756003 
+68 
+DHAMNAGAR 
+RO BALASORE 
+AT - AT-DHAMNAGAR, POST - PO-DHAMNAGAR 
+DHAMNAGAR 
+756117 
+69 
+NILAGIRI 
+RO BALASORE 
+AT - BALIGOHIRI, POST - NILAGIRI 
+NILAGIRI 
+756040 
+70 
+REMUNA 
+RO BALASORE 
+AT - AT-MADHIPUR PO-REMUNA 
+REMUNA 
+756019 
+71 
+TIHIDI 
+RO BALASORE 
+AT - AT - TIHIDI, POST - PO - TIHIDI 
+TIHIDI 
+756130 
+72 
+OUPADA 
+RO BALASORE 
+AT - PODAPATANA, POST - OUPADA 
+OUPADA 
+756049 
+73 
+BALIAPAL 
+RO BALASORE 
+AT/PO - PARULIA CHHAK,BALIAPAL,INFRONT OF 
+BLOCK OFFICE BALIAPAL 
+BALIAPAL 
+756026 
+74 
+MARKONA 
+RO BALASORE 
+AT - AT-MARKONA  NEAR NH-16, POST - 
+MARKONA 
+SIMULIA 
+756126 
+75 
+DOBAL 
+RO BALASORE 
+AT - DOBAL, POST - DOBAL 
+DHAMNAGAR 
+756117 
+76 
+ERAM 
+RO BALASORE 
+AT - AT-ERAM, POST - PO-ERAM 
+BASUDEVPUR 
+756162 
+77 
+BONTH 
+RO BALASORE 
+AT - BONTH, POST - BONTH 
+BONTH 
+756114 
+78 
+AGARAPADA 
+RO BALASORE 
+AT - AT-AGARAPADA, POST - PO-BTPUR 
+BONTH 
+756115 
+79 
+BARAPADA 
+RO BALASORE 
+AT - BARAPADA, POST - BARAPADA 
+BHADRAK 
+756113 
+80 
+DHUSURI 
+RO BALASORE 
+AT - AT-DHUSURI, POST - PO-DHUSURI 
+DHAMNAGAR 
+756119 
+81 
+MANJURI ROAD 
+RO BALASORE 
+AT/ PO- MANJURIROAD 
+BHANDARIPOKHARI 
+756121 
+82 
+CHANDIMAL 
+RO BALASORE 
+AT - CHANDIMAL, POST - SANAKRUSHNAPUR 
+BASUDEVPUR 
+756125 
+83 
+DHAMARA 
+RO BALASORE 
+AT - DHAMRA, POST - DHAMARA 
+CHANDABALI 
+756171 
+84 
+NARAYANPUR 
+RO BARGARH 
+AT - NARAYANPUR, POST - NARAYANPUR 
+SONEPUR 
+767016 
+85 
+KHALIAPALI 
+RO BARGARH 
+AT-KIRTIPUR, PO-KHALIAPALI 
+SONEPUR 
+767017 
+86 
+DAHITA 
+RO BARGARH 
+AT/ PO - DAHITA, 
+PADAMPUR 
+768036 
+87 
+DAVA 
+RO BARGARH 
+AT/PO- DAVA, 
+JHARBANDH 
+768042 
+88 
+SARKANDA 
+RO BARGARH 
+AT/PO-SARKANDA, 
+SOHELA 
+768033 
+89 
+CHARBHATA 
+RO BARGARH 
+AT - CHARBHATA, POST - CHARBHATA 
+TARABHA 
+767016 
+90 
+KAMSARA 
+RO BARGARH 
+AT/PO- KAMSARA, 
+TARBHA 
+767016 
+91 
+KOTSAMALEI 
+RO BARGARH 
+AT/PO- KOTSAMALEI 
+ULLUNDA 
+767018 
+92 
+PALSADA 
+RO BARGARH 
+AT/PO- PALSADA 
+PAIKMAL 
+768039 
+93 
+LARAMBHA 
+RO BARGARH 
+AT/PO-LARAMBHA 
+ATTABIRA 
+768102 
+94 
+KALAPANI 
+RO BARGARH 
+AT - KALAPANI, POST - KALAPANI 
+BARGARH 
+768040 
+95 
+DUNGURI 
+RO BARGARH 
+AT/PO- DUNGURI 
+AMBABHONA 
+768052 
+96 
+KAUDIAMUNDA 
+RO BARGARH 
+AT- KAUDIAMUNDA, PO- SHANKARA, 
+BINKA 
+767019 
+97 
+GODBHAGA 
+RO BARGARH 
+AT/PO GODBHAGA, KISHORI COMPLEX 
+GODBHAGA 
+ATTABIRA 
+768111 
+98 
+SOHELA 
+RO BARGARH 
+AT - DURGAMANDIR COMPLEX, PADAMPUR 
+ROAD, SOHELA, POST - SOHELA 
+SOHELA 
+768033 
+99 
+KHAMBESWARIPALI 
+RO BARGARH 
+AT/PO- KHAMBESWARIPALI, 
+SONEPUR 
+767017 
+100 
+KHANDAHATA 
+RO BARGARH 
+AT/PO-KHANDAHATA, 
+BIRMAHARAJPUR 
+767018 
+101 
+DIGISIRA 
+RO BARGARH 
+AT/PO- DIGSIRA, NEAR PANCHYAT BULDING 
+DUNGURIPALI 
+767023 
+102 
+DUNGURIPALI 
+RO BARGARH 
+AT/PO- DUNGURIPALI 
+DUNGURIPALI 
+767023 
+103 
+BINKA 
+RO BARGARH 
+AT/PO- BINKA, 
+BINKA 
+767019 
+104 
+MENDA 
+RO BARGARH 
+AT/PO- MENDA, 
+TARBHA 
+767016 
+105 
+SONEPUR 
+RO BARGARH 
+AT-GHODAGHATPADA, POST - SONEPUR 
+SONEPUR 
+767017 
+106 
+GAISILET 
+RO BARGARH 
+AT - GAISILET, POST - GAISILET 
+GAISILET 
+768037 
+107 
+BIRMAHARAJPUR 
+RO BARGARH 
+AT - BIRMAHARAJPUR, POST - BIRMAHARAJPUR 
+BMPUR 
+767018 
+108 
+RAMPUR 
+RO BARGARH 
+AT - AT-RAMPUR, POST - PO-RAMPUR 
+DUNGURIPALI 
+767045 
+109 
+ULUNDA 
+RO BARGARH 
+AT - AT-GANDABAHAL, POST - PO-ULUNDA 
+ULUNDA 
+767062 
+110 
+BARPALI 
+RO BARGARH 
+AT/PO- BARPALI, 
+BARGARH 
+768029 
+111 
+GHESS 
+RO BARGARH 
+AT/PO- GHESS, 
+SOHELA 
+768034 
+112 
+BHEDEN 
+RO BARGARH 
+AT/PO- BHEDEN, NEAR SHIVA MANDIR 
+BHEDEN 
+768104 
+113 
+PADAMPUR 
+RO BARGARH 
+AT-PADAMPUR, PO-RAJBORASAMBAR 
+RAJBORASAMBAR 
+768036 
+114 
+BHUKTA 
+RO BARGARH 
+AT/PO- BHUKTA 
+AMBABHONA 
+768045 
+115 
+THUAPALI 
+RO BARGARH 
+AT - THUAPALI, POST - BHOIPALI 
+BHEDEN 
+768103 
+116 
+KADOBAHAL 
+RO BARGARH 
+AT/PO-KADOBAHAL, 
+ATTABIRA 
+768102 
+117 
+ATTABIRA 
+RO BARGARH 
+AT/PO- ATTABIRA 
+ATTABIRA 
+768027 
+118 
+MANDOSIL 
+RO BARGARH 
+AT/PO-MANDOSIL, 
+PAIKMAL 
+768050 
+119 
+DANG 
+RO BARGARH 
+AT - AT DANG, POST - BARDOL 
+BARGARH 
+768038 
+120 
+JHARBANDH 
+RO BARGARH 
+AT/PO-JHARBANDH 
+JHARBANDH 
+768042 
+121 
+BARGARH 
+RO BARGARH 
+AT/PO- BARGARH, BANDUTIKRA 1ST FLOOR NEAR 
+SWAYAM SIDDHA BHAWAN BANDUTIKRA 
+BARGARH 
+768028 
+122 
+PAIKMAL 
+RO BARGARH 
+AT/PO- PAIKMAL 
+PAIKMAL 
+768039 
+123 
+SUKHA 
+RO BARGARH 
+AT/PO- SUKHA, 
+DUNGURIPALI 
+767023 
+124 
+SUBALAYA 
+RO BARGARH 
+AT/PO - SUBALAYA 
+BIRMAHARAJPUR 
+767018 
+125 
+JALOI 
+RO BARGARH 
+AT/PO- JALOI, 
+ULLUNDA 
+767018 
+126 
+RUSUDA 
+RO BARGARH 
+AT/PO-RUSUDA 
+BHEDEN 
+768115 
+127 
+LAUMUNDA 
+RO BARGARH 
+AT/PO- LAUMUNDA, 
+BIJEPUR 
+768048 
+128 
+KATHADERA 
+RO BARGARH 
+AT - KATHADERA, POST - LACHIDA 
+ATTABIRA 
+768027
+
+===== PAGE 27 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 27 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+129 
+LACHHIPUR 
+RO BARGARH 
+AT - LACHHIPUR, POST - LACHHIPUR 
+SONEPUR 
+767068 
+130 
+JAMALA 
+RO BARGARH 
+AT/PO - JAMALA, 
+PADAMPUR 
+768049 
+131 
+KUNDAKHAI 
+RO BARGARH 
+AT/PO- KUNDAKHAI, 
+GAISILET 
+768035 
+132 
+LUHURACHATI 
+RO BARGARH 
+AT/PO- LUHURACHATI, 
+SOHELA 
+768033 
+133 
+JAGADALPUR 
+RO BARGARH 
+AT/PO- JAGADALPUR 
+JHARBANDH 
+768036 
+134 
+UDHEPALI 
+RO BARGARH 
+AT - UDHEPALI, POST - HALUPALI 
+BHATLI 
+768038 
+135 
+SATALAMA 
+RO BARGARH 
+AT/PO-SATALAMA 
+BARPALI 
+768029 
+136 
+MAHADEVPALI 
+RO BARGARH 
+AT - MAHADEVPALI, POST - MAHADEVPALI 
+BINKA 
+767019 
+137 
+JARING 
+RO BARGARH 
+AT - JARING, POST - JARING 
+BIJEPUR 
+768032 
+138 
+PAHARSRIGIDA 
+RO BARGARH 
+AT - PAHARSRIGIDA, POST - PAHARSRIGIDA 
+ATTABIRA 
+768027 
+139 
+MELCHHAMUNDA 
+RO BARGARH 
+AT/PO-MELCHHAMUNDA 
+PADAMPUR 
+768035 
+140 
+BARIPADA 
+RO BARIPADA 
+AT - AT-BARIPADA, POST - PO- BARIPADA 
+BARIPADA 
+757001 
+141 
+DUKURA 
+RO BARIPADA 
+AT - AT/PO-DUKURA, POST - AT/PO-DUKURA 
+KHUNTA 
+757075 
+142 
+SARASKANA 
+RO BARIPADA 
+AT - SARASKANA, POST - SARASKANA 
+SARASKONA 
+757051 
+143 
+KOSTHA 
+RO BARIPADA 
+AT - KOSTHA, POST - KOSTHA 
+SULIAPADA 
+757084 
+144 
+SHYAMSUNDARPUR 
+RO BARIPADA 
+AT - SHYAMSUNDARPUR, POST - 
+SHYAMSUNDARPUR 
+BANGIRIPOSI 
+757092 
+145 
+AMARDA 
+RO BARIPADA 
+AT/PO-AMARDA, 
+RGPUR 
+757055 
+146 
+MANATRI 
+RO BARIPADA 
+AT - MANATRI, POST - MANATRI 
+BARASAHI 
+757017 
+147 
+RADHO 
+RO BARIPADA 
+AT - RADHO, POST - RADHO 
+UDALA 
+757101 
+148 
+TALIA 
+RO BARIPADA 
+AT - TALIA, POST - NUDADIHA 
+KAPTIPADA 
+757077 
+149 
+SANKERKO 
+RO BARIPADA 
+AT - TIKAYATPUR, PO-SANKERKO, 
+BARASAHI 
+757024 
+150 
+SALCHUA 
+RO BARIPADA 
+AT - AT/PO-SALCHUA, POST - AT/PO-SALCHUA 
+KAPTIPADA 
+757106 
+151 
+KHALADI 
+RO BARIPADA 
+AT - AT/PO-BADAKHALDI, POST - PO-
+BADAKHALADI 
+KAPTIPADA 
+757040 
+152 
+DANTIAMUHAN 
+RO BARIPADA 
+AT/PO-DANTIAMUHAN, 
+BETNOTI 
+757029 
+153 
+SARAT 
+RO BARIPADA 
+AT - SARAT, POST - SARAT 
+KAPTIPADA 
+757040 
+154 
+BALIDIHA 
+RO BARIPADA 
+AT - BALIDIHA, POST - BALIDIHA 
+SHAMAKHUNTA 
+757049 
+155 
+MORADA 
+RO BARIPADA 
+AT - MORADA, POST - MORADA 
+MORADA 
+757020 
+156 
+KUCHEI 
+RO BARIPADA 
+AT - AT- KUCHEI, POST - PO- KUCHEI 
+KULIANA 
+757105 
+157 
+MANIDA 
+RO BARIPADA 
+AT - MANIDA, POST - MANIDA 
+RGPUR 
+757020 
+158 
+RAJALOKA 
+RO BARIPADA 
+AT - JHARPOKHARIA, POST - JHARPOKHARIA 
+SARASKONA 
+757086 
+159 
+JAMSOLA 
+RO BARIPADA 
+AT - AT- KUANRDIHI PO- KUANRDIHI DIST- 
+MAYURBHANJ, POST - PO- KUANRDIHI 
+SARASKONA 
+757052 
+160 
+KUAMARA 
+RO BARIPADA 
+AT - KUAMARA, POST - KUAMARA 
+GBNAGAR 
+757027 
+161 
+JUGAPURA 
+RO BARIPADA 
+AT - JUGPURA, POST - JUGPURA 
+BETNOTI 
+757052 
+162 
+UDALA 
+RO BARIPADA 
+AT UDALA, PO UDALA, 
+UDALA 
+757041 
+163 
+SINGTHIA 
+RO BARIPADA 
+AT - AT-SINGHTIA, POST - PO-SINGHTIA 
+BARASAHI 
+757026 
+164 
+PRATAPPUR 
+RO BARIPADA 
+AT - AT-PRATAPPUR, POST - PO-PRATAPPUR 
+BARASAHI 
+757053 
+165 
+MERDA 
+RO BARIPADA 
+AT - MERDA VIA JUGPURA, POST - MERDA 
+BETNOTI 
+757052 
+166 
+DEULIA 
+RO BARIPADA 
+AT - DEULIA, POST - DEULIA 
+BARASAHI 
+757026 
+167 
+AGRIA 
+RO BARIPADA 
+AT-AGRIA PO-AGRIA 
+BETNOTI 
+757001 
+168 
+KRUSNA CHANDRA 
+PUR 
+RO BARIPADA 
+AT/PO - KRUSHNACHANDRAPUR, 
+BARIPADA 
+757029 
+169 
+KAINSARI 
+RO BARIPADA 
+AT - UDALA IN FRONT OF UDALA COLLEGE, POST - 
+UDALA 
+UDALA 
+757041 
+170 
+NICHUAPADA 
+RO BARIPADA 
+AT - NICHUAPADA, POST - NICHUAPADA 
+MORADA 
+757018 
+171 
+KUSHALDA 
+RO BARIPADA 
+AT - KUSHALDA, POST - KUSHALDA 
+GBNAGAR 
+757085 
+172 
+SRIDAMCHANDRAPUR 
+RO BARIPADA 
+AT - SRIDAMCHANDRAPUR, POST - 
+SRIDAMCHANDRAPUR 
+UDALA 
+757041 
+173 
+SATPAUTIA 
+RO BARIPADA 
+AT - KARANJIA, POST - PAIKABASA 
+SHAMAKHUNTA 
+757024 
+174 
+TOTAPADA 
+RO BARIPADA 
+AT - TOTAPADA, POST - TOTAPADA 
+RGPUR 
+757042 
+175 
+BETNOTI 
+RO BARIPADA 
+AT - BETNOTI, POST - BETNOTI 
+BETNOTI 
+757025 
+176 
+SSM 
+RO BARIPADA 
+AT-STATIONBAZZAR, POST -BARIPADA 
+BARIPADA 
+757001 
+177 
+DRDA 
+RO BARIPADA 
+AT-DRDA OFFICE CAMPUS, PO-BHANJPUR 
+BARIPADA 
+757002 
+178 
+ANLAKUDA 
+RO BARIPADA 
+AT/PO - ANLAKUDA, 
+SULIAPADA 
+757021 
+179 
+BAGHRA ROAD 
+RO BARIPADA 
+AT - BAGHRA ROAD, POST - BARIPADA 
+BARIPADA 
+757001 
+180 
+PODA ASTIA 
+RO BARIPADA 
+AT - PODAASTIA, POST - PODAASTIA 
+SHAMAKHUNTA 
+757049 
+181 
+SANKUCHA 
+RO BARIPADA 
+AT - SANKUCHA, POST - SANKUCHA 
+SARASKONA 
+757081 
+182 
+KALABADIA 
+RO BARIPADA 
+AT - KALABADIA, POST - KALABADIA 
+BANGIRIPOSI 
+757030 
+183 
+MPC COLLEGE 
+RO BARIPADA 
+AT - MPC AUTONOMOUS COLLEGE, POST - 
+TAKATPUR 
+BARIPADA 
+757003 
+184 
+KAPTIPADA 
+RO BARIPADA 
+AT - AT-KAPTIPADA, POST - PO-KAPTIPADA 
+KAPTIPADA 
+757040 
+185 
+BAISINGA 
+RO BARIPADA 
+AT - KUASUL, POST - BAISINGA 
+BETNOTI 
+757046 
+186 
+KHUNTA 
+RO BARIPADA 
+AT - KHUNTA, POST - KHUNTA 
+GBNAGAR 
+757019 
+187 
+RASAGOVINDPUR 
+RO BARIPADA 
+AT - RASGOVINDPUR, POST - RASGOVINDPUR 
+RGPUR 
+757016 
+188 
+BANGIRIPOSI 
+RO BARIPADA 
+AT - BANGIRIPOSI, POST - BANGIRIPOSI 
+BANGIRIPOSI 
+757032 
+189 
+BERHAMPUR 
+RO BERHAMPUR 
+AT - GATEBAZAR, POST - GATEBAZAR 
+BERHAMPUR 
+760001 
+190 
+CHIRIKIPADA 
+RO BERHAMPUR 
+AT - CHIRIKIPADASASAN, POST - 
+CHIRIKIPADASASAN 
+POLASARA 
+761105 
+191 
+SAMARJHOLA 
+RO BERHAMPUR 
+AT - SAMARJHOLA, POST - SAMARJHOLA 
+HINJILICUT 
+761101
+
+===== PAGE 28 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 28 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+192 
+SUMANDI 
+RO BERHAMPUR 
+AT/PO-SUMANDI, 
+CHIKITI 
+761009 
+193 
+KESHAPUR 
+RO BERHAMPUR 
+AT - MAIN ROAD KESHPUR, POST - KHALLIKOTE 
+RAILWAY STATION 
+KHALLIKOTE 
+761029 
+194 
+JAMUNI 
+RO BERHAMPUR 
+AT - AT JAMUNI, POST - PO JAMUNI 
+PURUSHOTTAMPUR 
+761018 
+195 
+NALABANTA 
+RO BERHAMPUR 
+AT/PO-NALABANTA 
+ASKA 
+761111 
+196 
+ASKA 
+RO BERHAMPUR 
+AT - KALINGA ROAD, ASKA, POST - ASKA 
+ASKA 
+761110 
+197 
+PADMANAVPUR 
+RO BERHAMPUR 
+AT/PO-  PADMANAVPUR 
+DIGAPAHANDI 
+761007 
+198 
+BUDHAMBO 
+RO BERHAMPUR 
+AT/PO- BUDHAMBA 
+KABISURYANAGAR 
+761105 
+199 
+PANDIA 
+RO BERHAMPUR 
+AT/PO-PANDIA, 
+PURUSHOTTAMPUR 
+761043 
+200 
+CHATRAPUR 
+RO BERHAMPUR 
+AT - CHATRAPUR, POST - CHATRAPUR 
+CHATRAPUR 
+761020 
+201 
+KHARIAGUDA 
+RO BERHAMPUR 
+AT/PO-KHARIAGUDA, 
+PATRAPUR 
+761209 
+202 
+DENGAOSTA 
+RO BERHAMPUR 
+AT - DENGAOSTA, POST - SINGIPUR 
+SANAKHEMUNDI 
+761014 
+203 
+JAR ADO 
+RO BERHAMPUR 
+AT/PO-JARADA VIA-KABISURYANAGAR 
+KABISURYANAGAR 
+761043 
+204 
+RAIPUR 
+RO BERHAMPUR 
+AT - RAIPUR, POST - TARATARINI HILL 
+PURUSHOTTAMPUR 
+761018 
+205 
+ANGARGAON 
+RO BERHAMPUR 
+AT/PO-ANGARGAON, 
+BEGUNIAPADA 
+761035 
+206 
+BOMIKOI 
+RO BERHAMPUR 
+AT/PO-BOMIKOI, 
+DIGAPAHANDI 
+761042 
+207 
+KANHEIPUR 
+RO BERHAMPUR 
+AT/PO KANHEIPUR 
+KHALLIKOTE 
+761029 
+208 
+KOTINADA 
+RO BERHAMPUR 
+AT-COLLEGE SQUARE, PO-KOTINADA 
+ASKA 
+761111 
+209 
+GAUTAMI 
+RO BERHAMPUR 
+AT - AT-CANAL ROAD, GOUTAMI, POST - PO-
+GOUTAMI, VIA- BALIPADA 
+SANAKHEMUNDI 
+761054 
+210 
+HUMMA 
+RO BERHAMPUR 
+AT - HUMMA, POST - HUMMA 
+GANJAM 
+761027 
+211 
+GURUNTHI 
+RO BERHAMPUR 
+AT/PO-GURUNTHI, 
+KUKUDAKHANDI 
+761001 
+212 
+DHUNKAPADA 
+RO BERHAMPUR 
+AT - DHUNKAPADA, POST - DHUNKAPADA 
+POLOSARA 
+761118 
+213 
+BALIPADA 
+RO BERHAMPUR 
+AT/PO- BALIPADA 
+KUKUDAKHANDI 
+761054 
+214 
+SUNAPUR 
+RO BERHAMPUR 
+AT - AT- SUNAPUR, POST - PO - CHIKITI 
+CHIKITI 
+761009 
+215 
+MAHANADPUR 
+RO BERHAMPUR 
+AT - MAHANADPUR, POST - MAHANADPUR 
+CHATRAPUR 
+761026 
+216 
+HATIOTTA 
+RO BERHAMPUR 
+AT-HATIOTTA (MAIN ROAD),PO-HATIOTTA,VIA-
+BALIPADAR, 
+POLOSARA 
+761117 
+217 
+SOURACHACHINA 
+RO BERHAMPUR 
+AT - AT/PO-SOURACHACHINA , 
+BEGUNIAPADA 
+761031 
+218 
+MANGALPUR 
+RO BERHAMPUR 
+AT - AT - JHAGADEI, POST - PO - DEBABHUMI 
+ASKA 
+761115 
+219 
+SIKIRI 
+RO BERHAMPUR 
+AT - SIKIRI, POST - SIKIRI 
+HINJILICUT 
+761102 
+220 
+PURUSHOTTAMPUR 
+RO BERHAMPUR 
+AT - NEAR RATHA SAHI CHOWK, IN FRONT OF 
+JAGANNATH TEMPLE, POST - PURUSHOTTAMPUR 
+PURUSHOTTAMPUR 
+761018 
+221 
+BAGHALA 
+RO BERHAMPUR 
+AT-BAGHALA, POST- BAGHALA 
+PURUSHOTTAMPUR 
+761003 
+222 
+KHALLIKOTE 
+RO BERHAMPUR 
+AT - AT/PO-BADA DANDA STREET,KHALLIKOTE, 
+POST - KHALLIKOTE 
+KHALLIKOTE 
+761030 
+223 
+SIDHESWAR 
+RO BERHAMPUR 
+AT - AT- SIDHESWAR, POST - PO-SIDHESWAR 
+DIGAPAHANDI 
+761054 
+224 
+TURUBUDI 
+RO BERHAMPUR 
+AT - AT-TURUBUDI (P), POST - PO-TURUBUDI(P) 
+PATRAPUR 
+761209 
+225 
+NUAPENTHO 
+RO BERHAMPUR 
+AT/PO-NUAPENTHO, 
+PATRAPUR 
+761037 
+226 
+POLASARA 
+RO BERHAMPUR 
+AT - MAIN ROAD, COLLEGE SQUARE, POST - 
+POLASARA 
+POLASARA 
+761105 
+227 
+ADAPADA 
+RO BERHAMPUR 
+AT - ADAPADA, POST - ADAPADA 
+SANAKHEMUNDI 
+761144 
+228 
+P.RAMA CHANDRAPUR 
+RO BERHAMPUR 
+AT - P RAMACHANDRAPUR, POST - P 
+RAMACHANDRAPUR 
+SANAKHEMUNDI 
+761013 
+229 
+DIGAPAHANDI 
+RO BERHAMPUR 
+AT - DIGAPAHANDI, POST - DIGAPAHANDI 
+DIGAPAHANDI 
+761012 
+230 
+KORAPALLI 
+RO BERHAMPUR 
+AT - KORAPALLI, POST - NARAYANPUR 
+RANGEILUNDA 
+761002 
+231 
+KODALA 
+RO BERHAMPUR 
+AT - KODALA MAIN ROAD, POST - KODALA 
+KODALA NAC 
+761032 
+232 
+COURTPETA 
+RO BERHAMPUR 
+AT - TATA BENZ SQUARE, POST - HILL PATNA 
+RANGEILUNDA 
+760005 
+233 
+BADABAZAR 
+RO BERHAMPUR 
+AT - PUDIPEDAVARI STREET, POST - NABEEN 
+BERHAMPUR 
+760009 
+234 
+OLD TOWN 
+RO BERHAMPUR 
+AT - FIRST MILITARY LANE, MAIN ROAD, 
+BERHAMPUR, POST - BERHAMPUR 
+KUKUDAKHANDI 
+760001 
+235 
+BMC 
+RO BERHAMPUR 
+AT/PO- BERHAMPUR MUNICIPALITY CAMPUS, 
+BERHAMPUR, 
+BERHAMPUR 
+760001 
+236 
+GANDHI NAGAR 
+RO BERHAMPUR 
+AT - SRI SAI COMPLEX, FIRST FLOOR, 
+GANDHINAGAR, POST - BERHAMPUR 
+BERHAMPUR 
+760001 
+237 
+HARIDAKHANDI 
+RO BERHAMPUR 
+KATHAMENTU ROAD, HARIDAKHANDI SQUARE , 
+PANIGRAHIPENTHO, BERHAMPUR 
+BERHAMPUR 
+760006 
+238 
+KABISURYA NAGAR 
+RO BERHAMPUR 
+AT - KABISURYANAGAR, POST - KABISURYANAGAR 
+KABISURYANAGAR 
+761104 
+239 
+ANKULI 
+RO BERHAMPUR 
+VIVEKANANDA HARITAGE, INDUSTRIAL ESTATE, 
+LANJIPALLI, BERHAMPUR 
+BERHAMPUR 
+760008 
+240 
+KHODASINGI 
+RO BERHAMPUR 
+AT - MAIN ROAD  KHODASINGI IN FRONT OF LIC 
+OFFICE, POST - ENGINEERING SCHOOL 
+RANGEILUNDA 
+760010 
+241 
+RANDHA 
+RO BERHAMPUR 
+AT -RANDHA, POST -RANDHA 
+RANGEILUNDA 
+761008 
+242 
+GANJAM 
+RO BERHAMPUR 
+AT - BIJU MARG, GANJAM, POST - GANJAM 
+GANJAM 
+761026 
+243 
+NEELAKANTHANAGAR 
+RO BERHAMPUR 
+AT - PREMNAGAR, POST - PREMNAGAR 
+BERHAMPUR-
+MUNICIPAL CORP. 
+760002 
+244 
+DHARAKOTE 
+RO BERHAMPUR 
+AT - DHARAKOTE, POST - DHARAKOTE 
+DHARAKOTE 
+761107 
+245 
+KONKARADA 
+RO BERHAMPUR 
+AT - KONKARADA, POST - KONKARADA 
+SANAKHEMUNDI 
+761144 
+246 
+KUKUDAHANDI 
+RO BERHAMPUR 
+AT - KUKUDAKHANDI, POST - KUKUDAKHANDI 
+KUKUDAKHANDI 
+761100 
+247 
+GOSANI NUAGAON 
+RO BERHAMPUR 
+AT - GOSANI NUAGAON, POST - 
+GOSANINUAGAON 
+BERHAMPUR 
+760003 
+248 
+BHAWANIPATNA 
+RO BHAWANIPATNA 
+AT - BAHADURBAGICHAPADA,BHAWANIPATNA, 
+SADAR 
+766001
+
+===== PAGE 29 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 29 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+POST - BHAWANIPATNA 
+249 
+LANJIGARH ROAD 
+RO BHAWANIPATNA 
+AT/PO-  LANJIGARH ROAD  , NEAR LANJIGARH 
+ROAD JUNCTION RAILWAY 
+STATION,TUMUDIBANDH RD 
+LANJIGARH 
+766110 
+250 
+DHARMAGARH 
+RO BHAWANIPATNA 
+AT/PO- DHARMAGARH, (NEAR CT SCHOOL 
+CHOWK) 
+DHARMAGARH 
+766015 
+251 
+JUNAGARH 
+RO BHAWANIPATNA 
+AT - JUNAGARH, POST - JUNAGARH 
+JUNAGARH 
+766014 
+252 
+M.RAMPUR 
+RO BHAWANIPATNA 
+AT/PO- M.RAMPUR 
+M.RAMPUR 
+766102 
+253 
+RANMAL 
+RO BHAWANIPATNA 
+AT/PO- RANMAL 
+JAIPATNA 
+766017 
+254 
+CHILIGUDA 
+RO BHAWANIPATNA 
+AT/PO- CHILIGUDA, 
+JUNAGARH 
+766014 
+255 
+MOTER 
+RO BHAWANIPATNA 
+AT/PO-  MOTER, 
+KOKSARA 
+766017 
+256 
+KARLAPADA 
+RO BHAWANIPATNA 
+AT/PO-KARLAPADA, VIA-UTKELA 
+BHAWANIPATNA 
+766011 
+257 
+DASPUR 
+RO BHAWANIPATNA 
+AT/PO-  DASPUR 
+GOLAMUNDA 
+766029 
+258 
+MAHICHALA 
+RO BHAWANIPATNA 
+AT/PO- MAHICHALA 
+JUNAGARH 
+766023 
+259 
+PARLA 
+RO BHAWANIPATNA 
+AT/PO- PARLA 
+DHARAMGARH 
+766103 
+260 
+KEGAON 
+RO BHAWANIPATNA 
+AT/PO-KEGAON, 
+GOLAMUNDA 
+766016 
+261 
+KASRUPADA 
+RO BHAWANIPATNA 
+AT/PO- KASRUPADA, 
+KESINGA 
+766012 
+262 
+PALAM 
+RO BHAWANIPATNA 
+AT/PO- PALAM VIA RUPRA ROAD 
+NARLA 
+766101 
+263 
+KAMTHANA 
+RO BHAWANIPATNA 
+AT/PO-  KAMTHANA 
+BHAWANIPATNA 
+766002 
+264 
+PASTIKUDI 
+RO BHAWANIPATNA 
+AT - PASTIKUDI, POST - PASTIKUDI 
+KESINGA 
+766011 
+265 
+DADPUR 
+RO BHAWANIPATNA 
+AT - LIMPADA, DADPUR, POST - DADPUR 
+BHAWANIPATNA 
+766002 
+266 
+CHECHEIGUDA 
+RO BHAWANIPATNA 
+AT/PO- CHECHEIGUDA 
+JUNAGADH 
+766014 
+267 
+BELKHANDI 
+RO BHAWANIPATNA 
+AT/PO-BELKHANDI 
+KESINGA 
+766012 
+268 
+BADCHERGAON 
+RO BHAWANIPATNA 
+AT - BADCHERGAON, POST - BADCHERGAON 
+GOLAMUNDA 
+766011 
+269 
+MOHANGIRI 
+RO BHAWANIPATNA 
+AT/PO-  MOHANGIRI 
+M RAMPUR 
+766102 
+270 
+BH.PATNA(EVEN.) 
+RO BHAWANIPATNA 
+AT - GHODAGHAT CHOWK, POST - 
+BHAWANIPATNA 
+BHAWANIPATNA 
+766001 
+271 
+HABASPUR 
+RO BHAWANIPATNA 
+AT/PO-  HABASPUR 
+JUNAGARH 
+766023 
+272 
+GUNPUR(BHPT) 
+RO BHAWANIPATNA 
+AT/PO-  GUNPUR 
+THUAMUL RAMPUR 
+766037 
+273 
+MUKHIGUDA 
+RO BHAWANIPATNA 
+AT - MUKHIGUDA, POST - MUKHIGUDA 
+JAIPTANA 
+766026 
+274 
+TULAPADA 
+RO BHAWANIPATNA 
+AT/PO-  TULAPADA 
+NARLA 
+766100 
+275 
+NANDOL 
+RO BHAWANIPATNA 
+AT/PO- NANDOL, 
+JUNAGARH 
+766002 
+276 
+KANKERI 
+RO BHAWANIPATNA 
+AT - KANKERI, POST - KANKERI 
+DHARMAGARH 
+766029 
+277 
+BHAIRIPALI 
+RO BHAWANIPATNA 
+AT - BHAINRIPALI, POST - BHAINRIPALI 
+JAIPATNA 
+766018 
+278 
+BORDA 
+RO BHAWANIPATNA 
+AT - BORDA, POST - BORDA 
+BHAWANIPATNA 
+766036 
+279 
+BADKUTRU 
+RO BHAWANIPATNA 
+AT/PO-BADKUTRU 
+KALAMPUR 
+766018 
+280 
+KASIBAHAL 
+RO BHAWANIPATNA 
+AT/PO- KASHIBAHAL 
+KOKSARA 
+766019 
+281 
+KESINGA 
+RO BHAWANIPATNA 
+AT/PO-KESINGA NEAR TPWODL OFFICE 
+KESINGA 
+766011 
+282 
+TERESINGA 
+RO BHAWANIPATNA 
+AT-TERESINGA, PO-TERESINGA 
+KARLAMUNDA 
+760031 
+283 
+JAIPATNA 
+RO BHAWANIPATNA 
+AT/PO- JAIPATNA 
+JAIPATNA 
+766018 
+284 
+KAUDOLA 
+RO BHAWANIPATNA 
+AT - AT- KAUDOLA, POST - PO-KAUDOLA 
+KOKSARA 
+766019 
+285 
+MANDAL 
+RO BHAWANIPATNA 
+AT/PO- MANDAL 
+KALAMPUR 
+766013 
+286 
+SANTPUR 
+RO BHAWANIPATNA 
+AT - AT- SANTPUR, POST - POST- SANTPUR 
+NARLA 
+766110 
+287 
+REGEDA 
+RO BHAWANIPATNA 
+AT/PO- REGEDA 
+KARLAMUNDA 
+766102 
+288 
+MAHALING 
+RO BHAWANIPATNA 
+AT - MAHALING, POST - MAHALING 
+GOLAMUNDA 
+766036 
+289 
+RAIGHAR 
+RO BHAWANIPATNA 
+AT - RAIGHAR, POST - RAIGHAR 
+RAIGHAR 
+764074 
+290 
+CHANDAHANDI 
+RO BHAWANIPATNA 
+AT/PO-CHANDAHANDI 
+CHANDAHANDI 
+764077 
+291 
+JHARIGAON 
+RO BHAWANIPATNA 
+AT/PO- JHARIGAON, 
+JHARIGAON 
+764076 
+292 
+TENTULIKHUNTI 
+RO BHAWANIPATNA 
+AT/PO- TENTULIKHUNTI, 
+TENTULIKHUNTI 
+764070 
+293 
+DABUGAON 
+RO BHAWANIPATNA 
+AT/PO- DABUGAON 
+DABUGAON 
+764072 
+294 
+NANDAHANDI 
+RO BHAWANIPATNA 
+AT/PO-  DANGARBHEJA 
+NANDAHANDI 
+764078 
+295 
+KODINGA 
+RO BHAWANIPATNA 
+AT/PO- KODINGA, IN FRONT OF TAHASIL OFFICE 
+NEAR MASZID 
+KOSAGUMUNDA 
+764075 
+296 
+NABARANGAPUR 
+RO BHAWANIPATNA 
+AT - MAIN ROAD, OLD LIC BUILDING , 
+NABARANGPUR, POST - NABARANGPUR 
+NABARANGPUR 
+764059 
+297 
+UMERKOTE 
+RO BHAWANIPATNA 
+AT/PO-UMERKOTE, NEAR NEW BUSSTAND 
+UMERKOTE 
+UMERKOTE 
+764073 
+298 
+MAIDALPUR 
+RO BHAWANIPATNA 
+AT/PO- MAIDALPUR, 
+PAPADAHANDI 
+764071 
+299 
+KOSAGUMUDA 
+RO BHAWANIPATNA 
+AT/PO-  KOSAGUMUDA, GP BUILDING 
+KOSAGUMUDA 
+764061 
+300 
+KUNDEI 
+RO BHAWANIPATNA 
+AT/PO- KUNDEI, 
+RAIGHAR 
+764074 
+301 
+DHODRA 
+RO BHAWANIPATNA 
+AT/PO - DHODRA 
+JHARIGAM 
+764073 
+302 
+TURUDIHI 
+RO BHAWANIPATNA 
+AT/PO-TURUDIHI, 
+UMERKOTE 
+764088 
+303 
+RAJODA 
+RO BHAWANIPATNA 
+AT/PO- RAJODA,  INSIDE PANCHAYAT COMPLET, 
+NEAR BUS STAND 
+KOSAGUMUDA 
+764061 
+304 
+MALAGAON 
+RO BHAWANIPATNA 
+AT-DHODIPANI, PO-DANDAMUNDA 
+CHANDAHANDI 
+764077 
+305 
+KATAGAON 
+RO BHAWANIPATNA 
+AT/PO- KATAGAON 
+KOSHAGUMUDA 
+764075 
+306 
+TUMBERLA 
+RO BHAWANIPATNA 
+AT/PO-  TUMBERLA 
+PAPARAHANDI 
+764071 
+307 
+BEHEDA 
+RO BHAWANIPATNA 
+AT/PO-  BEHEDA 
+UMERKOTE 
+764073 
+308 
+SANAMOSIGAON 
+RO BHAWANIPATNA 
+AT/PO- SANAMOSIGAON 
+NABARANGAPUR 
+764063 
+309 
+SINDHIGUDA 
+RO BHAWANIPATNA 
+AT - AT: - SINDHIGUDA, POST - PO :- SINDHIGUDA 
+NANDAHANDI 
+764063 
+310 
+JATABAL 
+RO BHAWANIPATNA 
+AT/PO- JATABAL, 
+PAPDAHANDI 
+764071
+
+===== PAGE 30 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 30 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+311 
+SINGSARI 
+RO BHAWANIPATNA 
+AT/PO- SINGSARI 
+UMERKOTE 
+764072 
+312 
+GONA 
+RO BHAWANIPATNA 
+AT/PO- GONA, 
+RAIGHAR 
+764074 
+313 
+BHARSUJA 
+RO BOLANGIR 
+AT/PO- BHARSUJA, 
+AGALPUR 
+767067 
+314 
+KARAMTALA 
+RO BOLANGIR 
+AT/PO- KARAMTALA 
+SAINTALA 
+767032 
+315 
+KANDHKELGAON 
+RO BOLANGIR 
+AT/PO- KANDHAKELGAON 
+SAINTALA 
+767029 
+316 
+MAHALEI 
+RO BOLANGIR 
+AT/PO - MAHALEI 
+DEOGAON 
+767067 
+317 
+BANKEL 
+RO BOLANGIR 
+AT/PO- BANKEL 
+MURIBAHAL 
+767037 
+318 
+SATIGHAT 
+RO BOLANGIR 
+AT - SATIGHAT, POST - GUDIGHAT 
+MURIBAHAL 
+767037 
+319 
+SIBTALA 
+RO BOLANGIR 
+AT/PO- SIBTALA 
+BALANGIR 
+767024 
+320 
+BELGAON 
+RO BOLANGIR 
+AT/PO-  BELGAON, 
+SAINTALA 
+767032 
+321 
+JAMUT 
+RO BOLANGIR 
+AT - JAMUT, POST - JAMUT 
+GUDBHELLA 
+767046 
+322 
+KANUT 
+RO BOLANGIR 
+AT - KANUT, POST - KANUT 
+BELPADA 
+767026 
+323 
+GAMBHARI 
+RO BOLANGIR 
+AT/PO- GAMBHARI 
+BELPADA 
+767027 
+324 
+JOGIMUNDA 
+RO BOLANGIR 
+AT - JOGIMUNDA, POST - JOGIMUNDA 
+PATNAGARH 
+767027 
+325 
+BHALER 
+RO BOLANGIR 
+AT/PO- BHALER 
+PUINTALA 
+767002 
+326 
+CHHATAMAKHANA 
+RO BOLANGIR 
+AT /PO-CHHATAMAKAHANA 
+PUINTALA 
+767065 
+327 
+MUNDPADAR 
+RO BOLANGIR 
+AT/PO- MUNDPADAR 
+BANGOMUNDA 
+767040 
+328 
+KHARIAR 
+RO BOLANGIR 
+AT - LAL SAHEEB PADA ROAD, POST - KHARIAR 
+KHARIAR 
+766107 
+329 
+NUAPADA 
+RO BOLANGIR 
+AT/PO - NUAPADA, INFRONT OF SP OFFICE, 
+NUAPADA 
+766105 
+330 
+NILJI 
+RO BOLANGIR 
+AT/PO- NILJI, 
+SINAPALI 
+766108 
+331 
+TARBOD 
+RO BOLANGIR 
+AT/PO - TARBOD 
+KOMNA 
+766105 
+332 
+DHARAMBANDHA 
+RO BOLANGIR 
+AT/PO- DHARAMBANDHA, 
+NUAPADA 
+766105 
+333 
+SAIPALA 
+RO BOLANGIR 
+AT-SALEPADA, POST-SAIPALA 
+NUAPADA 
+766105 
+334 
+LAKHANA 
+RO BOLANGIR 
+AT/PO- LAKHANA, 
+KOMNA 
+766105 
+335 
+BHELA 
+RO BOLANGIR 
+AT/PO- BHELA, 
+KOMNA 
+766106 
+336 
+DUAJHAR 
+RO BOLANGIR 
+AT/PO-DUAJHAR, 
+KHARIAR 
+766118 
+337 
+BARGAON 
+RO BOLANGIR 
+AT/PO - BARGAON 
+KHARIAR 
+766107 
+338 
+KENDUMUNDA 
+RO BOLANGIR 
+AT/PO- KENDUMUNDA 
+SINAPALI 
+766108 
+339 
+KARANGAMAL 
+RO BOLANGIR 
+AT/PO- KARANGAMAL 
+BODEN 
+766118 
+340 
+KHAIRA 
+RO BOLANGIR 
+AT/PO - KHAIRA 
+BUDEN 
+766111 
+341 
+HATIBANDHA 
+RO BOLANGIR 
+AT/PO-HATIBANDHA 
+SINAPALI 
+766108 
+342 
+BUDHIKOMNA 
+RO BOLANGIR 
+AT - BUDHIKOMNA, POST - BUDHIKOMNA 
+KOMNA 
+766106 
+343 
+SINAPALI 
+RO BOLANGIR 
+AT/PO - SINAPALI 
+SINAPALI 
+766108 
+344 
+TUKULA 
+RO BOLANGIR 
+AT/PO- TUKULA 
+KHARIAR 
+766107 
+345 
+KHARIAR ROAD 
+RO BOLANGIR 
+AT/PO - KHARIAR ROAD 
+NUAPADA 
+766104 
+346 
+UDYANBANDH 
+RO BOLANGIR 
+AT - UDYANBANDH, POST - KURESWAR 
+KOMNA 
+766106 
+347 
+BOLANGIR EV.BR 
+RO BOLANGIR 
+AT :   JAGANNATH PADA, P O:  BOLANGIR, 
+BOLANGIR 
+767001 
+348 
+KANTABANJHI 
+RO BOLANGIR 
+AT - KANTABANJI, ROAD NO-02, POST - 
+KANTABANJI, (NEAR DAILY MARKET) 
+TUREKELA 
+767039 
+349 
+BOLANGIR 
+RO BOLANGIR 
+AT - TIKIRAPADA, NEAR BIKRAM CHHAK, POST - 
+BOLANGIR 
+BOLANGIR 
+767001 
+350 
+DEOGAON 
+RO BOLANGIR 
+AT/PO DEOGAON 
+DEOGAON 
+767029 
+351 
+PATNAGARH 
+RO BOLANGIR 
+AT-PATNAGARH, DHUMABHATA ROAD,PO-
+PATNAGARH 
+PATNAGARH 
+767025 
+352 
+BAIRASAR 
+RO BOLANGIR 
+AT/PO- BAIRASAR, 
+PUINTALA 
+767016 
+353 
+BANGOMUNDA 
+RO BOLANGIR 
+AT/PO- BANGOMUNDA, 
+BANGOMUNDA 
+767040 
+354 
+KHAPRAKHOL 
+RO BOLANGIR 
+AT/PO-KHAPRAKHOL, 
+KHAPRAKHOL 
+767028 
+355 
+TUREKELA 
+RO BOLANGIR 
+AT/PO-TUREKELA, 
+TUREKELA 
+767060 
+356 
+AGALPUR 
+RO BOLANGIR 
+AT/PO-  AGALPUR, 
+AGALPUR 
+767022 
+357 
+CHUDAPALI 
+RO BOLANGIR 
+AT/PO- CHUDAPALI BRANCH, 
+BOLANGIR 
+767024 
+358 
+TITILAGARH 
+RO BOLANGIR 
+AT - OLD BANK CHOWK, TITILAGARH, POST - 
+TITILAGARH 
+TITILAGARH 
+767033 
+359 
+MURIBAHAL 
+RO BOLANGIR 
+AT/PO-MURIBAHAL 
+MURIBAHAL 
+767037 
+360 
+NUNHAD 
+RO BOLANGIR 
+AT/PO- BELPADA ( BLOCK CHOWK), 
+BELPADA 
+767026 
+361 
+SINDHEKELA 
+RO BOLANGIR 
+AT/PO- SINDHEKELA, 
+BANGOMUNDA 
+767035 
+362 
+JHARMUNDA 
+RO BOLANGIR 
+AT - JHARMUNDA, POST - PARDHIAPALI 
+LOISINGHA 
+767020 
+363 
+SALEBHATA 
+RO BOLANGIR 
+AT/PO- SALEBHATA 
+AGALPUR 
+767021 
+364 
+GHASIAN 
+RO BOLANGIR 
+AT/PO- GHASIAN 
+PATNAGARH 
+767025 
+365 
+MAHIMUNDA 
+RO BOLANGIR 
+AT/PO- MAHIMUNDA 
+PUINTALA 
+767002 
+366 
+BHAINSA 
+RO BOLANGIR 
+AT/PO- BHAINSA 
+PATNAGARH 
+767048 
+367 
+DHUMABHATA 
+RO BOLANGIR 
+AT /PO DHUMABHATA, NEAR JALIA DAHIMAL 
+CHOWCK, 
+BELPADA 
+767026 
+368 
+TIKIRAPADA 
+RO BOLANGIR 
+AT - TIKRAPADA, POST - TIKRAPADA 
+SAINTALA 
+767026 
+369 
+BANDHAPADA 
+RO BOLANGIR 
+AT/PO- BANDHAPADA,VIA-DEOGAON, 
+DEOGAON 
+767029 
+370 
+BILEISARDA 
+RO BOLANGIR 
+AT/PO- BILEISARDA, 
+PUINTALA 
+767071 
+371 
+CHANDANBHATI 
+RO BOLANGIR 
+AT/PO-CHANDANBHATI 
+BALANGIR 
+767065 
+372 
+DHANDAMUNDA 
+RO BOLANGIR 
+AT/PO-DHANDAMUNDA, 
+KHAPRAKHOL 
+767026 
+373 
+KHOLAN 
+RO BOLANGIR 
+AT/PO- KHOLAN 
+TITILAGARH 
+767066 
+374 
+BHALIAMUNDA 
+RO BOLANGIR 
+AT - BHALIAMUNDA, POST - AGALAPALI 
+LOISINGHA 
+767020 
+375 
+BIJEPUR 
+RO BOLANGIR 
+AT/PO- BIJEPUR 
+TITILAGARH 
+767033 
+376 
+KUAKHIA 
+RO CHANDIKHOLE 
+AT - LAXMI MARKET COMPLEX, KUAKHIA BAZAR, 
+RASULPUR 
+755034
+
+===== PAGE 31 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 31 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+MADHUBAN ROAD, POST - RASULPUR 
+377 
+SUJANPUR 
+RO CHANDIKHOLE 
+AT - AT:SUJANPUR, POST - PO:SUJANPUR 
+JAJPUR 
+755017 
+378 
+DASARATHPUR 
+RO CHANDIKHOLE 
+AT - DASARATHPUR, POST - DASARATHPUR 
+DASARATHPUR 
+755006 
+379 
+CHHATIA 
+RO CHANDIKHOLE 
+AT - CHHATIA, POST - CHHATIA 
+BARACHANA 
+754023 
+380 
+RAMCHANDRAPUR 
+RO CHANDIKHOLE 
+AT -ALIPUR PO-RAMACHANDRAPUR 
+BARI 
+755032 
+381 
+DUBURI 
+RO CHANDIKHOLE 
+AT/PO-DUBURI 
+SUKINDA 
+755026 
+382 
+AUL 
+RO CHANDIKHOLE 
+AT - AUL, POST - AUL 
+AUL 
+754219 
+383 
+PATKURA 
+RO CHANDIKHOLE 
+AT - PATKURA, POST - PATKURA 
+GARDAPUR 
+754228 
+384 
+MAHAKALPADA 
+RO CHANDIKHOLE 
+AT - AT-MAHAKALAPADA, POST - PO-
+MAHAKALAPADA 
+MAHAKALAPADA 
+754224 
+385 
+DERABISH 
+RO CHANDIKHOLE 
+AT - AT-DUMUKA HAT PO-DERABISH 
+DERABISH 
+754289 
+386 
+BRAMHABARADA 
+RO CHANDIKHOLE 
+AT - BRAHMABARADA, POST - BRAHMABARADA 
+RASULPUR 
+755005 
+387 
+DANAGADI 
+RO CHANDIKHOLE 
+AT - DANAGADI, POST - DANGADI 
+DANAGADI 
+755026 
+388 
+KOREI 
+RO CHANDIKHOLE 
+AT-KOREI, POST - KOREI 
+KOREI 
+755022 
+389 
+INDUPUR 
+RO CHANDIKHOLE 
+AT - INDUPUR, POST - INDUPUR 
+KENDRAPARA 
+754214 
+390 
+PATTAMUNDAI 
+RO CHANDIKHOLE 
+AT - PATTAMUNDAI, POST - PATTAMUNDAI 
+PATTAMUNDAI 
+754215 
+391 
+RAJANAGAR 
+RO CHANDIKHOLE 
+AT - RAJANAGAR, POST - RAJANAGAR 
+RAJNAGAR 
+754225 
+392 
+BARACHANA 
+RO CHANDIKHOLE 
+AT - BADACHANA, POST - BADACHANA 
+BARACHANA 
+754296 
+393 
+JENAPUR 
+RO CHANDIKHOLE 
+AT - AT-JENAPUR, POST - PO-JENAPUR 
+DHARMASALA 
+755023 
+394 
+SANKHACHILLA 
+RO CHANDIKHOLE 
+AT - SANKHACHILLA, POST - SANKHACHILLA 
+KOREI 
+755015 
+395 
+SINGHPUR 
+RO CHANDIKHOLE 
+AT/PO- SINGHPUR, VIA - BINJHARPUR, 
+BINJHARPUR 
+755016 
+396 
+SUKINDA 
+RO CHANDIKHOLE 
+AT - AT- SUKINDA, POST - PO-SUKINDA 
+SUKINDA 
+755018 
+397 
+BIRAJA TEMPLE 
+RO CHANDIKHOLE 
+AT - DEBIDWAR, POST - DEBIDWAR 
+JAJPUR 
+755007 
+398 
+OLAVARA 
+RO CHANDIKHOLE 
+AT - AT/PO-OLAVAR, NEAR KALI TEMPLE, POST - 
+OLAVAR 
+RAJKANIKA 
+754227 
+399 
+GARHAMADHUPUR 
+RO CHANDIKHOLE 
+AT - GARHAMADHUPUR, POST - MADHUPURGARH 
+DHARMASALA 
+755023 
+400 
+BAITARANI ROAD 
+RO CHANDIKHOLE 
+AT - BARUNDAI, POST - BARUNDAI 
+KOREI 
+755025 
+401 
+CHANDOL 
+RO CHANDIKHOLE 
+AT - CHANDOL, POST - CHANDOL 
+KENDRAPARA -2 
+754208 
+402 
+PANCHUPANDAB 
+CHHAK 
+RO CHANDIKHOLE 
+AT - KUSUNPUR, POST - KUSUNPUR 
+DERABISH 
+754207 
+403 
+PANIKOILI 
+RO CHANDIKHOLE 
+AT - AT-PANIKOILI, POST - PO-PANIKOILI 
+KOREI 
+755043 
+404 
+GOGUA 
+RO CHANDIKHOLE 
+AT-GOGUA PO-GOGUA 
+KENDRAPARA 
+754211 
+405 
+UTTARKUL 
+RO CHANDIKHOLE 
+AT - PRITIPUR BAZAR, POST - PRITIPUR 
+BINJHARPUR 
+755013 
+406 
+KOTPUR 
+RO CHANDIKHOLE 
+AT - KOTPUR, POST - KOTPUR 
+DHARMASALA 
+755045 
+407 
+KALAPADA 
+RO CHANDIKHOLE 
+AT - KALAPADA, POST - KALAPADA 
+KENDRAPARA 
+754212 
+408 
+GOBARDHANPUR 
+RO CHANDIKHOLE 
+AT/PO- GOBARDHANPUR 
+DANAGADI 
+755019 
+409 
+MEHENDIPUR 
+RO CHANDIKHOLE 
+AT - AT-MEHENDIPUR, POST - BHARATPUR 
+KENDRAPARA 
+754211 
+410 
+KAMPAGARH 
+RO CHANDIKHOLE 
+AT/PO-KAMPAGARH, VIA-INDUPUR 
+BARI 
+754214 
+411 
+KASPA 
+RO CHANDIKHOLE 
+AT - KASPA, POST - AHIYAS 
+DASARATHPUR 
+755036 
+412 
+NATHUABARA 
+RO CHANDIKHOLE 
+AT - AT-NATHUABAR, POST - PO- ADAMPUR PS-
+KUAKHIA 
+RASULPUR 
+755009 
+413 
+JADUPUR 
+RO CHANDIKHOLE 
+AT - JADUPUR, POST - JADUPUR 
+MAHAKALAPADA 
+754213 
+414 
+TINIMUHANI 
+RO CHANDIKHOLE 
+AT - AT-KAJALA TAHASIL MARKET PO-TINIMUHANI 
+KENDRAPARA 
+754211 
+415 
+CHANDANNAGAR 
+RO CHANDIKHOLE 
+AT - BALIA, POST - CHANDANNAGAR 
+PATTAMUNDAI 
+754217 
+416 
+CHAUDAKULATA 
+RO CHANDIKHOLE 
+AT/PO- CHOUDAKULKAT, 
+KENDRAPARA 
+754222 
+417 
+BATIPADA 
+RO CHANDIKHOLE 
+AT - BATIPADA, POST - BATIPADA 
+AUL 
+754218 
+418 
+RUDHIA 
+RO CHANDIKHOLE 
+AT - RUDHIA, POST - RUDHIA 
+KOREI 
+755033 
+419 
+KABATBANDHA 
+RO CHANDIKHOLE 
+AT - KABATABANDHA, POST - KABATABANDHA 
+DHARMASALA 
+755023 
+420 
+KUNDAPATNA 
+RO CHANDIKHOLE 
+AT - KUNDAPATNA, POST - KUNDAPATNA 
+DHARMASALA 
+755008 
+421 
+SAMIA 
+RO CHANDIKHOLE 
+AT - AT-SAMIA, POST - PO-KALAKALA 
+BARACHANA 
+754082 
+422 
+GOPALPUR 
+RO CHANDIKHOLE 
+AT - GOPALPUR, POST - KALASHREE GOPALPUR 
+BARACHANA 
+754292 
+423 
+MAHU 
+RO CHANDIKHOLE 
+AT - AT-MAHU, POST - PO-MAHU 
+AUL 
+754231 
+424 
+KARILOPATNA 
+RO CHANDIKHOLE 
+AT - KARILIPATNA, POST - KARILOPATNA 
+MARSHAGHAI 
+754223 
+425 
+ARUNNAGAR 
+RO CHANDIKHOLE 
+AT- ARUNNAGAR, POST- BARADANGA 
+MAHAKALAPADA 
+754224 
+426 
+KALAN 
+RO CHANDIKHOLE 
+AT - KALAN, POST - KALAN 
+DHARMASALA 
+755008 
+427 
+TALACHUAN 
+RO CHANDIKHOLE 
+AT - TALACHUA, POST - TALACHUA 
+RAJNAGAR 
+754242 
+428 
+BAREE MOUNT 
+RO CHANDIKHOLE 
+AT - BAREEMOUNT, POST - BARICUTTACK 
+BARI 
+755003 
+429 
+BIJAYANAGAR 
+RO CHANDIKHOLE 
+AT - AT  BIJAYANAGAR, POST - BIJAYANAGAR 
+MAHAKALAPADA 
+754224 
+430 
+TIKARAPAHANGA 
+RO CHANDIKHOLE 
+AT - AT-TIKARPANGA  PO-GATANAI 
+MAHAKALAPADA 
+754141 
+431 
+GARAPUR 
+RO CHANDIKHOLE 
+AT - GARAPUR, POST - KAPALESWAR 
+KENDRAPARA 
+754211 
+432 
+JAMBOO 
+RO CHANDIKHOLE 
+AT - JAMBOO, POST - JAMBOO 
+MAHAKALAPADA 
+754224 
+433 
+JAJPUR ROAD 
+RO CHANDIKHOLE 
+AT - DALA BYPASS,, POST - DALA 
+KOREI 
+755019 
+434 
+CHANDIKHOL 
+RO CHANDIKHOLE 
+AT-CHANDIKHOL (KC JENA MARKET COMPLEX),  
+PO-SUNGUDA 
+BARACHANA 
+755044 
+435 
+JARAKA 
+RO CHANDIKHOLE 
+AT-BIRAJA COMPLEX PO-JARAKA, 
+DHARMASALA 
+755050 
+436 
+BINJHARPUR 
+RO CHANDIKHOLE 
+AT - SAYEDPUR, POST - BINJHARPUR 
+BINJHARPUR 
+755004 
+437 
+MANGALPUR 
+RO CHANDIKHOLE 
+AT - AT - MANGALPUR, POST - POST - MANGALPUR 
+DASARATHPUR 
+755011 
+438 
+MARSHAGHAI 
+RO CHANDIKHOLE 
+AT - MARSHAGHAI, POST - MARSHAGHAI 
+MARSHAGHAI 
+754213 
+439 
+HARIPURHAT 
+RO CHANDIKHOLE 
+AT - HARIPURHAT, POST - HARIPURHAT 
+RASULPUR 
+755009 
+440 
+BALICHANDRAPUR 
+RO CHANDIKHOLE 
+AT - AT-BALICHANDRAPUR, POST - PO-
+BALICHANDRAPUR 
+BARACHANA 
+754205
+
+===== PAGE 32 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 32 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+441 
+TULASHIKSHETRA 
+RO CHANDIKHOLE 
+AT - ICHHAPUR, POST - SRIBALADEVJEW 
+KENDRAPARA 
+754212 
+442 
+KALADIA 
+RO CHANDIKHOLE 
+AT - KALADIA, POST - NAMOUZA 
+AUL 
+754231 
+443 
+RAJATOTA 
+RO CHANDIKHOLE 
+AT - AT-RAJATOTA, POST - PO-BALIBIL 
+BASUDEVPUR 
+755003 
+444 
+BALIA 
+RO CHANDIKHOLE 
+AT-BALIA,,  PO-BALIA 
+BARI 
+755005 
+445 
+KANDARPUR 
+RO CUTTACK 
+AT - KANDARPUR, POST - KANDARPUR 
+CUTTACK SADAR 
+754117 
+446 
+NAUGAON 
+RO CUTTACK 
+AT - AT-NAUGAON, POST - PO-NAUGAONHAT 
+NAUGAON 
+754113 
+447 
+PHULNAKHARA 
+RO CUTTACK 
+AT - PHULNAKHARA, POST - PHULNAKHARA 
+CUTTACK SADAR 
+754001 
+448 
+BAHUGRAM 
+RO CUTTACK 
+AT - BAHUGRAM, POST - BAHUGRAM 
+SALIPUR 
+754200 
+449 
+TANGI 
+RO CUTTACK 
+AT-KOTASAHI, POST - KOTASAHI 
+TANGI-CHOUDWAR 
+754022 
+450 
+NIALI 
+RO CUTTACK 
+AT - NIALI, POST - NIALI 
+NIALI 
+754004 
+451 
+KANAKPUR 
+RO CUTTACK 
+AT - AT-KANAKPURDEULI, POST - PO-KANAKPUR 
+TIRTOL 
+754236 
+452 
+KALAPATHAR 
+RO CUTTACK 
+AT - KALAPATHAR, POST - KALAPATHAR 
+BANKI 
+754009 
+453 
+RAHAMA 
+RO CUTTACK 
+AT - RAHAMA, POST - RAHAMA 
+KUJANG 
+754140 
+454 
+DIHASAHI 
+RO CUTTACK 
+AT PURUSHOTTAMPUR PO KADUAPADA, 
+JAGATSINGHPUR 
+754106 
+455 
+RAISUNGURA 
+RO CUTTACK 
+AT-RAISUNGURA, POST -SUNGURA 
+SALIPUR 
+754221 
+456 
+TARIKUND 
+RO CUTTACK 
+AT - TARIKUND, POST - TARIKUND 
+RAGHUNATHPUR 
+754102 
+457 
+BASUDEBPUR 
+RO CUTTACK 
+AT - BASUDEVPUR, POST - AT/PO- BASUDEVPUR 
+MAHANGA 
+754204 
+458 
+KHUNTUNI 
+RO CUTTACK 
+AT - KHUNTUNI, POST - KHUNTUNI 
+ATHAGARH 
+754033 
+459 
+NEMALO 
+RO CUTTACK 
+AT/PO-NEMALO 
+NISCHINTAKOILI 
+754203 
+460 
+GURUDIJHATIA 
+RO CUTTACK 
+AT - GURUDIJHATIA, POST - GURUDIJHATIA 
+ATHAGARH 
+754020 
+461 
+BENTAKAR 
+RO CUTTACK 
+AT/PO- BENTKAR 
+CUTTACK SADAR 
+754112 
+462 
+KANPUR 
+RO CUTTACK 
+AT/PO-KANPUR 
+NARSINGHPUR 
+754037 
+463 
+NUAPATNA 
+RO CUTTACK 
+AT - CHANDI CHOWK, NUAPATNA, POST - 
+NUAPATNA 
+TIGIRIA 
+754035 
+464 
+BILAHAT 
+RO CUTTACK 
+AT - AT-BILAHAT ,PO-TYENDAKURA, 
+CUTTACK-SADAR 
+754134 
+465 
+GOVINDPUR C 
+RO CUTTACK 
+AT - SAILO GOVINDPUR, POST - SAILO 
+GOVINDPUR 
+KANTAPADA 
+754003 
+466 
+MACHHAGAON 
+RO CUTTACK 
+AT - MACHHAGAON, POST - MACHHAGAON 
+BALIKUDA 
+754119 
+467 
+JENAPADA 
+RO CUTTACK 
+AT - JENAPADA, POST - JENAPADA 
+ATHAGARH 
+754029 
+468 
+SUNDARGRAM 
+RO CUTTACK 
+AT - SUNDARGRAM, POST - SUNDARGRAM 
+KANTAPADA 
+754002 
+469 
+JUDUM 
+RO CUTTACK 
+AT - AT-JILLINDA, POST - PO-JILLINDA 
+NARSINGHPUR 
+754032 
+470 
+MANIABANDHA 
+RO CUTTACK 
+AT-MANIABANDHA, POST -MANIABANDHA 
+BADAMBA 
+754034 
+471 
+PANKAPAL 
+RO CUTTACK 
+AT - AT-PANKAPAL, POST - PO-PANKAPAL 
+KUJANG 
+754140 
+472 
+KAKHADI 
+RO CUTTACK 
+AT/PO-KAKHADI 
+TANGI-CHOUDWAR 
+754027 
+473 
+JAIPUR 
+RO CUTTACK 
+AT - JAIPUR, POST - JAIPUR 
+RAGHUNATHPUR 
+754161 
+474 
+ALIPINGAL 
+RO CUTTACK 
+AT - ALIPINGAL, POST - ALIPINGAL 
+JAGATSINGHPUR 
+754103 
+475 
+BINISHPUR 
+RO CUTTACK 
+AT - BINISHPUR, POST - NUAPALAMAHAT 
+NIALI 
+752120 
+476 
+KASARDA 
+RO CUTTACK 
+AT - KASARDA, POST - KASARDA 
+NIALI 
+754104 
+477 
+SAFA 
+RO CUTTACK 
+AT/PO-SAFA, 
+TANGI-CHOUDWAR 
+754022 
+478 
+BALARAMPUR 
+RO CUTTACK 
+AT - AT-KUJANG, POST - PO-KUJANG 
+KUJANGA 
+754141 
+479 
+GADAMA 
+RO CUTTACK 
+AT - GADAMA, POST - GADAMA 
+BIRIDI 
+NISCHINTAKOILI 
+754159 
+480 
+CHATUA 
+RO CUTTACK 
+AT - CHATUA, POST - CHATUA 
+ERSAMA 
+754141 
+481 
+ALANAHAT 
+RO CUTTACK 
+AT - ALANAHAT, POST - ALANAHAT 
+NAUGAON 
+754107 
+482 
+SANKHATRAS 
+RO CUTTACK 
+AT-SANKHATRAS, PO-SANKHATRAS 
+BARANG 
+754052 
+483 
+KATIKATA 
+RO CUTTACK 
+AT - AT/PO-ASURESWAR,NEAR S.M COLLEGE, 
+NISCHINTAKOILI 
+754209 
+484 
+BALIAHAT 
+RO CUTTACK 
+AT - AT-BALIA, POST - ANAKHIA 
+BIRIDI 
+754152 
+485 
+RANAPUR 
+RO CUTTACK 
+AT - RANAPUR, POST - BANKI 
+DAMPARA 
+754008 
+486 
+HARIANTA 
+RO CUTTACK 
+AT - GABABASTA, POST - GABABASTA 
+BARANG 
+754001 
+487 
+TELENGAPENTHA 
+RO CUTTACK 
+AT - TELENGAPENTHA, POST - TELENGAPENTHA 
+CUTTACK SADAR 
+754051 
+488 
+PATHAPUR 
+RO CUTTACK 
+AT - PATHAPUR, POST - PATHAPUR 
+DAMPARA 
+754007 
+489 
+BRAMHAPURA 
+RO CUTTACK 
+AT - BRAHMAPURA, POST - BRAHMAPURA 
+BANKI 
+754008 
+490 
+RAMESWAR 
+RO CUTTACK 
+AT - AT-RAMESWAR, POST - P.O-RAMESWAR 
+SALIPUR 
+754201 
+491 
+ATHARBANKI 
+RO CUTTACK 
+AT - AT BIJAYACHANDRAPUR, IFFCO SQUARE, 
+POST - ATHARBANKI RAILWAY COLONY 
+KUJANG 
+754142 
+492 
+BALIKUDA CHHAK 
+RO CUTTACK 
+AT - BALIKUDA, POST - GOPALPUR 
+CUTTACK SADAR 
+753011 
+493 
+ERKANA 
+RO CUTTACK 
+AT - AT- ERAKANA, POST - PO- PODAMARAI 
+MAHANGA 
+754206 
+494 
+NAHARANA 
+RO CUTTACK 
+AT - AT-DASABATIA, POST - PO-BARAMUNDALI 
+BALIKUDA 
+754119 
+495 
+PANCHUPALLI 
+RO CUTTACK 
+AT - NARADIA, POST - PANCHAPALLI 
+ERASAMA 
+754110 
+496 
+SUBARNAPUR 
+RO CUTTACK 
+AT - SUBARNAPUR, POST - SUBARNAPUR 
+BANKI 
+754029 
+497 
+GOPINATHPUR 
+RO CUTTACK 
+AT-GOPINATHPUR,PO-SINGHANATHPITHA, 
+BADAMBA 
+754031 
+498 
+BALIJHARI 
+RO CUTTACK 
+AT - BALIJHARI, POST - BALIJHARI 
+NARSINGHPUR 
+754037 
+499 
+BAIDESWAR 
+RO CUTTACK 
+AT/PO-BAIDESWAR, VIA-KALAPATHAR, 
+BANKI 
+754017 
+500 
+PAHANGA 
+RO CUTTACK 
+AT - PAHANGA, POST - PAHANGA 
+NIALI 
+754004 
+501 
+BILASUNI 
+RO CUTTACK 
+AT - BILASUNI, POST - BILASUNI 
+NIALI 
+754004 
+502 
+TANDIKUL 
+RO CUTTACK 
+AT - TANDIKUL, POST - TANDIKUL 
+BALIKUDA 
+754138 
+503 
+TARAPUR 
+RO CUTTACK 
+AT/PO-TARAPUR 
+RAGHUNATHPUR 
+754133 
+504 
+PATILO 
+RO CUTTACK 
+AT - AT-KOTIAN, POST - PO-KOTIAN 
+TIRTOL 
+754106 
+505 
+DOSADAKI CHHAK 
+RO CUTTACK 
+AT-DOSADAKI CHHAK PO-TIRTOL 
+TIRTOL 
+754138 
+506 
+JAGANNATHPUR 
+RO CUTTACK 
+AT - JAGANNATHPUR, POST - TIRAN 
+TIRTOL 
+754138 
+507 
+ORIKANTA 
+RO CUTTACK 
+AT/PO-ORIKANTA 
+NISCHINTAKOILI 
+754293
+
+===== PAGE 33 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 33 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+508 
+BIDANASI 
+RO CUTTACK 
+AT - HINDOLKOTHI, POST - TULASIPUR 
+CUTTACK SADAR 
+753008 
+509 
+CUTTACK 
+RO CUTTACK 
+AT - AT-RATNA MANDAP, POST - ARUNODAYA 
+MARKET 
+CUTTACK SADAR 
+753012 
+510 
+JAGATSINGHPUR 
+RO CUTTACK 
+AT - BADABAZAR, POST - JAGATSINGHPUR 
+JAGATSINGHPUR 
+754103 
+511 
+MARKAT NAGAR 
+RO CUTTACK 
+AT-MARKAT NAGAR,CDA-6, PO-ABHINAB 
+BIDANASI 
+CUTTACK-SADAR 
+753014 
+512 
+MAHANADI VIHAR 
+RO CUTTACK 
+AT - MAHANADIVIHAR, POST - NAYABAZAR 
+CUTTACK SADAR 
+753004 
+513 
+PARADEEPGARH 
+RO CUTTACK 
+AT - PARADEEPGARH, POST - PARADEEPGARH 
+KUJANG 
+754141 
+514 
+SALIPUR 
+RO CUTTACK 
+AT - AT-SALIPUR (MACHUATI), POST - POST-
+SALIPUR 
+SALIPUR 
+754202 
+515 
+ATHAGARH 
+RO CUTTACK 
+AT - ATHAGARH, POST - ATHAGARH 
+ATHAGARH 
+754029 
+516 
+KATRA 
+RO CUTTACK 
+AT - AT-KATARA,, POST - PO-KATARA 
+TIRTOL 
+754106 
+517 
+NISHINTAKOILI 
+RO CUTTACK 
+AT - AT-NISCHINTAKOILI, POST - PO-
+NISCHINTAKOILI 
+NISCHINTAKOILI 
+754207 
+518 
+BALIKUDA 
+RO CUTTACK 
+AT- BALISAHI PO- BALIKUDA 
+BALIKUDA 
+754108 
+519 
+JANKOTI 
+RO CUTTACK 
+AT - JANKOTI, POST - JANKOTI 
+JAGATSINGHPUR 
+754104 
+520 
+REDHUA 
+RO CUTTACK 
+AT/PO-REDHUA 
+RAGHUNATHPUR 
+754104 
+521 
+CHOUDWAR 
+RO CUTTACK 
+AT/PO-CHOUDWAR 
+CHOUDWAR 
+MUNICIPALITY 
+754025 
+522 
+DHENKANAL 
+RO DHENKANAL 
+AT/PO-DHENKANAL, NEAR VISHAL MEGA MART, 
+BUS STAND AREA 
+SADAR 
+759001 
+523 
+GADASILA 
+RO DHENKANAL 
+AT/PO -GADASILA, 
+SADAR 
+759025 
+524 
+PINGUA 
+RO DHENKANAL 
+AT - AT-PINGUA, POST - PO-PINGUA 
+GONDIA 
+759019 
+525 
+SHANKARPUR 
+RO DHENKANAL 
+AT - SHANKARPUR, POST - SHANKARPUR 
+SADAR 
+759013 
+526 
+ANALABERENI 
+RO DHENKANAL 
+AT - ANLABERENI, POST - ANLABERENI 
+KAMAKHYANAGAR 
+759026 
+527 
+MAHIDHARPUR 
+RO DHENKANAL 
+AT/PO-MAHIDHARPUR, 
+ANGUL 
+759022 
+528 
+MAHABIROD 
+RO DHENKANAL 
+AT - AT-MAHABIROD, POST - POST-MAHABIROD 
+KANKADAHAD 
+759120 
+529 
+BABANDHA 
+RO DHENKANAL 
+AT - AT-BABANDHA, POST - PO-BABANDHA 
+HINDOL 
+759019 
+530 
+JIRAL 
+RO DHENKANAL 
+AT - JIRAL, POST - JIRAL 
+KAMAKHYANAGAR 
+759023 
+531 
+MARTHAPUR 
+RO DHENKANAL 
+AT - MARTHAPUR, POST - MARTHAPUR 
+KAMAKHYANAGAR 
+759023 
+532 
+DADARAGHATI 
+RO DHENKANAL 
+AT-PARAMHANSPUR, PO-KUALO 
+PARJANG 
+759120 
+533 
+MADHAPUR 
+RO DHENKANAL 
+AT - MADHAPUR, POST - MADHAPUR 
+ATHAMALLICK 
+759125 
+534 
+SANDA 
+RO DHENKANAL 
+AT - AT-SANDA, POST - PO-SANDA 
+KAMAKHYANAGAR 
+759019 
+535 
+KALAMCHHUIN 
+RO DHENKANAL 
+AT/PO-KALAMCHHUIN 
+TALCHER 
+759103 
+536 
+TUMUSINGHA 
+RO DHENKANAL 
+AT - TUMUSINGHA, POST - TUMUSINGHA 
+KAMAKHYANAGAR 
+759026 
+537 
+TUBEY 
+RO DHENKANAL 
+AT - TUBEY, POST - TUBEY 
+BANARPAL 
+759122 
+538 
+HONDAPA 
+RO DHENKANAL 
+AT - HANDAPA, POST - HANDAPA 
+KISHORE NAGAR 
+759134 
+539 
+INDIPUR 
+RO DHENKANAL 
+AT - AT/PO-INDIPUR DHENKANAL, POST - INDIPUR 
+ODAPADA 
+759025 
+540 
+PABITRANAGAR 
+RO DHENKANAL 
+AT - AT-PARABIL, POST - PO-PARABIL 
+KANIHA 
+759100 
+541 
+THAKURGARH 
+RO DHENKANAL 
+AT - AT-THAKURGARH, POST - PO-THAKURGARH 
+ATHAMALLICK 
+759125 
+542 
+BADASUANLO 
+RO DHENKANAL 
+AT - BADASUANLO, POST - BADASUANLO 
+KAMAKHYANAGAR 
+759039 
+543 
+BADATRIBIDA 
+RO DHENKANAL 
+AT - BADATRIBIDA, POST - BADATRIBIDA 
+KANIHA 
+759117 
+544 
+KABERA 
+RO DHENKANAL 
+AT/PO-KABERA, MADHAPUR 
+GONDIA 
+759014 
+545 
+DURGAPUR 
+RO DHENKANAL 
+AT - DURGAPUR, POST - DURGAPUR 
+CHHENDIPADA 
+759127 
+546 
+MUKTAPOSI 
+RO DHENKANAL 
+AT - MUKTAPASI, POST - MUKTAPASI 
+PARJANG 
+759120 
+547 
+GANDANALI 
+RO DHENKANAL 
+AT - AT-GANDANALI, POST - PO-GANDANALI 
+HINDOL 
+759021 
+548 
+HATURA 
+RO DHENKANAL 
+AT/PO-HATURA 
+HINDOL 
+759020 
+549 
+KHINDA 
+RO DHENKANAL 
+AT - AT- KHINDA, POST - POST- KHINDA 
+ANGUL 
+759129 
+550 
+G.N.PRASAD 
+RO DHENKANAL 
+AT/PO- G.N. PRASAD,VIA- MATHAKARGOLA 
+BHUBAN 
+759024 
+551 
+KIAKATA 
+RO DHENKANAL 
+AT/PO-KIAKATA 
+ATHAMALLICK 
+759126 
+552 
+JAGANNATHPUR 
+RO DHENKANAL 
+AT/PO-JAGANNATHPUR VIA-HULLURSINGHA 
+ANGUL 
+759132 
+553 
+LODHANI 
+RO DHENKANAL 
+AT-LODHANI, POST - LODHANI 
+PARJANG 
+759120 
+554 
+KHAMAR 
+RO DHENKANAL 
+AT - AT-BAGADIA, POST - PO-BAGADIA 
+CHHENDIPADA 
+759141 
+555 
+DANARA 
+RO DHENKANAL 
+AT - DANARA, POST - DANARA 
+TALCHER 
+759103 
+556 
+NAKCHI 
+RO DHENKANAL 
+AT - NAKCHI, POST - NAKCHI 
+KISHORE NAGAR 
+759126 
+557 
+BIRASAL 
+RO DHENKANAL 
+AT/PO-BIRASAL,VIA-BADASUANLO, 
+KANKADAHAD 
+759039 
+558 
+ANGUL 
+RO DHENKANAL 
+AT-6TH LANE AMALAPADA,HANUMAN 
+BAZAR,ANGUL 
+ANGUL 
+759122 
+559 
+AIDA 
+RO DHENKANAL 
+AT/PO-ATHAMALLIK 
+ATHAMALLICK 
+759125 
+560 
+GURUJANG 
+RO DHENKANAL 
+AT/PO-GURUJANG 
+TALCHER 
+759100 
+561 
+NALAM 
+RO DHENKANAL 
+AT/PO-NALAM, VIA-KANIHA, 
+KANIHA 
+759117 
+562 
+BADAKERJANG 
+RO DHENKANAL 
+AT/PO-BADAKERJANG, VIA-HAKIMPADA, 
+BANARPAL 
+759143 
+563 
+CHASAGURUJANG 
+RO DHENKANAL 
+AT- UDIT NAGAR, PALLAHADA PO-PALLAHADA, 
+PALLAHARA 
+759119 
+564 
+BHUBAN 
+RO DHENKANAL 
+AT - KALI BAZAR CHOWK, POST - BHUBAN 
+BHUBAN 
+759017 
+565 
+KAMAKHYA NGR 
+RO DHENKANAL 
+AT - MUNDIDEULI,KAMAKHYNAGAR, POST - 
+MUNDIDEULI,KAMAKHYANAGAR 
+KAMAKHYANAGAR 
+759018 
+566 
+HINDOL 
+RO DHENKANAL 
+AT - NIZIGARH, POST - HINDOL 
+HINDOL 
+759022 
+567 
+BAJRAKOTE 
+RO DHENKANAL 
+AT - BAJRAKOTE, POST - BAJRAKOTE 
+KANIHA 
+759105 
+568 
+TALCHER 
+RO DHENKANAL 
+AT-LOKANATH MARKET COMPLEX, PO-TALCHER 
+TALCHER 
+759100 
+569 
+LANGIJODA 
+RO DHENKANAL 
+AT- SOUBHAGYA NAGAR , NEAR TALABEDA 
+CHOWK, PO-KANDHAL, 
+TALCHER 
+759100
+
+===== PAGE 34 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 34 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+570 
+JARADA 
+RO DHENKANAL 
+AT-NTPC CHHAKA, PO-BIJIGOLA, VIA-KANIHA, 
+KANIHA 
+759117 
+571 
+STATION SQUARE 
+RO DHENKANAL 
+AT- CALTEX, PO- DHENKANAL 
+SADAR 
+759013 
+572 
+HANDIDHUA 
+RO DHENKANAL 
+AT HANDIDHUA CHHAWK PO TALCHER 
+TALCHER 
+759100 
+573 
+BAZARPADA 
+RO DHENKANAL 
+AT - AT-BAZARAPADA(INFRONT OF CONGRESS 
+BHAWAN), POST - PO-ANGUL 
+BANARPAL 
+759122 
+574 
+RAIJHARAN 
+RO DHENKANAL 
+AT - AT-RAIJHARAN, POST - PO-RAIJHARAN 
+CHHENDIPADA 
+759130 
+575 
+BANARPAL 
+RO DHENKANAL 
+AT - ASHA TALKIES COMPLEX,  PO-BANARPAL 
+BANARPAL 
+759128 
+576 
+DERANG 
+RO DHENKANAL 
+AT/PO-DERANG, 
+KANIHA 
+759117 
+577 
+PATRAPADA 
+RO DHENKANAL 
+AT/PO- PATRAPADA, VIA- BAGEDIA, 
+CHHENDIPADA 
+759141 
+578 
+KARAMULA 
+RO DHENKANAL 
+AT - ODISHA GRAMEEN BANK,KARAMUL, POST - 
+KARAMUL 
+GONDIA 
+759014 
+579 
+GAJAMARA 
+RO DHENKANAL 
+AT/PO - SADEIBERENI, 
+SADAR 
+759013 
+580 
+CHHENDIPADA 
+RO DHENKANAL 
+AT /PO-CHHENDIPADA, 
+CHHENDIPADA 
+759124 
+581 
+ODAPADA 
+RO DHENKANAL 
+AT - AT ODAPADA, POST - PO HINDOLROAD 
+ODAPADA 
+759019 
+582 
+MANDAR 
+RO DHENKANAL 
+AT - AT-MANDAR, POST - PO-MANDAR 
+GONDIA 
+759016 
+583 
+RASOL 
+RO DHENKANAL 
+AT - AT/PO-RASOL, POST - RASOL 
+HINDOL 
+759021 
+584 
+HATBADRA 
+RO JASHIPUR 
+AT - HATBADRA, POST - HATBADRA 
+KUSUMI 
+757050 
+585 
+BHANJKIA 
+RO JASHIPUR 
+AT - BHANJAKIA, POST - BHANJAKIA 
+RARUAN 
+757091 
+586 
+TATO 
+RO JASHIPUR 
+AT - TATO, POST - TATO 
+KARANJIA 
+757036 
+587 
+MANADA 
+RO JASHIPUR 
+AT/P.O.-MANADA, 
+BISOI 
+757033 
+588 
+GORUMAHISANI 
+RO JASHIPUR 
+AT/PO/PS-GORUMAHISANI, 
+RAIRANGPUR 
+757042 
+589 
+JAMUKESWAR 
+RO JASHIPUR 
+AT - JAMUKESWAR, POST - JAMUKESWAR 
+JASHIPUR 
+757034 
+590 
+TANGABILA 
+RO JASHIPUR 
+AT - AT-TANGABILA, POST - PO-TANGABILA 
+JASHIPUR 
+757036 
+591 
+BADAMTALIA 
+RO JASHIPUR 
+AT - BADAMTALIA, POST - BADAMTALIA 
+BIJATALA 
+757048 
+592 
+KENDUMUNDI 
+RO JASHIPUR 
+AT - AT-KENDUMUNDI, POST - PO-KENDUMUNDI 
+KARANJIA 
+757037 
+593 
+DALIMA 
+RO JASHIPUR 
+AT - BADADALIMA, POST - BADADALIMA 
+TIRING 
+757053 
+594 
+JHARADIHI 
+RO JASHIPUR 
+AT - JHARADIHI, POST - BAHALDA ROAD 
+BAHALDA 
+757054 
+595 
+ASANA 
+RO JASHIPUR 
+AT - AT ASANA, POST - PO ASANA 
+BISOI 
+757033 
+596 
+MAHULDIHA 
+RO JASHIPUR 
+AT - MAHULDIHA, POST - MAHULDIHA 
+THAKURMUNDA 
+757038 
+597 
+BASINGI 
+RO JASHIPUR 
+AT - AT-BASINGI, POST - PO-BASINGI 
+BAHALDA 
+757046 
+598 
+CHITRAPOSI 
+RO JASHIPUR 
+AT - AT-CHITRAPOSI, PO-CHITRAPOSI, 
+KARANJIA 
+757037 
+599 
+NUAGAON 
+RO JASHIPUR 
+AT - NUAGAON, POST - NUAGAON 
+BISOI 
+757033 
+600 
+SARGADA 
+RO JASHIPUR 
+AT - SARAGADA, POST - SARAGADA 
+BIJATALA 
+757048 
+601 
+KADADIHA 
+RO JASHIPUR 
+AT - KADADIHA, POST - KULIPOSHI 
+KARANJIA 
+757037 
+602 
+MORANDA 
+RO JASHIPUR 
+AT/PO-MORANDA 
+JAMDA 
+757046 
+603 
+KENDUJUANI 
+RO JASHIPUR 
+AT - KENDUJIANI, POST - KENDUJIANI 
+KARANJIA 
+757037 
+604 
+JASHIPUR 
+RO JASHIPUR 
+AT - JASHIPUR, POST - JASHIPUR 
+JASHIPUR 
+757034 
+605 
+KARANJIA 
+RO JASHIPUR 
+AT-KARANJIA GOLEI CHHAK INFRONT OF 
+BHUMIKA EYE HOSPITAL, WARD NO-01, PO-
+KARANJIA, 
+KARANJIA 
+757037 
+606 
+RAIRANGPUR 
+RO JASHIPUR 
+AT-MAIN ROAD RAIRANGPUR, PO-RAIRANGPUR, 
+RAIRANGPUR 
+757043 
+607 
+MAHULDIHA(R) 
+RO JASHIPUR 
+AT - MAHULDIHA, POST - RAIRANGPUR 
+RAIRANGPUR 
+757043 
+608 
+RARUAN 
+RO JASHIPUR 
+AT - AT-RARUAN, POST - PO-RARUAN 
+RARUAN 
+757035 
+609 
+SARUBALI 
+RO JASHIPUR 
+AT - AT-SARUBALI, POST - PO-SUKRULI 
+SUKRULI 
+757039 
+610 
+THAKURMUNDA 
+RO JASHIPUR 
+AT-THAKURMUNDA PO-THAKURMUNDA 
+THAKURMUNDA 
+757038 
+611 
+BISOI 
+RO JASHIPUR 
+AT - BISOI, POST - BISOI 
+BISOI 
+757033 
+612 
+RASAMTALA 
+RO JASHIPUR 
+AT - RASAMTOLA, POST - RASAMTOLA 
+KARANJIA 
+757037 
+613 
+JEYPORE 
+RO JEYPORE 
+AT/PO- JEYPORE, OPPSITE: BANKA MATHA 
+JEYPORE 
+764001 
+614 
+KHAIRAPUT 
+RO JEYPORE 
+AT/PO- KHAIRPUT 
+KHAIRPUT 
+764046 
+615 
+NANDAPUR 
+RO JEYPORE 
+AT - AT NANDAPUR, POST - PO NANDAPUR 
+NANDAPUR 
+764037 
+616 
+MATHILI 
+RO JEYPORE 
+AT/PO- MATHILI,  NEAR GANDHI CHOWK 
+MATHILI 
+764044 
+617 
+KUNDRA 
+RO JEYPORE 
+AT - KUNDRA, POST - KUNDRA 
+KUNDRA 
+764002 
+618 
+SEMILIGUDA 
+RO JEYPORE 
+AT - INDIRA NAGAR, SEMILIGUDA PO- 
+SEMILIGUDA 
+SEMILIGUDA 
+764036 
+619 
+KUSUMI(JYP) 
+RO JEYPORE 
+AT - KUSUMI, POST - KUSUMI 
+KOTPAD 
+764055 
+620 
+KALIMELA 
+RO JEYPORE 
+AT/PO -KALIMELA,  INFRONT OF POST OFFICE 
+KALIMELA 
+764047 
+621 
+POTTANGI 
+RO JEYPORE 
+AT - AT-POTTANGI, POST - PO-POTTANGI 
+POTTANGI 
+764039 
+622 
+DASAMANTAPUR 
+RO JEYPORE 
+AT/PO - DASAMANTAPUR, 
+DASMANTPUR 
+764028 
+623 
+PODIA 
+RO JEYPORE 
+AT/PO-PODIA 
+PODIA 
+764047 
+624 
+DHAMANAHANDI 
+RO JEYPORE 
+AT/PO- DHAMANAHANDI 
+KOTPAD 
+764058 
+625 
+KUMULI 
+RO JEYPORE 
+AT/PO- KUMULI 
+BORIGUMA 
+764057 
+626 
+KUDUMULUGUMA 
+RO JEYPORE 
+AT/PO - KUDUMULUGUMMA 
+KHAIRPUT 
+764043 
+627 
+LAMTAPUT 
+RO JEYPORE 
+AT - LAMTAPUT, POST - LAMTAPUT 
+LAMTAPUT 
+764081 
+628 
+BANDHUGAON 
+RO JEYPORE 
+AT/PO- BANDHUGAON 
+BANDHUGAON 
+764027 
+629 
+KORUKONDA 
+RO JEYPORE 
+AT/PO- KORUKONDA 
+KORUKONDA 
+764045 
+630 
+KAKIRIGUMA 
+RO JEYPORE 
+AT/PO- KAKIRIGUMA, 
+LAXMIPUR 
+765013 
+631 
+PADUA 
+RO JEYPORE 
+AT - BANJALAPUT, PADUA, NANDAPUR, POST - 
+KULABIR 
+NANDAPUR 
+764038 
+632 
+KORAPUT 
+RO JEYPORE 
+AT/PO-KORAPUT,  NEAR TAHASIL OFFICE, MAIN 
+ROAD 
+KORAPUT 
+764020 
+633 
+RAMGIRI 
+RO JEYPORE 
+AT/PO- RAMGIRI, GROUND FLOOR, PANCHAYAT 
+BOIPARIGUDA 
+764043
+
+===== PAGE 35 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 35 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+OFFICE, INFRONT OF RAMGIRI BUS STAND, 
+634 
+NARAYANPATNA 
+RO JEYPORE 
+AT/PO-NARAYANPATNA, 
+NARAYANAPATNA 
+764014 
+635 
+DIGAPUR 
+RO JEYPORE 
+AT/PO-DIGAPUR 
+KUNDRA 
+764005 
+636 
+AMBAGUDA 
+RO JEYPORE 
+AT/PO-  AMBAGUDA 
+JEYPORE 
+764055 
+637 
+MV-79 
+RO JEYPORE 
+AT- MV.79, PO-LACHIPETA 
+KALIMELA 
+764087 
+638 
+MALKANGIRI 
+RO JEYPORE 
+AT-CHHIDANANDA STREET MALKANGIRI, PO-
+MALKANGIRI, 
+MALKANGIRI 
+764045 
+639 
+B.SINGPUR 
+RO JEYPORE 
+AT/PO- B.SINGPUR, 
+BORIGUMA 
+764057 
+640 
+ALMANDA 
+RO JEYPORE 
+AT/PO- ALAMANDA 
+BANDHUGAON 
+764027 
+641 
+SIKHAPALI 
+RO JEYPORE 
+AT- MV 17 MAIN ROAD, PO- SIKHAPALI, 
+MALKANGIRI 
+764056 
+642 
+MOTU 
+RO JEYPORE 
+AT/PO-MOTU 
+KALIMELA 
+764047 
+643 
+SUNABEDA 
+RO JEYPORE 
+AT/PO SUNABEDA,  INFRONT OF NAC OFFICE 
+SUNABEDA, MUNICIPAL COMPLEX SUNABEDA 
+SEMILIGUDA 
+763001 
+644 
+PHAMPUNI 
+RO JEYPORE 
+AT/PO- PHAMPUNI 
+JEYPORE 
+764002 
+645 
+CHALANGUDA 
+RO JEYPORE 
+AT-CHALANAGUDA, PO-JUJHARI VIA 
+MIRGANIGUDA, 
+BORIGUMA 
+764063 
+646 
+SASAHANDI 
+RO JEYPORE 
+AT/PO- SASAHANDI 
+BORIGUMA 
+764056 
+647 
+MATHALPUT 
+RO JEYPORE 
+AT- MINES ROAD, MATHALPUT, PO-MATHALPUT, 
+SEMILIGUDA 
+763008 
+648 
+JALAPUT 
+RO JEYPORE 
+AT - JALAPUT, POST - JALAPUT 
+NANDAPUR 
+764041 
+649 
+GOVINDAPALI 
+RO JEYPORE 
+AT/PO - GOVINDAPALI, NEAR GOVINDAPALI BUS 
+STAND 
+KHAIRPUT 
+764044 
+650 
+KATHRAGADA 
+RO JEYPORE 
+AT/PO-KATHARGADA, 
+BORIGUMA 
+764057 
+651 
+PODAGODA 
+RO JEYPORE 
+AT/PO- PODAGADA 
+DASMANTPUR 
+764013 
+652 
+JAMUNDA 
+RO JEYPORE 
+AT/PO- JAMUNDA, 
+JEYPORE 
+764055 
+653 
+CHANDILI 
+RO JEYPORE 
+AT - CHANDILI, POST - CHANDILI 
+KOTPAD 
+764058 
+654 
+SUNKI 
+RO JEYPORE 
+AT/PO- SUNKI 
+POTTANGI 
+764039 
+655 
+DONGERPAUNSI 
+RO JEYPORE 
+AT/PO- DANGARPAUNSI, 
+KUNDRA 
+764002 
+656 
+MV-64 
+RO JEYPORE 
+AT - AT MV 64, POST - POST PULIMETLA 
+PODIA 
+764086 
+657 
+MV-88 
+RO JEYPORE 
+AT-M.V. 88 PO-MALABHARAM 
+KALIMELA 
+764087 
+658 
+ONKADILLI 
+RO JEYPORE 
+AT/PO- ONKADILLI 
+LAMTAPUT 
+764042 
+659 
+PADMAGIRI 
+RO JEYPORE 
+AT/PO- PADMAGIRI,  NEAR BUS STOP 
+MALAKANGIRI 
+764045 
+660 
+BORIGUMA 
+RO JEYPORE 
+AT/PO-  BORIGUMA, NEAR TRAFFIC SQUARE 
+BORIGUMA 
+764056 
+661 
+KOTPAD 
+RO JEYPORE 
+AT/PO- KOTPAD 
+KOTPAD 
+764058 
+662 
+BOIPARIGUDA 
+RO JEYPORE 
+AT/PO- BOIPARIGUDA, 
+BOIPARIGUDA 
+764043 
+663 
+KUNDULI 
+RO JEYPORE 
+AT/PO- KUNDULI, 
+POTTANGI 
+764036 
+664 
+KEONJHAR 
+RO KEONJHAR 
+AT - NEW MARKET KEONJHAR, POST - KEONJHAR 
+KEONJHAR 
+758001 
+665 
+SOSO 
+RO KEONJHAR 
+AT - SOSO, POST - SOSO 
+HATADIHI 
+758078 
+666 
+BANSPAL 
+RO KEONJHAR 
+AT - SAHARPUR, POST - BANSPAL 
+BANSPAL 
+758072 
+667 
+BHAGAMUNDA 
+RO KEONJHAR 
+AT - BHAGAMUNDA, POST - BHAGAMUNDA 
+HARICHANDANPUR 
+758080 
+668 
+PIPILIA 
+RO KEONJHAR 
+AT - PIPILIA, POST - PIPILIA 
+GHATAGAON 
+758029 
+669 
+KENDEIPOSI 
+RO KEONJHAR 
+AT - KENDEIPOSI, POST - KENDEIPOSI 
+PATNA 
+758017 
+670 
+PANDAPADA 
+RO KEONJHAR 
+AT - PANDAPADA, POST - PANDAPADA 
+GHATAGAON 
+758087 
+671 
+DEOGAON 
+RO KEONJHAR 
+AT - DEOGAON, POST - KUSHALESWAR 
+GHASIPURA 
+758002 
+672 
+DHAKOTHA 
+RO KEONJHAR 
+AT - DHAKOTHA, POST - DHAKOTHA 
+ANANDAPUR 
+758049 
+673 
+BATO 
+RO KEONJHAR 
+AT - BATO, POST - BATO 
+GHASIPURA 
+758043 
+674 
+REMULI 
+RO KEONJHAR 
+AT - AT/PO-REMULI, 
+CHAMPUA 
+758047 
+675 
+BAYA PANDADHAR 
+RO KEONJHAR 
+AT - AT-BAYAPANDADHAR, POST - POST-
+BAYAPANDADHAR 
+BANSPAL 
+758018 
+676 
+PALASPANGA 
+RO KEONJHAR 
+AT - PALASPANGA, POST - PALASPANGA 
+KEONJHAR 
+758063 
+677 
+SAINKUL 
+RO KEONJHAR 
+AT - SAINKUL, POST - SAINKUL 
+GHASIPURA 
+758043 
+678 
+KHALIAMENTA 
+RO KEONJHAR 
+AT - KHALIAMENTA, POST - KHALIAMENTA 
+GHASIPURA 
+758063 
+679 
+SALAPADA 
+RO KEONJHAR 
+AT - AT-SALAPADA, POST - PO-SALAPADA 
+ANANDAPUR 
+758020 
+680 
+NANDIPADA 
+RO KEONJHAR 
+AT - JAGANNATHPUR, POST - BASANTIA 
+HATADIHI 
+756144 
+681 
+BENAMUNDA 
+RO KEONJHAR 
+AT - BENAMUNDA, POST - BALABHADRAPUR 
+TELKOI 
+758076 
+682 
+BALIBANDHA 
+RO KEONJHAR 
+AT - BALIBANDHA, POST - BALIBANDHA 
+JHUMPURA 
+758031 
+683 
+KANJIPANI 
+RO KEONJHAR 
+AT - KANJIPANI, POST - KANJIPANI 
+BANSPAL 
+758018 
+684 
+BAMEBARI 
+RO KEONJHAR 
+AT - BAMEBARI, POST - BAMEBARI 
+JODA 
+758034 
+685 
+KHIREITANGIRI 
+RO KEONJHAR 
+AT - AT-KHIREITANGIRI, POST - PO-KHIREITANGIRI 
+PATNA 
+758046 
+686 
+BHANDA 
+RO KEONJHAR 
+AT - BHANDA, POST - BHANDA 
+CHAMPUA 
+758044 
+687 
+BARAHATIPURA 
+RO KEONJHAR 
+AT - BARHATIPURA, POST - BARHATIPURA 
+GHATAGAON 
+758027 
+688 
+JYOTIPUR 
+RO KEONJHAR 
+AT - JYOTIPUR, POST - JYOTIPUR 
+CHAMPUA 
+758046 
+689 
+B. KARANJIA 
+RO KEONJHAR 
+AT - AT/PO-B.KARANJIA, POST - AT/PO-B.KARANJIA 
+CHAMPUA 
+758044 
+690 
+MAHADEIJODA 
+RO KEONJHAR 
+AT - MAHADEIJODA, POST - MAHADEIJODA 
+KEONJHAR 
+758013 
+691 
+TARTARA 
+RO KEONJHAR 
+AT/PO-TARATARA, VIA-ANANDAPUR, 
+ANANDAPUR 
+758021 
+692 
+PADMAPUR 
+RO KEONJHAR 
+AT - PADMAPUR, POST - PADMAPUR 
+KEONJHAR 
+758013 
+693 
+SALANIA 
+RO KEONJHAR 
+AT - AT/PO-SALANIA, VIA-MANJURI ROAD, 
+HATADIHI 
+756121 
+694 
+PITHAGOLA 
+RO KEONJHAR 
+AT - PITHAGOLA, POST - PITHAGOLA 
+HARICHANDANPUR 
+758028 
+695 
+BILEIPADA 
+RO KEONJHAR 
+AT - AT/PO-BILEIPADA, POST - AT/PO-BILEIPADA 
+JODA 
+758038 
+696 
+MACHHAGARH 
+RO KEONJHAR 
+AT - AT- MACHHAGARH, POST - POST- 
+MACHHAGARH 
+SAHARPADA 
+758016 
+697 
+CHAUTHIA 
+RO KEONJHAR 
+AT - AT-CHOUTHIA, POST - PO-CHOUTHIA 
+JHUMPURA 
+758044
+
+===== PAGE 36 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 36 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+698 
+JODA 
+RO KEONJHAR 
+AT - PILLER NO: 20, JODA, POST - JODA 
+JODA 
+758034 
+699 
+BARBIL 
+RO KEONJHAR 
+AT - BATA CHHAWK, BARBIL, POST - BARBIL 
+JODA 
+758035 
+700 
+ANANDAPUR 
+RO KEONJHAR 
+AT/PO-ANANDAPUR 
+ANANDAPUR 
+758021 
+701 
+CHAMPUA 
+RO KEONJHAR 
+AT - AT- CHAMPUA, POST - PO- CHAMPUA 
+CHAMPUA 
+758041 
+702 
+DD COLLEGE 
+RO KEONJHAR 
+AT/PO-DD COLLEGE ROAD, BANIAPAT, 
+KEONJHAR 
+758001 
+703 
+OSME 
+RO KEONJHAR 
+AT - MINING ROAD, POST - KEONJHARGARH 
+KEONJHAR 
+758001 
+704 
+CHILIDA 
+RO KEONJHAR 
+AT - AT-CHILIDA, POST - PO-CHILIDA 
+PATNA 
+758036 
+705 
+KIP-BASUDEVPUR 
+RO KEONJHAR 
+AT - BASUDEVPUR, POST - BASUDEVPUR 
+JODA 
+758047 
+706 
+GHATGAON 
+RO KEONJHAR 
+AT - AT/PO-GHATAGAON, 
+GHATAGAON 
+758027 
+707 
+KUNDALA 
+RO KEONJHAR 
+AT - AT-KUNDALA  , PO-MIRIGIKHOJI 
+SAHARPADA 
+758031 
+708 
+MALLIPOSI 
+RO KEONJHAR 
+AT - MALLIPOSI, POST - MUSHAKHORI 
+PATNA 
+758030 
+709 
+ARSALA 
+RO KEONJHAR 
+AT - ARSALA, POST - ARSALA 
+JHUMPURA 
+758031 
+710 
+CHHENAPADI 
+RO KEONJHAR 
+AT - CHHENAPADI, POST - CHHENAPADI 
+HATADIHI 
+758083 
+711 
+MALARPADA 
+RO KEONJHAR 
+AT - AT/PO-MALARPADA 
+SAHARPADA 
+758045 
+712 
+BADAPARI 
+RO KHURDA 
+AT/PO-TANGI 
+TANGI 
+752023 
+713 
+BAGHAMARI 
+RO KHURDA 
+AT - AT- BAGHAMARI, ABOVE ANADI CLOTH 
+STORE, POST - BAGHAMARI 
+BEGUNIA 
+752061 
+714 
+BAHADAJHOLA 
+RO KHURDA 
+AT - BAHADAJHOLA, POST - BAHADAJHOLA 
+NUAGAON 
+752082 
+715 
+BAJAPUR 
+RO KHURDA 
+AT - BAJPUR, POST - BAJPUR 
+KHURDA 
+752060 
+716 
+BALUGAON(N) 
+RO KHURDA 
+AT - BALUGAON, POST - BALUGAON 
+NAYAGARH 
+752070 
+717 
+BANIGOCHHA 
+RO KHURDA 
+AT - AT-BANIGOCHHA, POST - PO-BANIGOCHHA 
+DASAPALLA 
+752089 
+718 
+BANKOI 
+RO KHURDA 
+AT - BANKOI, POST - BANKOI 
+BOLAGARH 
+752065 
+719 
+BANPUR 
+RO KHURDA 
+AT - JAGANNATHPUR, POST - BANPUR 
+BANAPUR 
+752031 
+720 
+BEGUNIA 
+RO KHURDA 
+AT - BEGUNIA, POST - BEGUNIA 
+BEGUNIA 
+752062 
+721 
+BENAPANJARI 
+RO KHURDA 
+AT - ARAGUL,, POST - ARAGUL 
+JATNI 
+752050 
+722 
+BHAPUR 
+RO KHURDA 
+AT - BHAPUR, POST - BHAPUR 
+BHAPUR 
+752063 
+723 
+BHUSANDAPUR 
+RO KHURDA 
+AT - BALIPATPUR, POST - BHUSANDPUR 
+TANGI 
+752021 
+724 
+BOLAGARH 
+RO KHURDA 
+AT/PO- BOLGARH, NEAR BOLGARH GP OFFICE, 
+BOLGARH 
+752066 
+725 
+BOTALAMA 
+RO KHURDA 
+AT - BOTALAMA, POST - CHHATRAPADA 
+BEGUNIA 
+752038 
+726 
+PATIA CHHAK 
+RO KHURDA 
+AT - PLOT-393/394, POST - PATIA 
+BHUBANESWAR 
+751031 
+727 
+DARPANARAYANPUR 
+RO KHURDA 
+AT - DARPANARAYANPUR, POST - 
+DARPANARAYANPUR 
+RANPUR 
+752079 
+728 
+DHALAPATHAR 
+RO KHURDA 
+AT - DHALAPATHAR, POST - KALAPATHAR 
+BOLGARH 
+754009 
+729 
+DUMDUMA 
+RO KHURDA 
+AT-PLOT NO-1229, PHASE-II DUMDUMA HOUSING 
+BOARD, POST - PO-DUMDUMA 
+BHUBANESWAR 
+751019 
+730 
+GAMBHARIMUNDA 
+RO KHURDA 
+AT - GAMBHARIMUNDA, POST - 
+GAMBHARIMUNDA 
+BANPUR 
+752035 
+731 
+GANIA 
+RO KHURDA 
+AT/PO-GANIA 
+GANIA 
+752085 
+732 
+GARHBANIKILO 
+RO KHURDA 
+AT - GARHBANIKILO, POST - GARHBANIKILO 
+RANPUR 
+752026 
+733 
+GODIPADA 
+RO KHURDA 
+AT - AT GODIPADA, POST - GODIPADA 
+ODAGAON 
+752092 
+734 
+GOPALPUR 
+RO KHURDA 
+AT - GOPLAPUR, POST - GOPALPUR 
+RANPUR 
+752025 
+735 
+HALADIA 
+RO KHURDA 
+AT - AT-GADAHALADIA, POST - GADAHALADIA 
+KHURDA 
+752055 
+736 
+JANKIA 
+RO KHURDA 
+AT - AT/PP/PS-JANKIA, DIST-KHORDHA, POST - 
+JANKIA 
+KHURDA 
+752020 
+737 
+KARBAR 
+RO KHURDA 
+AT - AT-KARABAR  VIA-BHAPUR, POST - PO-
+KARABAR NAYAGARH 
+BHAPUR 
+752063 
+738 
+KHALISAHI 
+RO KHURDA 
+AT - KHALISAHI, POST - KHALISAHI 
+KHANDAPARA 
+752077 
+739 
+KHURDA 
+RO KHURDA 
+AT - KHORDHA, POST - KHORDHA 
+KHURDA 
+752055 
+740 
+KISHOREPRASAD 
+RO KHURDA 
+AT - KISHOREPRASAD, POST - KISHOREPRASAD 
+GANIA 
+752085 
+741 
+KOSKA 
+RO KHURDA 
+AT - KOSKA, POST - KOSKA 
+KHANDAPARA 
+752093 
+742 
+KUHURI 
+RO KHURDA 
+AT - KUHURI, POST - KUHURI 
+TANGI 
+752027 
+743 
+KURAL 
+RO KHURDA 
+AT/PO-KURAL 
+ODAGAON 
+752090 
+744 
+LATHIPADA 
+RO KHURDA 
+AT / PO LATHIPADA, VIA MANDHATAPUR 
+NAYAGARH 
+752079 
+745 
+MADHYAKHANDA 
+RO KHURDA 
+AT - MADHYAKHANDA, POST - MADHYAKHANDA 
+DASAPALLA 
+752093 
+746 
+MAHIPUR 
+RO KHURDA 
+AT/PO-MAHIPUR 
+NUAGAON 
+752094 
+747 
+MENDHASAL 
+RO KHURDA 
+AT - MENDHASALA, POST - MENDHASALA 
+JATNI 
+752059 
+748 
+NAIRI 
+RO KHURDA 
+AT/PO- NACHUNI, 
+CHILIKA 
+752029 
+749 
+NARANGARH 
+RO KHURDA 
+AT - NARANGARH, POST - NARANGARH 
+KHURDA 
+752018 
+750 
+NAYAGARH 
+RO KHURDA 
+AT - KHANDAPADA ROAD, POST - KHANDAPADA 
+ROAD,INFONT OF BHAGABATI JEWELLERY 
+,NAYAGARH, 
+NAYAGARH 
+752069 
+751 
+NIRAKARPUR 
+RO KHURDA 
+AT - NIRAKARPUR, POST - NIRAKARPUR 
+TANGI 
+752019 
+752 
+NUAGAON 
+RO KHURDA 
+AT - NUAGAON, POST - NUAGAON 
+NUAGAON 
+752083 
+753 
+PICHIKOLI 
+RO KHURDA 
+AT - PICHUKULI, POST - PICHUKULI 
+BOLGARH 
+752054 
+754 
+PUBUSAHI 
+RO KHURDA 
+AT - PUBUSAHI, POST - PUBUSAHI 
+KHURDA 
+752055 
+755 
+RAJSUNAKHALA 
+RO KHURDA 
+AT - RAJSUNAKHALA, POST - RAJSUNAKHALA 
+RANPUR 
+752065 
+756 
+SARANKUL 
+RO KHURDA 
+AT - AT-SARANKUL, POST - PO-SARANKUL 
+ODAGAON 
+752080 
+757 
+SIKO 
+RO KHURDA 
+AT - SIKO, POST - SIKO 
+TANGI 
+752038 
+758 
+TAMANDO 
+RO KHURDA 
+AT - TAMANDO, POST - TAMANDO 
+JATNI 
+751028 
+759 
+TULASIPUR 
+RO KHURDA 
+AT-SANATULASIPUR, PO-TULASIPUR, 
+BEGUNIA 
+754008 
+760 
+DADHA 
+RO KHURDA 
+AT - DADHA, POST - DADHA 
+BHUBANESWAR 
+754005
+
+===== PAGE 37 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 37 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+761 
+IRC VILLAGE 
+RO KHURDA 
+AT -N/6 308, IRC VILLAGE, NAYAPALLI, 
+BHUBANESWAR, 
+BHUBANESWAR 
+751015 
+762 
+ITAMATI 
+RO KHURDA 
+AT/PO-ITAMATI, 
+NAYAGARH 
+752068 
+763 
+BALUGAON (K) 
+RO KHURDA 
+AT - CHILIKA ROAD, POST - BALUGAON 
+CHILIKA 
+752030 
+764 
+KANTILO 
+RO KHURDA 
+AT - KANTILO, POST - KANTILO 
+KHANDAPARA 
+752078 
+765 
+ODAGAON 
+RO KHURDA 
+AT-ODAGAON,PO-ODAGAON, 
+ODAGAON 
+752081 
+766 
+JATANI 
+RO KHURDA 
+AT - AT-NANGALIA COMPLEX, POST - JATNI 
+JATNI 
+752050 
+767 
+SANAPALLA 
+RO KHURDA 
+AT - SANAPALLA, POST - PALLAHAT 
+KHURDA 
+752056 
+768 
+BARAMUNDA 
+RO KHURDA 
+AT - PLOT NO- A/18,RUCHIKA 
+MARKET,BHUBANESWAR, POST - BARAMUNDA 
+BHUBANESWAR 
+751003 
+769 
+OLASINGH 
+RO KHURDA 
+AT/PO-OLASINGH, 
+TANGI 
+752020 
+770 
+SARANGDHARPUR 
+RO KHURDA 
+AT/PO-SARANGDHARPUR 
+RANPUR 
+752026 
+771 
+DASAPALLA 
+RO KHURDA 
+AT BARAPURIKIA PO DASAPALLA 
+DASAPALLA 
+752084 
+772 
+GANDAMUNDA 
+RO KHURDA 
+AT - GANDAMUNDA, POST - KHANDAGIRI 
+BHUBANESWAR 
+751030 
+773 
+MALLIPADA 
+RO KHURDA 
+AT - PLOT NO 842/3281, MALLIPADA, NEAR TIMES 
+GURUKUL, POST - MALLIPADA 
+BHUBANESWAR 
+751029 
+774 
+BHANJANAGAR 
+RO PHULBANI 
+AT- RED CROSS ROAD NEAR M BAZAR, PO-
+BHANJANAGAR 
+GHUMSAR 
+761126 
+775 
+BUGUDA 
+RO PHULBANI 
+AT /PO- BUGUDA 
+BUGUDA 
+761118 
+776 
+PANCHABHUTI 
+RO PHULBANI 
+AT/PO-PANCHABHUTI 
+JAGANNATHPRASAD 
+761121 
+777 
+BANDHAGUDA 
+RO PHULBANI 
+AT - AT BANDHAGUDA, POST - PO BANDHAGUDA 
+SHERAGADA 
+761106 
+778 
+BADABARSINGI 
+RO PHULBANI 
+AT - BADABARSINGI, POST - BADABARSINGI 
+BELLAGUNTHA 
+761124 
+779 
+ASHURABANDHA 
+RO PHULBANI 
+AT - ASURABANDHA, POST - ASURABANDHA 
+SORADA 
+761151 
+780 
+KADUA 
+RO PHULBANI 
+AT - AT-KADUA, POST - POST-KADUA 
+JAGANNATHPRASAD 
+761121 
+781 
+GANGAPUR 
+RO PHULBANI 
+AT - GANGAPUR, POST - GANGAPUR 
+BELLAGUNTHA 
+761123 
+782 
+THURUBURAI 
+RO PHULBANI 
+AT - THURUBURAI, POST - THURUBURAI 
+SHERAGADA 
+761146 
+783 
+SORADA 
+RO PHULBANI 
+AT -BADADANDA, POST - SORADA 
+SORADA 
+761108 
+784 
+MANITARA 
+RO PHULBANI 
+AT/PO- MANITARA 
+BUGUDA 
+761118 
+785 
+TARASINGI 
+RO PHULBANI 
+AT/PO- TARASINGI 
+JAGANNATHPRASAD 
+761131 
+786 
+GAYAGANDA 
+RO PHULBANI 
+AT - GAYAGANDA, POST - GAYAGANDA 
+JAGANNATH 
+PRASAD 
+761131 
+787 
+PRATAPUR(J) 
+RO PHULBANI 
+AT-KALYANPUR, PO-PRATAPUR, 
+JAGANNATH 
+PRASAD 
+761119 
+788 
+BONKA 
+RO PHULBANI 
+AT/PO -BONKA VIA-BELLAGUNTHA, 
+BELLAGUNTHA 
+761119 
+789 
+BALIPADAR 
+RO PHULBANI 
+AT/PO-BALIPADAR 
+BUGUDA 
+761117 
+790 
+BELLAGUNTHA 
+RO PHULBANI 
+AT/PO BELLAGUNTHA, NEAR NAC OFFICE, 
+BELLAGUNTHA 
+761119 
+791 
+JAGANATH PRASAD 
+RO PHULBANI 
+AT - JAGANNATHPRASAD, POST - 
+JAGANNATHPRASAD 
+JAGANNATH 
+PRASAD 
+761121 
+792 
+KOTGARH 
+RO PHULBANI 
+AT/PO- KOTGARH, NEAR JAGANNATH TEMPLE, 
+KOTGARH 
+762105 
+793 
+BELGHAR 
+RO PHULBANI 
+AT/PO- BELGHAR 
+TUMUDIBANDH 
+762107 
+794 
+RAIKIA 
+RO PHULBANI 
+AT/PO- RAIKIA, IN FRONT OF RAIKIA BUS STAND, 
+RAIKIA 
+762101 
+795 
+SAGADA(B) 
+RO PHULBANI 
+AT - AT SAGADA, POST - PO SAGADA 
+BOUDH 
+762016 
+796 
+PHULBANI 
+RO PHULBANI 
+AT -ANANDA BAZAR COMPLEX MAIN ROAD 
+PHULBANI, POST - PO-PHULBANI 
+PHULBANI 
+762001 
+797 
+B.N.PUR 
+RO PHULBANI 
+AT - BIRANARASINGHPUR (B N PUR), POST - 
+BIRANARASINGHPUR (B N PUR) 
+HARBHANGA 
+762029 
+798 
+MADHAPUR 
+RO PHULBANI 
+AT/PO- MADHAPUR 
+HARBHANGA 
+762012 
+799 
+BUDAGUDA 
+RO PHULBANI 
+AT - BUDAGUDA, POST - BUDAGUDA 
+DARINGBADI 
+762103 
+800 
+GHANTAPADA 
+RO PHULBANI 
+AT/ PO- GHANTAPADA 
+KANTAMAL 
+762018 
+801 
+MANAMUNDA 
+RO PHULBANI 
+AT - MANAMUNDA, POST - MANAMUNDA 
+KANTAMAL 
+762016 
+802 
+KANTAMAL 
+RO PHULBANI 
+AT - AT- KANTAMAL, POST - PO- KANTAMAL 
+KANTAMAL 
+762017 
+803 
+BALIGUDA 
+RO PHULBANI 
+AT - BAZARSAHI,BALIGUDA, POST - 
+BAZARSAHI,BALIGUDA 
+BALIGUDA 
+762103 
+804 
+BOUDH 
+RO PHULBANI 
+AT/PO- BOUDH, INFRONT OF NAC OFFICE, 
+BOUDH 
+762014 
+805 
+KURTAMGARH 
+RO PHULBANI 
+AT/PO-KURTAMGARH 
+TUMUNIBANDH 
+762109 
+806 
+SAHAJPAL 
+RO PHULBANI 
+AT - SAHAJPAL, POST - SANGRAMPUR 
+BOUDH 
+762015 
+807 
+KHAJURIPADA 
+RO PHULBANI 
+AT/PO-KHAJURIPADA 
+KHAJURIPADA 
+762012 
+808 
+TIKABALI 
+RO PHULBANI 
+AT/PO- TIKABALI, NEAR PVT BUS STAND 
+TIKABALI 
+762010 
+809 
+PHIRINGIA 
+RO PHULBANI 
+AT - AT-PHIRINGIA, POST - PO-PHIRINGIA 
+PHIRINGIA 
+762011 
+810 
+DARINGBADI 
+RO PHULBANI 
+AT/PO-DARINGBADI,  LAXMI BAZAR 
+DARINGBADI 
+762104 
+811 
+G UDAYAGIRI 
+RO PHULBANI 
+AT - NEAR SHIV TEMPLE, COLLEGE ROAD, G 
+UDAYAGIRI, POST - G UDAYAGIRI 
+G UDAYAGIRI 
+762100 
+812 
+ASTARANGA 
+RO PIPLI 
+AT - ASTARANGA, POST - ASTARANGA 
+ASTARANGA 
+752109 
+813 
+BALAKATI 
+RO PIPLI 
+AT - AT-BALAKATI, POST - BALAKATI 
+BALIANTA 
+752100 
+814 
+BALANGA 
+RO PIPLI 
+AT/PO: BALANGA 
+PIPLI 
+752105 
+815 
+BALIGUALI 
+RO PIPLI 
+AT/PO- BALIGUALI 
+PURI SADAR 
+752002 
+816 
+BALIPATNA 
+RO PIPLI 
+AT - BALIPATNA, POST - BALIPATNA 
+BALIPATANA 
+752102 
+817 
+BAMANAL 
+RO PIPLI 
+AT - BAMANAL, POST - BAMANAL 
+NIMAPARA 
+752121 
+818 
+BANGURIGAON 
+RO PIPLI 
+AT - BANGURIGAON, POST - BANGURIGAON 
+KAKATPUR 
+752118 
+819 
+BHINGARPUR 
+RO PIPLI 
+AT - AT- BHINGARPUR, POST - PO-- BHATAPATNA 
+BALIANTA 
+752115 
+820 
+BHUBANESWAR 
+RO PIPLI 
+AT - PLOT NO. A/4 ,UNIT-4, POST - 
+BHUBANESWAR , GPO 
+BBSR 
+751001
+
+===== PAGE 38 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 38 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+821 
+BRAHMAGIRI 
+RO PIPLI 
+AT - ALARPUR, POST - BRAHMAGIRI 
+BRAHMAGIRI 
+752011 
+822 
+CHALISBATIA 
+RO PIPLI 
+AT - CHALISBATIA, POST - ALASANA 
+PURI SADAR 
+752012 
+823 
+CHANDANPUR 
+RO PIPLI 
+AT - CHANDANPUR, POST - CHANDANPUR 
+PURI SADAR 
+752012 
+824 
+CHARICHHAK 
+RO PIPLI 
+AT-CHARICHHAK PO- BRAHMAKUNDI, 
+NIMAPARA 
+752113 
+825 
+CH. NUAPADA 
+RO PIPLI 
+AT - AT/PO-CHILIKANUAPADA, POST - AT/PO-
+CHILIKANUAPADA 
+BRAHMAGIRI 
+752033 
+826 
+DHAULI 
+RO PIPLI 
+AT - ST-JAGANNATH VIHAR (IN FRONT OF AMBER 
+SHOWROOM), PO-SISUPALGARH, 
+BHUBANESWAR, 
+BBSR 
+751002 
+827 
+ERABANGA 
+RO PIPLI 
+AT - AT-ERABANGA , NEAR BEGUNIA CHOWK PO-
+ERABANGA 
+NIMAPARA 
+752110 
+828 
+GADARODANGA 
+RO PIPLI 
+AT - AT-GADARODANGA, POST - PO-
+GADARODANGA 
+BRAHMAGIRI 
+752011 
+829 
+GADISAGADA 
+RO PIPLI 
+AT - AT-GADISAGADA, POST - PO-GADISAGADA 
+KANAS 
+752017 
+830 
+GHORADIA 
+RO PIPLI 
+AT - GHORADIA, POST - GHORADIA 
+DELANGA 
+752015 
+831 
+INDIPUR 
+RO PIPLI 
+AT/PO-INDIPUR, 
+DELANGA 
+752016 
+832 
+JUNEI 
+RO PIPLI 
+AT - AT-KONARK BAZAR, POST - PO-KONARK,PURI 
+KONARK 
+752111 
+833 
+KALYANPUR 
+RO PIPLI 
+AT - AT-KALYANPUR, POST - PO-KALYANPUR 
+DELANGA 
+752015 
+834 
+KANAS 
+RO PIPLI 
+AT - KANAS, POST - KANAS 
+KANAS 
+752017 
+835 
+KANTI 
+RO PIPLI 
+AT - KANTI, POST - KANTI 
+PIPLI 
+752104 
+836 
+KAPILESWARPUR 
+RO PIPLI 
+AT - KAPILESWARPUR, POST - KAPILESWARPUR 
+PURI SADAR 
+752043 
+837 
+KUNDHEI 
+RO PIPLI 
+AT - KUNDHEI, POST - KUNDHEI 
+KAKATPUR 
+752108 
+838 
+LATAHARAN 
+RO PIPLI 
+AT - AT- LATAHARAN, POST - PO- LATAHARAN 
+KAKATPUR 
+752119 
+839 
+MALUD 
+RO PIPLI 
+AT/PO-MALUD VIA -PARIKUDA 
+BRAHMAGIRI 
+752032 
+840 
+MANGALPUR 
+RO PIPLI 
+AT - MANGALPUR, POST - MANGALPUR 
+PIPLI 
+752104 
+841 
+NARISHA 
+RO PIPLI 
+AT - NARISO, POST - NARISO 
+BALIPATANA 
+754004 
+842 
+NAYAHAT 
+RO PIPLI 
+AT - NAYAHAT, POST - NAYAHAT 
+NIMAPARA 
+752107 
+843 
+NIMAPARA 
+RO PIPLI 
+AT - NIMAPARA, POST - NIMAPARA 
+NIMAPARA 
+752106 
+844 
+OLHAN 
+RO PIPLI 
+AT - OLHAN, POST - OLHAN 
+KANAS 
+752019 
+845 
+OSTAPUR KHANDA 
+SAHI 
+RO PIPLI 
+AT - AT/PO-KHANDASAHI 
+ASTARANGA 
+752119 
+846 
+PAHAL 
+RO PIPLI 
+AT - PAHAL, POST - PAHAL 
+BALIANTA 
+752101 
+847 
+PANASAPADA 
+RO PIPLI 
+AT - AT-PANASPADA, POST - PO-PANASPADA 
+BRAHMAGIRI 
+752011 
+848 
+PATTANAIKIA 
+RO PIPLI 
+AT - PATTANAIKIA, POST - PATTANAIKIA 
+SATYABADI 
+752046 
+849 
+PIPLI 
+RO PIPLI 
+AT - NUAHAAT, BHARASHAPUR, POST - PIPLI 
+PIPLI 
+752104 
+850 
+PURI 
+RO PIPLI 
+AT - GRAND ROAD, POST - PURI 
+PURI 
+752001 
+851 
+RAJAS 
+RO PIPLI 
+AT/PO-RAJAS, 
+BALIPATANA 
+752114 
+852 
+RENCH-KHELAR 
+RO PIPLI 
+AT - KHELAR, POST - RENCH 
+NIMAPARA 
+752114 
+853 
+RUSHIPADA 
+RO PIPLI 
+AT - JAUNLIPOKHARI, POST - MAHAPUR 
+GOP 
+752002 
+854 
+SAKHIGOPAL 
+RO PIPLI 
+AT - RMC CAMPUS ,SAKHIGOPAL, POST - 
+SAKHIGOPAL 
+SATYABADI 
+752014 
+855 
+SARANGAJODI 
+RO PIPLI 
+AT - SARANGAJODI, POST - SARANGAJODI 
+SATYABADI 
+752014 
+856 
+SATAPADA 
+RO PIPLI 
+AT/PO-SATAPADA 
+BRAHMAGIRI 
+752011 
+857 
+SIRULIMOHAVIR 
+RO PIPLI 
+AT - SIRULI, POST - SIRULI 
+PURI 
+752012 
+858 
+SRIMUKHA 
+RO PIPLI 
+AT - SRIMUKHA, POST - OLIKANA 
+NIMAPARA 
+752114 
+859 
+UDAYAPUR 
+RO PIPLI 
+AT - UDAYAPUR, POST - UDAYAPUR 
+ASTARANGA 
+752109 
+860 
+KAKATPUR 
+RO PIPLI 
+AT - KAKATPUR, POST - KAKATPUR 
+KAKATPUR 
+752108 
+861 
+BANAMALIPUR 
+RO PIPLI 
+AT - SEKHPATNA, POST - MAJHIHARA 
+BALIPATANA 
+752103 
+862 
+RASULGARH 
+RO PIPLI 
+AT - RASULGARH, POST - RASULGARH 
+BBSR 
+751010 
+863 
+SWARGADWAR 
+RO PIPLI 
+AT - GOUDABDA SAHI,BIDHABA ASHRAM 
+CHHAK,PO-PURI 
+PURI 
+752001 
+864 
+TANKAPANI ROAD 
+RO PIPLI 
+PLOT NO -2171,RAVI TALKIES 
+SQUARE,TANKAPANIROAD, 
+BBSR 
+751014 
+865 
+UNIT - I MKT. 
+RO PIPLI 
+AT - AT-KALINGA MARKET COMPLEX   NEAR 
+INDIAN PETROL PUMP, POST - ASHOKNAGAR 
+BBSR 
+751009 
+866 
+BHIMTANGI 
+RO PIPLI 
+AT - BADHEI BANKA CHHAKA, POST - OLD TOWN 
+BBSR 
+751002 
+867 
+KALPANA SQUARE 
+RO PIPLI 
+AT - KALPANA SQUARE, POST - BJB NAGAR 
+BBSR 
+751014 
+868 
+KHARAVELA NAGAR 
+RO PIPLI 
+AT - KHARAVELA NAGAR,  T.E & S.C.E.R.T 
+COMPLEX, POST - UNIT-4, BEHIND RABINDRA 
+MANDAP 
+BBSR 
+751001 
+869 
+SHREE VIHAR 
+RO PIPLI 
+AT - AT- CHAKRA TIRTHA ROAD, POST - PO- PURI 
+STATION ROAD 
+PURI 
+752002 
+870 
+GABAKUNDA 
+RO PIPLI 
+AT - GABAKUNDA, POST - GABAKUNDA 
+SATYABADI 
+752045 
+871 
+ALARPUR 
+RO PIPLI 
+AT - ALARPUR (RANGABAZAR), POST - GADA 
+SRIRAMPUR 
+BALIANTA 
+752100 
+872 
+BJEM 
+RO PIPLI 
+AT/PO-BJBNAGAR 
+BBSR 
+751014 
+873 
+PRATAPRUDRAPUR 
+RO PIPLI 
+AT - PLOT  NO-3301/7174,PRATAPRUDRAPUR, 
+POST - PRATAPRUDRAPUR 
+BALIANTA 
+752102 
+874 
+HARIPUR-JATNI 
+RO PIPLI 
+AT - AT-HARIPUR, POST - POST-GODIPUT 
+MATIAPADA 
+PIPLI 
+752050 
+875 
+KETAKIPATNA 
+RO PIPLI 
+AT - AT-KETAKIPATNA, POST - PO-LALITAPAHANDI 
+PIPLI 
+752045 
+876 
+CHUPURING 
+RO PIPLI 
+AT- CHUPURING, PO - GADASAHI, VIA-KANAS, 
+PIPLI 
+752017
+
+===== PAGE 39 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 39 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+877 
+ALASAHI 
+RO PIPLI 
+AT - ALASAHI, POST - ALASAHI 
+PIPLI 
+752109 
+878 
+HARIPUR-PIPLI 
+RO PIPLI 
+AT - AT/PO-HARIPUR, POST - HARIPUR 
+PIPLI 
+752104 
+879 
+CCO-BHUBANESWAR 
+RO PIPLI 
+  
+BHUBANESWAR 
+751030 
+880 
+PARALAKHEMUNDI 
+RO RAYAGADA 
+AT - PALACE STREET, POST - PARALAKHEMUNDI 
+GOSANI 
+761200 
+881 
+GURANDI 
+RO RAYAGADA 
+AT/PO-  GURANDI, 
+GOSANI 
+761210 
+882 
+HADUBHANGI 
+RO RAYAGADA 
+AT - HADUBHANGI, POST - KHARADA 
+KASHINAGAR 
+761208 
+883 
+ADAVA 
+RO RAYAGADA 
+AT - ADAVA, POST - ADAVA 
+MOHANA 
+761217 
+884 
+RAMGIRI 
+RO RAYAGADA 
+AT - RAMAGIRI, POST - RAMAGIRI 
+R.UDAYAGIRI 
+761016 
+885 
+UPPALADA 
+RO RAYAGADA 
+AT - MAIN ROAD UPPALADA, UPPALADA, POST - 
+UPPALADA 
+GOSANI 
+761211 
+886 
+KHANDAVA 
+RO RAYAGADA 
+AT - KHANDAVA, POST - KHANDAVA 
+KASHINAGAR 
+761206 
+887 
+NARAYANPUR 
+RO RAYAGADA 
+AT - AT/PO:NARAYANPUR 
+RAYAGADA 
+761212 
+888 
+MOHANA 
+RO RAYAGADA 
+AT - MOHANA, POST - MOHANA 
+MOHANA 
+761015 
+889 
+CHELLIGADA 
+RO RAYAGADA 
+AT - CHELLIGADA, POST - ACCESS   RESTRICTED 
+R.UDAYAGIRI 
+761016 
+890 
+JIMIDIPETA 
+RO RAYAGADA 
+AT - JIMIDIPETA, POST - JIMIDIPETA 
+RAYAGADA 
+765002 
+891 
+AMBADOLA 
+RO RAYAGADA 
+AT-MAIN ROAD AMBADOLA ,PO -AMBADOLA, 
+MUNIGUDA 
+765021 
+892 
+TIKIRI 
+RO RAYAGADA 
+AT - TIKIRI, POST - TIKIRI 
+KASHIPUR 
+765015 
+893 
+NAIRA 
+RO RAYAGADA 
+AT - NAIRA, POST - NAIRA 
+PADMAPUR 
+765024 
+894 
+KUJENDRI 
+RO RAYAGADA 
+AT - KUJENDRI, POST - KUJENDRI 
+RAMANAGUDA 
+765023 
+895 
+KOLNARA 
+RO RAYAGADA 
+AT - KOLNARA, POST - KOLNARA 
+KOLNARA 
+765017 
+896 
+SIKARPAI 
+RO RAYAGADA 
+AT - SIKARPAI, POST - SIKARPAI 
+KALYANSINGHPUR 
+765017 
+897 
+BISSAMCUTTACK 
+RO RAYAGADA 
+AT/PO:BISSAMCUTTACK 
+BISSAMCUTTACK 
+765019 
+898 
+CHANDRAPUR 
+RO RAYAGADA 
+AT - CHANDRAPUR, POST - CHANDRAPUR 
+CHANDRAPUR 
+765020 
+899 
+JAGANNATHPUR 
+RO RAYAGADA 
+AT/PO- JAGANNATHPUR 
+GUNUPUR 
+765034 
+900 
+DURGI 
+RO RAYAGADA 
+AT - DURGI, POST - DURGI 
+BISSAMCUTTACK 
+765019 
+901 
+GUNUPUR (RGD) 
+RO RAYAGADA 
+AT - SUBUDHI COLONY, POST - GUNUPUR 
+GUNUPUR 
+765022 
+902 
+RAYAGADA 
+RO RAYAGADA 
+AT-CONVENT ROAD, PO-RAYAGADA, NEAR 
+SACRED HEART SCHOOL 
+RAYAGADA 
+765001 
+903 
+DANGASORADA 
+RO RAYAGADA 
+AT/PO-  DANGASORADA, 
+CHANDRAPUR 
+765020 
+904 
+KENDUGUDA 
+RO RAYAGADA 
+AT - AT- KENDUGUD, POST - PO- TEMBAGUDA 
+PADAMPUR 
+765025 
+905 
+SIRIGUDA 
+RO RAYAGADA 
+AT - SIRIGUDA, POST - SIRIGUDA 
+GUDARI 
+765026 
+906 
+MUKUNDPUR 
+RO RAYAGADA 
+AT - MUKUNDAPUR, POST - MUKUNDAPUR 
+KOLNARA 
+765029 
+907 
+CHATIKONA 
+RO RAYAGADA 
+AT/PO:CHATIKONA 
+BISSAMCUTTACK 
+765019 
+908 
+GORAKHPUR 
+RO RAYAGADA 
+AT/PO- GORAKHPUR, 
+KASHIPUR 
+765015 
+909 
+GUMUDA 
+RO RAYAGADA 
+AT- GUMUDA, PO- GUMUDA LAXMIPUR 
+RAMANAGUDA 
+765024 
+910 
+PADMAPUR 
+RO RAYAGADA 
+AT/PO- PADMAPUR, 
+PADMAPUR 
+765025 
+911 
+MUNIGUDA 
+RO RAYAGADA 
+AT - MUNIGUDA, POST - MUNIGUDA 
+MUNIGUDA 
+765020 
+912 
+RAYAGADA EV.BR 
+RO RAYAGADA 
+AT - KASTURI NAGAR, POST - KASTURI NAGAR, 
+NEAR HONDA SHOWROOM, RAYAGADA 
+RAYAGADA 
+765001 
+913 
+RAMANAGUDA 
+RO RAYAGADA 
+AT - AT-RAMANAGUDA, POST - PO-RAMANAGUDA 
+RAMANAGUDA 
+765029 
+914 
+GUDARI 
+RO RAYAGADA 
+AT - OLD SBI STREET GUDARI, POST - GUDARI 
+GUDARI 
+765026 
+915 
+UKKAMBA 
+RO RAYAGADA 
+AT - AT-UKKAMBA, POST - PO-UKKAMBA 
+RAMNAGUDA 
+765024 
+916 
+MANGASPUR 
+RO SAMBALPUR 
+AT/PO-MANGASPUR 
+TANGARPALI 
+770019 
+917 
+KANAKTORA 
+RO SAMBALPUR 
+AT/PO- KANAKTORA 
+LAKHANPUR 
+768226 
+918 
+KINJIRKELA 
+RO SAMBALPUR 
+AT/PO- KINJIRKELA 
+BALISANKARA 
+770015 
+919 
+KARAMDIHI 
+RO SAMBALPUR 
+AT/PO- KARAMDIHI , 
+SUBDEGA 
+770002 
+920 
+BIRBIRA 
+RO SAMBALPUR 
+AT/PO- BIRBIRA 
+SADAR 
+770022 
+921 
+SALANGABAHAL 
+RO SAMBALPUR 
+AT/PO- SALANGABAHAL 
+KUARMUNDA 
+770033 
+922 
+KINJIRMA 
+RO SAMBALPUR 
+AT/PO-KINJIRMA, 
+SADAR 
+SUNDARGARH 
+770019 
+923 
+SAHAJBAHAL 
+RO SAMBALPUR 
+AT/PO- SAHAJBAHAL 
+BARGAON 
+770016 
+924 
+JARANGLOI 
+RO SAMBALPUR 
+AT/PO- JARANGLOI, 
+BADGAON 
+770016 
+925 
+BANDEGA 
+RO SAMBALPUR 
+AT/PO-BANDEGA, 
+BALISANKARA 
+770074 
+926 
+SARASARA 
+RO SAMBALPUR 
+AT/PO- SARSARA 
+BONAIGARH 
+770051 
+927 
+KHUNTGAON 
+RO SAMBALPUR 
+AT/PO-  KHUNTGAON 
+LAHUNIPADA 
+770044 
+928 
+MUNDHER 
+RO SAMBALPUR 
+AT - BHABANIPALI, POST - AT-BHABANIPALI PO-
+JHANKARPALI DIST-SAMBALPUR PIN-768005 
+JUJOMURA 
+768005 
+929 
+SUNDERGARH 
+RO SAMBALPUR 
+AT - MISSION ROAD, SUNDERGARH, POST -
+SUNDERGARH 
+SUNDERGARH 
+770001 
+930 
+BIRKERA 
+RO SAMBALPUR 
+AT-BIRKERA PO-RANTO BIRKERA VIA-LATHIKATA 
+LATHIKATA 
+770037 
+931 
+CHANDINIMAL 
+RO SAMBALPUR 
+AT - SAHASPUR, POST - SAHASPUR 
+LAIKERA 
+768215 
+932 
+RENGALBEDA 
+RO SAMBALPUR 
+AT/PO-RENGALBEDA, 
+REAMAL 
+768119 
+933 
+TINKBIR 
+RO SAMBALPUR 
+AT/PO-TINKBIR, 
+REAMAL 
+768109 
+934 
+MALIDIHI 
+RO SAMBALPUR 
+AT-MALIDIHI,PO-MALIDIHI 
+RAJGANGPUR 
+770017 
+935 
+GUNDIADIHI 
+RO SAMBALPUR 
+AT - GUNDIADIHI, POST - GUNDIADIHI 
+LEPHRIPARA 
+770012 
+936 
+BILUNG 
+RO SAMBALPUR 
+AT - AT/PO BILUNG, VIA KESAIBAHAL, 
+BAMRA 
+768228 
+937 
+KUNTARA 
+RO SAMBALPUR 
+AT - KUNTARA, POST - KUNTRARA 
+KUCHINDA 
+768227 
+938 
+BASANTI COLONY (RKL) 
+RO SAMBALPUR 
+AT - AM-40,BASANTI COLONY, PO- ROURKELA, 
+INFRONT OF SBI 
+ROURKELA 
+769012 
+939 
+BURLA 
+RO SAMBALPUR 
+AT/PO- BURLA 
+DHANAKAUDA 
+768017 
+940 
+BELPAHAR 
+RO SAMBALPUR 
+AT/PO-GUMADERA 
+LAKHANPUR 
+768218
+
+===== PAGE 40 (text) =====
+CLASSIFICATION I PUBLIC 
+ 
+TENDER FOR SUPPLY AND INSTALLATION OF INVERTER AND BATTERY AT  BRANCHES/OFFICES OF ODISHA GREAMEEN BANK 
+ 
+ 40 
+S N 
+BRANCH NAME 
+RO NAME 
+ADDRESS 
+BLOCK 
+PINCODE 
+941 
+KOEL NAGAR (RKL) 
+RO SAMBALPUR 
+AT - D/3, KOEL NAGAR, POST - SHAKTINAGAR, 
+ROURKELA 
+ROURKELA 
+769014 
+942 
+RAJGANGPUR 
+RO SAMBALPUR 
+AT/PO- RAJGANGPUR, 
+RAJGANGPUR 
+770017 
+943 
+HEMGIR 
+RO SAMBALPUR 
+AT/PO- HEMGIR, 
+HEMGIR 
+770013 
+944 
+BONAIGARH 
+RO SAMBALPUR 
+AT/PO-  BONAIGARH 
+BONAIGARH 
+770038 
+945 
+BADMAL 
+RO SAMBALPUR 
+AT/PO-BADMAL 
+JHARSUGUDA 
+768202 
+946 
+KANDABAHAL 
+RO SAMBALPUR 
+AT/PO- KIREI, 
+SADAR 
+770073 
+947 
+CHANTIPALI 
+RO SAMBALPUR 
+AT - CHANTIPALI, POST - CHARPALI 
+LAKHANPUR 
+768226 
+948 
+SASON 
+RO SAMBALPUR 
+AT/PO- SASON, 
+DHANAKAUDA 
+768200 
+949 
+DHANUPALI 
+RO SAMBALPUR 
+AT/PO-  DHANUPALI 
+MANESWAR 
+768005 
+950 
+KUCHINDA 
+RO SAMBALPUR 
+AT/PO- KUCHINDA , PADMALOCHAN BUILDING 
+,KUCHINDA 
+KUCHINDA 
+768222 
+951 
+BAGDIHI 
+RO SAMBALPUR 
+AT/PO- BAGDIHI 
+KIRMIRA 
+768220 
+952 
+LAKHANPUR 
+RO SAMBALPUR 
+AT - BEHERAGUDA, POST - LAKHANPUR 
+LAKHANPUR 
+768219 
+953 
+JUJOMURA 
+RO SAMBALPUR 
+AT/PO- JUJOMURA 
+JUJOMURA 
+768105 
+954 
+PADIABAHAL 
+RO SAMBALPUR 
+AT/PO-PADIABAHAL, 
+JUJOMURA 
+768112 
+955 
+KOLABIRA 
+RO SAMBALPUR 
+AT/PO-KOLABIRA, 
+KOLABIRA 
+768213 
+956 
+NAKTIDEUL 
+RO SAMBALPUR 
+AT/PO-NAKTIDEUL, 
+NAKTIDEUL 
+768118 
+957 
+LAIKERA 
+RO SAMBALPUR 
+AT/PO- LAIKERA 
+LAIKERA 
+768215 
+958 
+BABUBANDH 
+RO SAMBALPUR 
+AT-BABUBANDH, PO-KALAMATI, 
+DHANAKAUDA 
+768025 
+959 
+GARPOSH 
+RO SAMBALPUR 
+AT/PO- GARPOSH, 
+BAMRA 
+768224 
+960 
+RAJPUR 
+RO SAMBALPUR 
+AT/PO-RAJPUR, 
+JHARSUGUDA 
+768216 
+961 
+BHIKAMPALI 
+RO SAMBALPUR 
+AT - BHIKAMPALI, POST - KAPILAPUR 
+LAKHANPUR 
+768226 
+962 
+LAIDA 
+RO SAMBALPUR 
+AT-KHAJURIAPADA PO -LAIDA  , 
+RENGALI 
+768214 
+963 
+SAHASPUR 
+RO SAMBALPUR 
+AT/PO- SAHASPUR, 
+MANESWAR 
+768113 
+964 
+FASIMAL 
+RO SAMBALPUR 
+AT/PO-FASIMAL, 
+JAMANKIRA 
+768107 
+965 
+KANSAR 
+RO SAMBALPUR 
+AT/PO-KANSAR, 
+TILEIBANI 
+768121 
+966 
+JHIRLAPALI 
+RO SAMBALPUR 
+AT/PO-  JHIRLAPALI 
+KOLABIRA 
+768213 
+967 
+BUDHAPAL 
+RO SAMBALPUR 
+AT- BUDHAPAL , PO-SARAPAL 
+REAMAL 
+768109 
+968 
+BATGAON 
+RO SAMBALPUR 
+AT/PO- BATGAON 
+NAKTIDEUL 
+768106 
+969 
+CHARMAL 
+RO SAMBALPUR 
+AT/PO-CHARMAL, 
+RAIRAKHOL 
+768106 
+970 
+KANTAPALI 
+RO SAMBALPUR 
+AT/PO-KANTAPALI, 
+BARKOTE 
+768108 
+971 
+KALLA 
+RO SAMBALPUR 
+AT/PO-KALLA, VIA- BARKOTE, 
+BARKOTE 
+768110 
+972 
+BALLAM 
+RO SAMBALPUR 
+AT/PO-  BALLAM 
+BARKOTE 
+768108 
+973 
+JHARSUGUDA 
+RO SAMBALPUR 
+AT -KALIMANDIR ROAD , PO- KALIMANDIR ROAD, 
+NEAR PAHADI CHOWK 
+JHARSUGUDA 
+768202 
+974 
+DEOGARH 
+RO SAMBALPUR 
+AT-COLLEGE ROAD, DEOGARH, POST - DEOGARH 
+TILEIBANI 
+768108 
+975 
+CHIPLIMA 
+RO SAMBALPUR 
+AT- RRTTS CAMPUS, CHIPLIMA, PO - CHIPLIMA, 
+DHANAKAUDA 
+768025 
+976 
+KUSUMI(SBP) 
+RO SAMBALPUR 
+AT/PO- KUSUMI 
+KUCHINDA 
+768227 
+977 
+BHOJPUR 
+RO SAMBALPUR 
+AT - BHOJPUR, POST - BHOJPUR 
+JAMANKIRA 
+768107 
+978 
+KATARBAGA 
+RO SAMBALPUR 
+AT - KATARBAGA, POST - KATARBAGA 
+RENGALI 
+768212 
+979 
+SAKHIPADA 
+RO SAMBALPUR 
+AT - RATH COMPLEX, SAKHIPADA MAIN ROAD, 
+POST - SADAR, SAMBALPUR 
+DHANAKAUDA 
+768001 
+980 
+RAIRAKHOL 
+RO SAMBALPUR 
+AT/PO- RAIRAKHOL, NEAR KADAMBA 
+PADIA,BEHIND BUS STAND 
+RAIRAKHOL 
+768106 
+981 
+SARB 
+SARB 
+ Cuttack 
+SADAR 
+753004

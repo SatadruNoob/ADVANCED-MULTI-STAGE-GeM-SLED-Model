@@ -1,0 +1,162 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553",
+  "processed": "2026-11-22 21:34:03",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 11,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "role": "BOQ",
+      "status": "READ",
+      "pages": 1,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "role": "BOQ",
+      "status": "NOT_READ",
+      "note": ".csv files are saved but not read yet"
+    },
+    {
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "role": "BOQ",
+      "status": "READ",
+      "pages": 1,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "role": "BOQ",
+      "status": "NOT_READ",
+      "note": ".csv files are saved but not read yet"
+    },
+    {
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "role": "BOQ",
+      "status": "READ",
+      "pages": 1,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "role": "BOQ",
+      "status": "NOT_READ",
+      "note": ".csv files are saved but not read yet"
+    },
+    {
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "role": "Buyback",
+      "status": "READ",
+      "pages": 44,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 4,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 5,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 5,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqDocument/2026/11/21/finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "bytes": 357937
+    },
+    {
+      "page": 5,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqLineItemsDocument/2026/11/21/finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "bytes": 655
+    },
+    {
+      "page": 6,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqDocument/2026/11/21/finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "action": "DOWNLOADED",
+      "reason": "same link as earlier one",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf"
+    },
+    {
+      "page": 6,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqLineItemsDocument/2026/11/21/finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "action": "DOWNLOADED",
+      "reason": "same link as earlier one",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv"
+    },
+    {
+      "page": 7,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqDocument/2026/11/21/finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "action": "DOWNLOADED",
+      "reason": "same link as earlier one",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf"
+    },
+    {
+      "page": 7,
+      "text": "View File",
+      "href": "https://mkp.gem.gov.in/uploaded_documents/51/16/877/OrderItem/BoqLineItemsDocument/2026/11/21/finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "action": "DOWNLOADED",
+      "reason": "same link as earlier one",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv"
+    },
+    {
+      "page": 8,
+      "text": "Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8302553/CLM0010/Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302553\\Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "bytes": 1888310
+    },
+    {
+      "page": 11,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261121",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [
+    "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv: saved but not read (.csv)",
+    "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv: saved but not read (.csv)",
+    "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv: saved but not read (.csv)"
+  ],
+  "summary": {
+    "pages": 58,
+    "ocr_pages": 0,
+    "links_found": 10,
+    "links_downloaded": 7,
+    "links_skipped_by_rule": 3,
+    "links_failed": 0,
+    "flags": 3
+  }
+}

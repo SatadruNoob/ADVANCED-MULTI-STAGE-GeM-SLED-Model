@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:21:12",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872",
+  "gate": "Gate 1 Brand",
+  "verdict": "UNSURE",
+  "evidence": [
+    {
+      "brand": "new",
+      "file": "ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf",
+      "page": 1,
+      "quote": "Additional Terms and Condition . Product Quality and Authenticity The batteries offered and supplied shall be brand-new, genuine, unused and original products manufactured by an established OEM. Unbranded, generic, counterfeit, refurbished, reconditioned or used batteries shall not be accepted. . Brand and OEM Identification The bidder shall clearly mention the OEM name, brand name, model number",
+      "confidence": "uncertain",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    }
+  ],
+  "scan_coverage": [
+    {
+      "file": "ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf",
+      "status": "READ",
+      "pages": 3,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8424872_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 8,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Unread document/page or ambiguous brand-context text needs human review",
+  "summary": {
+    "files_found": 2,
+    "files_read": 2,
+    "pages_read": 11,
+    "brand_evidence": 1
+  }
+}

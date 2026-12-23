@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:19:31",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747",
+  "tender_file": "GEM_2026_B_8302747_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 18-12-2026 13:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 19-12-2026 13:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Finance \u0001वभाग का नाम/Department Name Regional Rural Banks",
+        "value": "18-12-2026 13:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 19-12-2026 13:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Ministry Of Finance \u0001वभाग का नाम/Department Name Regional Rural Banks संगठन का नाम/Organisation Name Odisha Grameen Bank",
+        "value": "19-12-2026 13:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 4,
+        "quote": "indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 4. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 5. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 9,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be determined and redressed by the concerned Buyer Organisation only. 8. Seeking experience from specific organization / department / institute only or from foreign / export experience. 9. Creating bid for items from incorrect categories."
+      }
+    ],
+    "estimated_value": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 5,
+        "quote": "7. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc. This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of quoted prices which would be determined by the buyer based on its own assessment of reasonableness and based on competitive prices received in Bid / RA process. 8. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 80% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of cumulative order quantity in any one financial year) to be submitted along with bid in support of quantity supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having highest bid value should meet this criterion."
+      }
+    ],
+    "emd": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 3,
+        "quote": "ईएमड\u0013 रािश/EMD Amount 500000 ईपीबीजी \u0001ववरण /ePBG Detail आवQयकता/Required No (a). जेम क\u0010 शत. के अनुसार ईएमड\u0013 छूट के इaछुक \u0001बडर को संबंिधत केटेगर\u0013 के िलए \u0001बड के साथ वैध समिथ%त द'तावेज़ :'तुत करने है। एमएसई केटेगर\u0013 के अंतग%त केवल व'तुओं के िलए \u0001विनमा%ता तथा सेवाओं के िलए सेवा :दाता ईएमड\u0013 से छूट के पा हM। bयापाVरयI को इस नीित के दायरे से बाहर रखा गया है।/EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (b).ईएमड\u0013 और संपादन जमानत रािश, जहां यह लागू होती है, लाभाथc के प8 मK होनी चा=हए। / EMD & Performance security should be",
+        "value": "500000"
+      }
+    ],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file."
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic Buyer Organization specific Integrity Pact shall have to be complied by all bidders. Bidders shall have to"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic Buyer Organization specific Integrity Pact shall have to be complied by all bidders. Bidders shall have to upload scanned copy of signed integrity pact as per Buyer organizations policy along with bid. Click here"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic Buyer Organization specific Integrity Pact shall have to be complied by all bidders. Bidders shall have to upload scanned copy of signed integrity pact as per Buyer organizations policy along with bid. Click here to view the file"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic Buyer Organization specific Integrity Pact shall have to be complied by all bidders. Bidders shall have to upload scanned copy of signed integrity pact as per Buyer organizations policy along with bid. Click here to view the file 5. Generic"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 8,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid. 3. Buyer Added Bid Specific ATC Buyer uploaded ATC document Click here to view the file. 4. Generic Buyer Organization specific Integrity Pact shall have to be complied by all bidders. Bidders shall have to upload scanned copy of signed integrity pact as per Buyer organizations policy along with bid. Click here to view the file 5. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the"
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 3,
+        "quote": "बाहर रखा गया है।/EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (b).ईएमड\u0013 और संपादन जमानत रािश, जहां यह लागू होती है, लाभाथc के प8 मK होनी चा=हए। / EMD & Performance security should be in favour of Beneficiary, wherever it is applicable. (c).ईएमड\u0013 और संपादन जमानत रािश लाभाथc के प8 मK होनी चा=हए। / Earnest Money Deposit (EMD) shall also be accepted by the buyer in the form of a surety bond. लाभाथc /Beneficiary : BANK ODISHA GRAMEEN BANK,HEAD OFFICE,GANDAMUNDA,KHANDAGIRI,BHUBANESWAR,751030 (Odisha Grameen Bank)"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference 3 / 10"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 4,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सूhम और लघु उjम मूल उपकरण िनमा%ताओं/सेवा :दाता को खर\u0013द मK :ाथिमकता, य=द उनका मूZय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सूhम और लघु उjम मूल उपकरण िनमा%ता/सेवा :दाता को खर\u0013द मK :ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम :ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference 25"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 9,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 14. In a category based bid, adding additional items, through buyer added, additional scope of work/ additional terms and conditions/or any other document. If buyer needs more items along with the main item, the same must be added through bunching category based items or by bunching custom catalogues or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope of Work. Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of this bid, they can raise their representation against the same by using the Representation window provided in"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 2880 व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) , Inverter (V2) (Q2) \u0001पछले 3 \u0001व,ीय वष. का \u0001बडर का /यूनतम औसत वा\u0001ष%क \u0001व,ीय टन%ओवर/Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 225 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष.",
+        "value": "2880"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) , Inverter (V2) (Q2) \u0001पछले 3 \u0001व,ीय वष. का \u0001बडर का /यूनतम औसत वा\u0001ष%क \u0001व,ीय टन%ओवर/Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 225 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष. का)/OEM Average Turnover (Last 3 Years) 1800 Lakh (s)"
+      },
+      {
+        "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+        "page": 2,
+        "quote": ":ाथिमक उYपाद (ेणी/Primary product category Inverter (V2) तकनीक\u0010 मूZयांकन के दौरान तकनीक\u0010 'प\\ीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation 2 Days िनर\u00138ण आवQयक (सूचीब] िनर\u00138ण :ािधकरण /जेम के साथ पूव% पंजीकृत एजKिसयI Jारा)/Inspection Required (By Empanelled Inspection Authority / Agencies pre-registered with GeM) No मूZयांकन प]ित/Evaluation Method"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 4,
+      "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference Yes सूhम और लघु उjम मूल उपकरण िनमा%ताओं/सेवा :दाता को खर\u0013द मK :ाथिमकता, य=द उनका मूZय L1+X% / Purchase Preference to MSE OEMs/ Service Provider available upto price within L1+X% 15 सूhम और लघु उjम मूल उपकरण िनमा%ता/सेवा :दाता को खर\u0013द मK :ाथिमकता के िलए \u0001बड क\u0010 मा ा का अिधकतम :ितशत / Percentage of Bid quantity/amount for MSE OEMs/ Service Provider Purchase preference 25 1. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Bidder Turnover\" as defined above subject to meeting of quality and technical specifications. If the bidder itself is MSE OEM of the offered products, it would be relaxed from the \"OEM Average Turnover\" criteria also subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Turnover, shall upload the supporting documents to prove his eligibility for Relaxation. 2. The minimum average annual financial turnover of the bidder during the last three years, ending on 31st March of the previous financial year, should be as indicated above in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the bidder is less than 3-year-o"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 5,
+      "quote": "by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on documentary evidence submitted in case of product bids, whereas in case of services the eligibility is automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 6,
+      "quote": "\u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 200 Container Material H (Hard Rubber), P(Plastic), F(Fibre Reinforced Plastics) परे\u0001षती/Vरपो=टmग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=टmग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Prafulla Ghadai 751030,Odisha Grameen Bank, Head Office, AT - Gandamunda, PO - Khandagiri Jagamara- Sundarpada Road, Bhubaneswar Dist - Khurda, Odisha, Pin - 751030 1920 90 Inverter (V2) ( 960 pieces ) (Fमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के kप मK अह%ता :ा; करने के िलए आवQयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) Bis Required Yes तकनीक\u0010 \u0001विश\u0001\\याँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001\\ के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) INVERTER Output Rating of the Inverter (in KVA) 2 Input - Operating Voltage of the Inverter (hint: The input range specified is minimum requirement; Wider input ranges shall also be acceptable being considered better provided meeting the performance requirement) 1 phase 180V -260V, 50 Hz AC mains Output Voltage of the Inverter ( in inverter mode) 1 phase 220V +/- 10 V, 50 Hz AC 6 "
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 7,
+      "quote": "BATTERY Provision of battery with each inverter for backup Yes Type of Battery SMF-VRLA conforming to JISC- 8702 (Pt. I,II&III), Stationary Lead Acid Batteries (with tubular positive plates) in monobloc container conforming to IS 13369 Minimum Capacity of Each Battery ( in Ah) (hint: Write '0' in case battery not provided) 200.0, 250.0 Battery Voltage (in volts)(hint: Write '0' in case battery not provided) 12.0 DC Bus Voltage (in volts) (hint: Write '0' in case battery not provided) 24.0 ACCESSORIES/ TROLLEY/ RACK Provision of Suitable Trolley/ Rack for Batteries Yes INSTALLATION AND COMMISSIONING OF SERVICE Preventive Maintenance (Hint: Mention Timeline if provided, NA if not provided) NA, Yearly, Half Yearly, Quarterly, Bi-Monthly, Monthly Or higher Other Services Provided PAN India service support on 24 x 7 basis, Availability of spares in close proximity (Spares should be easily available close to the site), NA BUYER SPECIFIC REQUIREMENT Battery Test Report (hint : Select NA in case of no battery) Type Test Report as per relevant governing specifications from Govt Lab/NABL accredited lab CERTIFICATION/TEST REPORT Availability of test report for inverter to prove conformity of the specification from OEM, Govt. Lab/NABL accredited Lab/ILAC accredited Lab \u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) परे\u0001षती/Vरपो=टmग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=टmग अ"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 8,
+      "quote": "1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, instruction manual requirements shall conform to the IS 13369 standard. Fेता Jारा जोड़\u0013 गई \u0001बड क\u0010 \u0001वशेष शतo/Buyer Added Bid Specific Terms and Conditions 1. Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. 2. Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 6,
+      "quote": "\u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 200 Container Material H (Hard Rubber), P(Plastic), F(Fibre Reinforced Plastics) परे\u0001षती/Vरपो=टmग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=टmग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Prafulla Ghadai 751030,Odisha Grameen Bank, Head Office, AT - Gandamunda, PO - Khandagiri Jagamara- Sundarpada Road, Bhubaneswar Dist - Khurda, Odisha, Pin - 751030 1920 90 Inverter (V2) ( 960 pieces ) (Fमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के kप मK अह%ता :ा; करने के िलए आवQयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) Bis Required Yes तकनीक\u0010 \u0001विश\u0001\\याँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001\\ के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) INVERTER Output Rating of the Inverter (in KVA) 2 Input - Operating Voltage of the Inverter (hint: The input range specified is minimum requirement; Wider input ranges shall also be acceptable being considered better provided meeting the performance requirement) 1 phase 180V -260V, 50 Hz AC mains Output Voltage of the Inverter ( in inverter mode) 1 phase 220V +/- 10 V, 50 Hz AC 6 "
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 7,
+      "quote": "BATTERY Provision of battery with each inverter for backup Yes Type of Battery SMF-VRLA conforming to JISC- 8702 (Pt. I,II&III), Stationary Lead Acid Batteries (with tubular positive plates) in monobloc container conforming to IS 13369 Minimum Capacity of Each Battery ( in Ah) (hint: Write '0' in case battery not provided) 200.0, 250.0 Battery Voltage (in volts)(hint: Write '0' in case battery not provided) 12.0 DC Bus Voltage (in volts) (hint: Write '0' in case battery not provided) 24.0 ACCESSORIES/ TROLLEY/ RACK Provision of Suitable Trolley/ Rack for Batteries Yes INSTALLATION AND COMMISSIONING OF SERVICE Preventive Maintenance (Hint: Mention Timeline if provided, NA if not provided) NA, Yearly, Half Yearly, Quarterly, Bi-Monthly, Monthly Or higher Other Services Provided PAN India service support on 24 x 7 basis, Availability of spares in close proximity (Spares should be easily available close to the site), NA BUYER SPECIFIC REQUIREMENT Battery Test Report (hint : Select NA in case of no battery) Type Test Report as per relevant governing specifications from Govt Lab/NABL accredited lab CERTIFICATION/TEST REPORT Availability of test report for inverter to prove conformity of the specification from OEM, Govt. Lab/NABL accredited Lab/ILAC accredited Lab \u0001ववरण/Speciﬁcation \u0001विश\u0001\\ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूZय /Bid Requirement (Allowed Values) परे\u0001षती/Vरपो=टmग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=टmग अ"
+    }
+  ],
+  "buyback": [],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 3,
+      "quote": "participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes, in compliance with the MII ORDER : DPIIT Order(as amended and applicable time to time)",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 4,
+      "quote": "the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 5. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier as defined in public procurement (Preference to Make in India), Order 2017 as amended from time to time and its subsequent Orders/Notifications issued by concerned Nodal Ministry for specific Goods/Products. The minimum local content to qualify as a Class 1 local supplier is denoted in the bid document. If the bidder wants to avail the Purchase preference, the bidder must upload a certificate from the OEM regarding the percentage of the local",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 4,
+      "quote": "account for this criteria. 5. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier as defined in public procurement (Preference to Make in India), Order 2017 as amended from time to time and its subsequent Orders/Notifications issued by concerned Nodal Ministry for specific Goods/Products. The minimum local content to qualify as a Class 1 local supplier is denoted in the bid document. If the bidder wants to avail the Purchase preference, the bidder must upload a certificate from the OEM regarding the percentage of the local content and the details of locations at which the local value addition is made along with their bid, failing which",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 4,
+      "quote": "to percentage of local content shall be certified by the statutory auditor or cost auditor, if the OEM is a company and by a practicing cost accountant or a chartered accountant for OEMs other than companies as per the Public Procurement (preference to Make-in -India) order 2017 dated 04.06.2020. Only Class-I and Class-II Local suppliers as per MII order dated 4.6.2020 will be eligible to bid. Non - Local suppliers as per MII order dated 04.06.2020 are not eligible to participate. However, eligible micro and small enterprises will be allowed to participate .The buyers are advised to refer the OM No.F.1/4/2021-PPD dated 18.05.2023. OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 4,
+      "quote": "buyers are advised to refer the OM No.F.1/4/2021-PPD dated 18.05.2023. OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017 and its subsequent Orders/Notifications issued by concerned Ministry .Benefits of MSE will be allowed only if seller/service provider is validated on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted. 6. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 5,
+      "quote": "by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 5,
+      "quote": "quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted. 7. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc. This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 8,
+      "quote": "to view the file 5. Generic Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation, address, e-mail Id and Phone No. required to be furnished along with the bid 6. Service & Support Escalation Matrix For Service Support : Bidder/OEM must provide Escalation Matrix of Telephone Numbers",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "page": 8,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of 8 / 10",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 10,
+  "ocr_pages": 0,
+  "notes": []
+}

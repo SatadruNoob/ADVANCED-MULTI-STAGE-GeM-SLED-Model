@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:56",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909",
+  "gate": "Gate 2 Keywords",
+  "verdict": "BLOCKED",
+  "evidence": [
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 1,
+      "quote": "d Complex Srinagar िशकायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :gmasgr-jkspdc@jk.gov.in Buyer Email id: yahiyamakee-jkspdc@jk.gov.in कुल मा ा/Total Quantity 5 व'तु (ेणी /Item Category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 (Q3) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष1 का)/OEM Average Turnover (Last 3 Years) 1 Lakh (s) उ2ह\u0013ं/समान सेवा के िलए अपे56त \u0001वगत अनुभव के वष%/Years of Past Experience Required for same/sim"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 3,
+      "quote": "cial year) to be submitted along with bid in support of quantity supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having highest bid value should meet this criterion. Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 5 pieces ) तकनीक\u0010 \u0001विश\u0001Vयाँ /Technical Specifications * जेम केटेगर\u0013 \u0001विश\u0001V के अनुसार / As per GeM Category Speciﬁcation \u0001ववरण/Speciﬁcation \u0001विश\u0001V का नाम /Specification Name \u0001बड के िलए आवNयक"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 3,
+      "quote": "me \u0001बड के िलए आवNयक अनुमत मूTय /Bid Requirement (Allowed Values) Construction Nominal Voltage 12.0 (Volt) Battery Capacity at 10-h Rate [C 10] (in Ah) 200 Container Material P(Plastic) Additional Specification Parameters - Stationary Lead Acid Batteries (with Tubular Positive Plates) In Monobloc Container (V2) Conforming To IS 13369 ( 5 pieces ) 3 / 6"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "page": 4,
+      "quote": "के =दन/Delivery Days 1 Yahya Makee 191202,Office of the Executive Engineer CMD USHP II Kangan. contact no.9797818048 GSTIN- 01AMRP10913A1DJ 5 15 Special terms and conditions-Version:1 effective from 31-10-2025 for category Stationary Lead Acid Batteries (with Tubular Positive Plates) in Monobloc Container (V2) Conforming To IS 13369 1. 1. The material,battery supply condition (factory charged), sealing compound, separators, terminal post, cell lids, plates, electrolyte, connector, electrolyte level indicator, marking, ins"
+    }
+  ],
+  "excluded_evidence": [],
+  "scan_coverage": [
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 6,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Restricted battery keyword found",
+  "summary": {
+    "files_found": 1,
+    "files_read": 1,
+    "pages_read": 6,
+    "true_positive_hits": 4,
+    "excluded_hits": 0
+  }
+}

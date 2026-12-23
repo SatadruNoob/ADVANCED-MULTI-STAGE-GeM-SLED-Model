@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-22 22:42:18",
+  "folder": "data\\tenders\\GEM_2026_B_8302553",
+  "gate": "Gate 1 Brand",
+  "verdict": "PASS",
+  "evidence": [
+    {
+      "brand": "Numeric",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 37,
+      "quote": "terminal links, insulating shrouds/covers, hardware and other accessories required for complete installation 23 Compatibility Suitable for existing UPS system and battery charging arrangement Note: The offered batteries shall be fully compatible with the existing M/s. Numeric, M/s. Fuji make UPS systems, or any other existing UPS system and the associated DC bus voltage, without requiring any modification to the existing system. . ---XXX--",
+      "confidence": "strong",
+      "relation": "referenced_equipment",
+      "alternatives_wording": false
+    },
+    {
+      "brand": "Fuji",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 37,
+      "quote": "terminal links, insulating shrouds/covers, hardware and other accessories required for complete installation 23 Compatibility Suitable for existing UPS system and battery charging arrangement Note: The offered batteries shall be fully compatible with the existing M/s. Numeric, M/s. Fuji make UPS systems, or any other existing UPS system and the associated DC bus voltage, without requiring any modification to the existing system. . ---XXX--",
+      "confidence": "strong",
+      "relation": "referenced_equipment",
+      "alternatives_wording": false
+    }
+  ],
+  "scan_coverage": [
+    {
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "status": "READ",
+      "pages": 44,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8302553_details_after_click.png",
+      "status": "READ",
+      "pages": 1,
+      "notes": [
+        "image file read by OCR, shown as page 1"
+      ]
+    },
+    {
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 11,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "No non-RICO named brand found in the readable downloaded documents",
+  "summary": {
+    "files_found": 5,
+    "files_read": 5,
+    "pages_read": 58,
+    "brand_evidence": 2
+  }
+}

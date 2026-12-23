@@ -1,0 +1,72 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872",
+  "processed": "2026-12-24 00:21:05",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8424872_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 8,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf",
+      "role": "ATC",
+      "status": "READ",
+      "pages": 3,
+      "ocr_pages": 3,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 4,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 4,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/am2_xxlACDB2sdDtlaSuor0b_BiEKyr40vqpD_8niSc",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 5,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/FionLJNlJUBCzvEkt5_BY4GMM6lExWxVq8yKfh3am4Q",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 7,
+      "text": "Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Dec/GEM_2026_B_8424872/CLM0010/ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8424872\\ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf",
+      "bytes": 1288719
+    },
+    {
+      "page": 8,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261222",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [],
+  "summary": {
+    "pages": 11,
+    "ocr_pages": 3,
+    "links_found": 5,
+    "links_downloaded": 1,
+    "links_skipped_by_rule": 4,
+    "links_failed": 0,
+    "flags": 0
+  }
+}

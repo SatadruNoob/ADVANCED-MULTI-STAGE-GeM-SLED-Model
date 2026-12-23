@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-22 21:37:16",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8155649",
+  "tender_file": "GEM_2026_B_8155649_TenderDoc.pdf",
+  "fields": {
+    "bid_end_date_time": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड बंद होने क\u0010 तार\u0013ख/समय /Bid End Date/Time 14-11-2026 16:00:00 \u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 15-11-2026 16:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Haryana \u0001वभाग का नाम/Department Name Medical Education & Research Department Haryana",
+        "value": "14-11-2026 16:00:00 "
+      }
+    ],
+    "bid_opening_date_time": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 1,
+        "quote": "\u0001बड खुलने क\u0010 तार\u0013ख/समय /Bid Opening Date/Time 15-11-2026 16:00:00 \u0001बड पेशकश वैधता (बंद होने क\u0010 तार\u0013ख से)/Bid Offer Validity (From End Date) 180 (Days) मं ालय/रा!य का नाम/Ministry/State Name Haryana \u0001वभाग का नाम/Department Name Medical Education & Research Department Haryana संगठन का नाम/Organisation Name Directorate Of Medical Education & Research",
+        "value": "15-11-2026 16:00:00 "
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 4,
+        "quote": "indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity during each of the Financial year. In case of bunch bids, the category of primary product having highest value should meet this criterion. 7. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old, the average turnover in respect of the completed financial years after the date of constitution shall be taken into account for this criteria. 8. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 7,
+        "quote": "within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders. 5. Publishing bids on GeM for procurement of works. 6. Procurement of Goods by creating a Service bid on GeM & vice-versa. 7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as the case may be, shall be permitted in cases where trial / sample are allowed as per approved and published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be determined and redressed by the concerned Buyer Organisation only. 8. Seeking experience from specific organization / department / institute only or from foreign / export experience. 9. Creating bid for items from incorrect categories."
+      }
+    ],
+    "estimated_value": [],
+    "emd": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 2,
+        "quote": "ईएमड\u0013 रािश/EMD Amount 12000 2 / 9",
+        "value": "12000"
+      }
+    ],
+    "tender_fee": [],
+    "delivery_period": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "the contracted rates. The delivery period of quantity shall commence from the last date of original delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "delivery order and in cases where option clause is exercised during the extended delivery period the additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "additional time shall commence from the last date of extended delivery period. The additional delivery time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "time shall be (Increased quantity ÷ Original quantity) × Original delivery period (in days), subject to minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "original delivery period. The Purchaser may extend this calculated delivery duration up to the original delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 6,
+        "quote": "delivery period while exercising the option clause. Bidders must comply with these terms. अ'वीकरण/Disclaimer 6 / 9"
+      }
+    ],
+    "mse_exemptions": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 1,
+        "quote": "MSE Relaxation for Years Of Experience and Turnover Yes | Complete 'टाट%अप के िलए अनुभव के वष2 और टन%ओवर से छूट :दान क\u0010 गई है / Startup Relaxation for Years Of Experience and Turnover Yes | Complete \u0001बड सं<या/Bid Number: GEM/2026/B/8155649 =दनांक /Dated: 15-10-2026 \u0001बड द'तावेज़ / Bid Document 1 / 9"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 3,
+        "quote": "बाहर रखा गया है।/EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (b).ईएमड\u0013 और संपादन जमानत रािश, जहां यह लागू होती है, लाभाथc के प7 मK होनी चा=हए। / EMD & Performance security should be in favour of Beneficiary, wherever it is applicable. (c).ईएमड\u0013 और संपादन जमानत रािश लाभाथc के प7 मK होनी चा=हए। / Earnest Money Deposit (EMD) shall also be accepted by the buyer in the form of a surety bond. लाभाथc /Beneficiary : DIRECTOR University Of Health Sciences Rohtak, Medical Education & Research Department Haryana, Directorate of Medical Education & Research,"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No 1. If the bidder is a Micro or Small Enterprise as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Experience Criteria\" as defined above subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 2. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Bidder Turnover\" as defined above subject to meeting of quality"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 3,
+        "quote": "एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference No 1. If the bidder is a Micro or Small Enterprise as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Experience Criteria\" as defined above subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for Relaxation. 2. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder shall be relaxed from the eligibility criteria of \"Bidder Turnover\" as defined above subject to meeting of quality and technical specifications. If the bidder itself is MSE OEM of the offered products, it would be relaxed from the"
+      },
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 7,
+        "quote": "specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless otherwise allowed by the applicable GeM GTC. 13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1 bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1 bidders through a Random Algorithm executed by GeM system. 14. In a category based bid, adding additional items, through buyer added, additional scope of work/ additional terms and conditions/or any other document. If buyer needs more items along with the main item, the same must be added through bunching category based items or by bunching custom catalogues or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope of Work. Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of this bid, they can raise their representation against the same by using the Representation window provided in"
+      }
+    ],
+    "total_quantity": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 1,
+        "quote": "कुल मा ा/Total Quantity 2 व'तु (ेणी /Item Category Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) \u0001बडर का *यूनतम औसत वा\u0001ष%क टन%ओवर (3 \u0001व1ीय वष2 का) /Minimum Average Annual Turnover of the bidder (For 3 Financial Years) 2 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष2 का)/OEM Average Turnover (Last 3 Years) 3 Lakh (s)",
+        "value": "2"
+      }
+    ],
+    "item_category": [
+      {
+        "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+        "page": 1,
+        "quote": "व'तु (ेणी /Item Category Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) \u0001बडर का *यूनतम औसत वा\u0001ष%क टन%ओवर (3 \u0001व1ीय वष2 का) /Minimum Average Annual Turnover of the bidder (For 3 Financial Years) 2 Lakh (s) मूल उपकरण िनमा%ता का औसत टन%ओवर (गत 3 वष2 का)/OEM Average Turnover (Last 3 Years) 3 Lakh (s) उ*ह\u0013ं/समान सेवा के िलए अपे67त \u0001वगत अनुभव के वष%/Years of Past Experience Required for"
+      }
+    ]
+  },
+  "specification_sections": [
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 3,
+      "quote": "ईपीबीजी \u0001ववरण /ePBG Detail एडवाइजर\u0013 बMक/Advisory Bank State Bank of India ईपीबीजी :ितशत (%)/ePBG Percentage(%) 5.00 ईपीबीजी क\u0010 आवQयक अविध (माह) /Duration of ePBG required (Months). 24 (a). जेम क\u0010 शत2 के अनुसार ईएमड\u0013 छूट के इbछुक \u0001बडर को संबंिधत केटेगर\u0013 के िलए \u0001बड के साथ वैध समिथ%त द'तावेज़ :'तुत करने है। एमएसई केटेगर\u0013 के अंतग%त केवल व'तुओं के िलए \u0001विनमा%ता तथा सेवाओं के िलए सेवा :दाता ईएमड\u0013 से छूट के पा हM। XयापाVरयI को इस नीित के दायरे से बाहर रखा गया है।/EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this Policy. (b).ईएमड\u0013 और संपादन जमानत रािश, जहां यह लागू होती है, लाभाथc के प7 मK होनी चा=हए। / EMD & Performance security should be in favour of Beneficiary, wherever it is applicable. (c).ईएमड\u0013 और संपादन जमानत रािश लाभाथc के प7 मK होनी चा=हए। / Earnest Money Deposit (EMD) shall also be accepted by the buyer in the form of a surety bond. लाभाथc /Beneficiary : DIRECTOR University Of Health Sciences Rohtak, Medical Education & Research Department Haryana, Directorate of Medical Education & Research, (Director Pgims Rohtak) बोली \u0001वभाजन लागू नह\u0013ं =कया गया/ Bid splitting not applied. एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference एमएसई खर\u0013द वर\u0013यता/MSE Purchase Preference No एमआईआई खर\u0013द वर\u0013यता/MII Purchase Preference एमआईआई खर\u0013द वर"
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 4,
+      "quote": "4. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of \"Bidder Turnover\" as defined above subject to their meeting of quality and technical specifications. If the bidder is DPIIT Registered OEM of the offered products, it would be relaxed from the \"OEM Average Turnover\" criteria also subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Turnover shall upload the supporting documents to prove his eligibility for Relaxation. 5. The minimum average annual financial turnover of the bidder during the last three financial years, ending on 31st March of the previous financial year, should be as indicated in the bid document. The turnover of the bidder shall be validated by the system based on the financial data available on the GeM portal. The average turnover shall be calculated based on the last three financial years where data is available; in case data is available for only two of the last three financial years, the average shall be computed based on those two years. In case the date of constitution / incorporation of the bidder is less than three years old, the average turnover in respect of the completed financial years after the date of constitution / incorporation shall be taken into account for this criterion. No separate documentary evidence is required to be uploaded by the bidder for this criterion, as the system shall derive and validate the turnover figures from the data "
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 5,
+      "quote": "Construction Availability of Inbuilt Isolation Transformer Yes Minimum Overload Capacity of Online UPS 120% of Rating in KVA for 10 minutes Battery/Backup Bank Type of Battery SMF-VRLA (Sealed Maintenance Free-Valve Regulated Lead Acid) / Stationary Lead Acid Batteries Backup Time 120.0 (minute) Features Type of Mounting of Online UPS Floor Standing Ingress Protection IP20, IP21 Or higher Operating Conditions Operating Temperature Range (Lower Limit) 5°C to 10°C Operating Temperature Range (Upper Limit) 45°C to 50°C Warranty And Reports Minimum Standard Warranty 1.0 (year) \u0001ववरण/Speciﬁcation \u0001विश\u0001[ का नाम /Specification Name \u0001बड के िलए आवQयक अनुमत मूYय /Bid Requirement (Allowed Values) Xयापक रखरखाव / Comprehensive Maintenance Comprehensive Maintenance ( Minimum Percentage ) 3 % Comprehensive Maintenance ( Maximum Percentage ) 25 % Warranty of required product 2 Year Comprehensive Maintenance Duration (Post Warranty) 5 Year *Warranty displayed under the AMC/CMC Details section will supersede the warranty displayed under the catalog specfication Additional Specification Parameters - Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) ( 2 pieces ) Specification Parameter Name Bid Requirement (Allowed Values) BROCHURE BROCHURE MUST BE SUBMITTED THROUGH EMAIL : ENT.PGIMS@GMAIL.COM AND MHTBAGDE92@GMAIL.COM in OR HARD COPY BEFORE THE BID END / BID CLOSING DATE DURING WORKING HOURS ( 10 AM TO 03 PM) AND MONDAY TO FRIDAY IN THE OFFICE OF ENT DEPARTMENT, PGIMS,ROHTAK, HAR"
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 7,
+      "quote": "The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs and including the modification of technical specifications and / or terms and conditions governing the bid.All representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid & resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel the bid forthwith, without issuance of any prior notice or intimation :- 1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted within 5 days of bid opening) in physical form as a pre-req"
+    }
+  ],
+  "consignees": [
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 6,
+      "quote": "परे\u0001षती/Vरपो=टeग अिधकार\u0013 तथा मा ा/Consignees/Reporting Officer and Quantity F.सं./S.N o. परे\u0001षती/Vरपो=टeग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity =डलीवर\u0013 के =दन/Delivery Days 1 Sanjay Gupta 124001,PGIMS, ROHTAK 124001 University of Health Sciences, Rohtak HARYANA 2 30 Special terms and conditions-Version:3 effective from 17-03-2026 for category Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) 1. 1. In addition to General Terms and Conditions of GeM, the following Special T&C shall be applicable with reference to Installation and Commissioning. Note to Seller: Installation and Commissioning shall involve all the interconnections, any cabling between power source, switch boards within 3 metre range for input power and connecting Output power in the Scope of seller. Note to Buyer: Buyer will ensure well ventilated/covered site/room having requisite power points/distribution board to provide input power to UPS as well as to take out power from UPS within 3 metre of the location of UPS placement. Note: The above is indicative and any incidental requirement related to above responsibilities shall also be considered in the responsibilities of Buyer and Seller as applicable. 2. The type of battery shall comply with the relevant BIS/IEC standard. ( IS 15549/IS 13369 for Lead Acid Batteries and IS 16046 (Part 2)/IEC 62133-2 for Lithium-Ion Batteries.) 3. The number of batteries to be provided to get the required backup. Number of Batteries = Tot"
+    }
+  ],
+  "buyback": [],
+  "brand_mentions": [
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 7,
+      "quote": "1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such Custom / BOQ item is bunched with the major regular product Category Item). 2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of Single Bid / Proprietary Article Certificate (PAC) Buying. 3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such suspension period has already expired. 4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 7,
+      "quote": "Additional Clause For Comprehensive Maintenance Charges 1.CMC shall include preventive maintenance including calibration as per technical/ service /operational manual of the manufacturer, service charges and spares, after satisfactory completion of Warranty. During the CMC period commencing from date of the successful completion of warranty period, Service personnel shall visit each consignee site as recommended in the manufacturer’s technical/ service /operational manual, at least once in six months or as per user requirement. Cost of consumables shall not be included in CMC.Further there will be 98% uptime warranty during CMC period on 24 (hrs) X 7 (days) X 365 (days) basis, with penalty, to extend CMC period",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 7,
+      "quote": "the manufacturer, service charges and spares, after satisfactory completion of Warranty. During the CMC period commencing from date of the successful completion of warranty period, Service personnel shall visit each consignee site as recommended in the manufacturer’s technical/ service /operational manual, at least once in six months or as per user requirement. Cost of consumables shall not be included in CMC.Further there will be 98% uptime warranty during CMC period on 24 (hrs) X 7 (days) X 365 (days) basis, with penalty, to extend CMC period by double the downtime period. 2.CMC charges to be indicated as percentage of cost of equipment quoted for each year after the warranty",
+      "relation": "tendered_item"
+    },
+    {
+      "file": "GEM_2026_B_8155649_TenderDoc.pdf",
+      "page": 8,
+      "quote": "7.In case the bid has a provision for CMC, the warranty of the product will also be deemed to have been converted into Comprehensive warranty including preventive maintenance and calibration as per technical/ service /operational manual of the manufacturer, service charges and spares, during the Warranty Period also. Sellers are therefore advised to include the cost of Comprehensive Warranty including spares (excluding consumables) also in product Cost. 8.The CMC functionality shall be available in bid only and no direct RA shall be applicable.In case of bid to R/A decrement rules shall be applicable on total price inclusive of CMC charges. Bunching of products shall not be",
+      "relation": "tendered_item"
+    }
+  ],
+  "flags": [],
+  "pages_read": 9,
+  "ocr_pages": 0,
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:18:45",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+  "gate": "Gate 2 Keywords",
+  "verdict": "BLOCKED",
+  "evidence": [
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "page": 1,
+      "quote": "Item Category 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 48V 550AH Traction battery on buyback basis GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification, Lead Acid Traction Batteries (V2) Conforming To IS 5154 (Part 1 and 2), 7 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification अिधसूचना के िलए चयिनत 5ासंिगक (े-णयाँ / Relevant Categories selected for"
+    }
+  ],
+  "excluded_evidence": [],
+  "scan_coverage": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 8,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "Linked_2_GIT.pdf",
+      "status": "READ",
+      "pages": 36,
+      "notes": []
+    },
+    {
+      "file": "Linked_3_GCC.pdf",
+      "status": "READ",
+      "pages": 22,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Restricted battery keyword found",
+  "summary": {
+    "files_found": 4,
+    "files_read": 4,
+    "pages_read": 67,
+    "true_positive_hits": 1,
+    "excluded_hits": 0
+  }
+}

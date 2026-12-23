@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:36",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876",
+  "gate": "Gate 1 Brand",
+  "verdict": "UNSURE",
+  "evidence": [
+    {
+      "brand": "Prime",
+      "file": "ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf",
+      "page": 1,
+      "quote": "oval Number.:” NITK/HCC/2026-27/ Battery with stand /01, Dated: 27/11/2026”, please note the following: Buyback Item Technical Specification: 1. Consignee wise: NITK -Health Care Centre 2. Item Description: UPS Batteries 3. Serial Number: MY1812101 4. Model: 3DS TMP 5. Brand: Prime 6. Year of manufacturing: 2018-19 7. Purchased on: 24/12/2018 8. Age: -- 9. Size, Rating, Designation: SINGLE PHASE / 5KVA TG IA 12 IGB 15A 10. Quantity:10 11. Min Price (Optional) ₹ (Excluding GST) 12. Unit: Nos 13. Working Guidelines (Functional/Non-Functional): No Bac",
+      "confidence": "uncertain",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    }
+  ],
+  "scan_coverage": [
+    {
+      "file": "ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 11,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Unread document/page or ambiguous brand-context text needs human review",
+  "summary": {
+    "files_found": 2,
+    "files_read": 2,
+    "pages_read": 12,
+    "brand_evidence": 1
+  }
+}

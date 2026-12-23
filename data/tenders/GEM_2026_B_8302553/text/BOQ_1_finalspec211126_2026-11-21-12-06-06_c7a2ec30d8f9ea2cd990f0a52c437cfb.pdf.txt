@@ -1,0 +1,96 @@
+
+===== PAGE 1 (text) =====
+Specification for 12V, SMF-VRLA Battery 
+ 
+Sl.
+No.
+Parameter 
+General Specification 
+1 
+Battery Type 
+Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 
+2 
+Nominal 
+Voltage 
+12 V DC 
+3 
+Available 
+Capacities 
+26Ah, 42Ah, 120Ah and 150Ah 
+4 
+Technology 
+VRLA technology suitable for stationary standby application 
+5 
+Application 
+Suitable for UPS / emergency standby power supply 
+6 
+Rated Capacity
+Battery shall deliver the declared rated capacity when tested in accordance with the 
+applicable standard 
+7 
+Design Life 
+Suitable for long-life stationary standby/float operation; design life shall be declared 
+by the OEM 
+8 
+Charging 
+Suitable for continuous float charging with the existing UPS/charger 
+9 
+Standards 
+IS 15549 / IEC 60896-21 & IEC 60896-22, as applicable 
+10 
+Operating 
+Temperature 
+Suitable for the ambient conditions prevailing at BMRCL elevated stations 
+11 
+Construction 
+Sealed, maintenance-free construction with suitable pressure-relief/safety valve 
+arrangement 
+12 
+Terminals 
+Corrosion-resistant terminals suitable for the respective battery capacity 
+ 
+ 
+13 
+ 
+ 
+Dimensions 
+The battery dimensions shall conform to the OEM’s standard specifications and be 
+suitable for installation in the existing battery racks. In case the supplied batteries are 
+not compatible with the existing racks, the Bidder shall supply and install suitable 
+battery racks, including all necessary accessories, at no additional cost to BMRCL. 
+14 
+Weight 
+As per OEM standard and to be declared in the manufacturer's datasheet 
+15 
+Identification 
+Each battery shall have clear OEM marking indicating make, model, voltage, capacity, 
+manufacturing date/batch and serial number, as applicable 
+16 
+Manufacturing 
+Age 
+Battery shall not be more than 03 months old from the date of delivery 
+17 
+Testing 
+Batteries shall be factory tested and shall comply with the applicable standard and 
+declared performance requirements 
+18 
+Technical 
+Datasheet 
+OEM technical datasheet shall be submitted for the offered model 
+19 
+Warranty 
+Minimum 24 months from the date of commissioning and successful acceptance of 
+the respective battery bank 
+ 
+20 
+ 
+Accessories 
+All necessary inter-battery/inter-cell connectors, terminal links, insulating 
+shrouds/covers, hardware and other accessories required for complete installation shall 
+be included 
+21 
+Compatibility 
+Offered batteries shall be compatible with the existing UPS system and battery 
+charging arrangement 
+22 Make & Model 
+Make and exact model of each offered battery shall be clearly indicated by the Bidder

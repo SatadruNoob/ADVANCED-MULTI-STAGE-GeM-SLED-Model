@@ -1,0 +1,170 @@
+[2026-10-18 00:15:58] Deep Dive started: 3 tender(s)
+[2026-10-18 00:15:58] Runner failed: Traceback (most recent call last):
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\gem_deep_dive_runner.py", line 121, in main
+    browser = p.chromium.launch(headless=HEADLESS)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16814, in launch
+    self._sync(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 101, in launch
+    await self._channel.send(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\chromium\chromium-1243\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+
+[2026-10-18 00:18:27] Deep Dive started: 3 tender(s)
+[2026-10-18 00:18:27] Runner failed: Traceback (most recent call last):
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\gem_deep_dive_runner.py", line 121, in main
+    browser = p.chromium.launch(headless=HEADLESS)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16814, in launch
+    self._sync(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 101, in launch
+    await self._channel.send(
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\chromium\chromium-1243\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+
+[2026-10-18 00:27:03] Deep Dive started: 2 tender(s)
+[2026-10-18 00:27:05] [GEM/2026/B/8073706] starting
+[GEM/2026/B/8073706] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-10-18 00:27:12] [GEM/2026/B/8073706] DOWNLOADED (corrigendum: NONE)
+[2026-10-18 00:27:15] [GEM/2026/B/8141623] starting
+[GEM/2026/B/8141623] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-10-18 00:27:23] [GEM/2026/B/8141623] DOWNLOADED (corrigendum: NONE)
+[2026-10-18 00:27:26] Deep Dive finished.
+[2026-12-24 00:13:24] Deep Dive started: 9 tender(s)
+[2026-12-24 00:13:26] [GEM/2026/B/8273681] starting
+[GEM/2026/B/8273681] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:13:38] Reading GEM_2026_B_8273681_TenderDoc.pdf
+C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+[2026-12-24 00:13:42]   downloaded Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf (70842 bytes)
+[2026-12-24 00:13:42]   downloaded Linked_2_GIT.pdf (514793 bytes)
+[2026-12-24 00:13:42]   downloaded Linked_3_GCC.pdf (447922 bytes)
+[2026-12-24 00:13:44] [GEM/2026/B/8273681] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:13:47] [GEM/2026/B/8302747] starting
+[GEM/2026/B/8302747] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:14:27] Reading GEM_2026_B_8302747_TenderDoc.pdf
+[2026-12-24 00:14:28]   downloaded Linked_1_1795761628.xlsx (10996 bytes)
+[2026-12-24 00:14:29]   downloaded ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf (1401780 bytes)
+[2026-12-24 00:14:30]   downloaded IntegrityPact_3_IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai_odishabank.bank.in.pdf (290923 bytes)
+[2026-12-24 00:14:32] [GEM/2026/B/8302747] DOWNLOADED (corrigendum: UNKNOWN) corrigendum check: ERROR TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#other-details-10199097").locator("span[onclick*=\"view_representation_mod Gate 1: brand review needed
+[2026-12-24 00:14:35] [GEM/2026/B/8363413] starting
+[GEM/2026/B/8363413] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:14:42] Reading GEM_2026_B_8363413_TenderDoc.pdf
+[2026-12-24 00:14:43] [GEM/2026/B/8363413] DOWNLOADED (corrigendum: NONE)
+[2026-12-24 00:14:46] [GEM/2026/B/8373874] starting
+[GEM/2026/B/8373874] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:14:52] Reading GEM_2026_B_8373874_TenderDoc.pdf
+[2026-12-24 00:14:54]   downloaded Linked_1_specbb_2026-12-09-16-22-50_05e65100dcdd17c46bcadb4019bb863f.pdf (187613 bytes)
+[2026-12-24 00:14:54]   downloaded ATC_2_Specbb_ac7a52f7-409b-40c2-8b561796813918211_MMDB3.pdf (187613 bytes)
+[2026-12-24 00:14:55] [GEM/2026/B/8373874] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:14:58] [GEM/2026/B/8407261] starting
+[GEM/2026/B/8407261] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:15:06] Reading GEM_2026_B_8407261_TenderDoc.pdf
+[2026-12-24 00:15:07]   downloaded Linked_1_specification_battery_2026-12-17-15-07-21_01eb70084b23298c6105e66eafc27089.pdf (133205 bytes)
+[2026-12-24 00:15:11] [GEM/2026/B/8407261] DOWNLOADED (corrigendum: NONE)
+[2026-12-24 00:15:14] [GEM/2026/B/8407876] starting
+[GEM/2026/B/8407876] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:15:22] Reading GEM_2026_B_8407876_TenderDoc.pdf
+[2026-12-24 00:15:25]   downloaded ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf (253844 bytes)
+[2026-12-24 00:15:26] [GEM/2026/B/8407876] DOWNLOADED (corrigendum: NONE) 1 linked document(s) failed; check tender folder Gate 1: brand review needed
+[2026-12-24 00:15:29] [GEM/2026/B/8410353] starting
+[GEM/2026/B/8410353] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:15:37] Reading GEM_2026_B_8410353_TenderDoc.pdf
+[2026-12-24 00:15:38]   downloaded ATC_1_ATCBattery_5507c181-ba22-41fa-8e201797580244505_ADMIN_SECTION.pdf (229410 bytes)
+[2026-12-24 00:15:39] [GEM/2026/B/8410353] DOWNLOADED (corrigendum: NONE) 1 linked document(s) failed; check tender folder Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:15:42] [GEM/2026/B/8417909] starting
+[GEM/2026/B/8417909] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:15:49] Reading GEM_2026_B_8417909_TenderDoc.pdf
+[2026-12-24 00:15:50] [GEM/2026/B/8417909] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:15:53] [GEM/2026/B/8424872] starting
+[GEM/2026/B/8424872] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:16:01] Reading GEM_2026_B_8424872_TenderDoc.pdf
+[2026-12-24 00:16:02]   downloaded ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf (1288719 bytes)
+[2026-12-24 00:16:14] [GEM/2026/B/8424872] DOWNLOADED (corrigendum: NONE) Gate 1: brand review needed
+[2026-12-24 00:16:18] Deep Dive finished.
+[2026-12-24 00:17:50] Deep Dive started: 9 tender(s)
+[2026-12-24 00:17:52] [GEM/2026/B/8273681] starting
+[GEM/2026/B/8273681] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:18:41] Reading GEM_2026_B_8273681_TenderDoc.pdf
+C:\Users\biswa\Downloads\GeM Portal Scraper-20260920T074128Z-1-001\GeM Portal Scraper\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+[2026-12-24 00:18:44]   downloaded Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf (70842 bytes)
+[2026-12-24 00:18:44]   downloaded Linked_2_GIT.pdf (514793 bytes)
+[2026-12-24 00:18:44]   downloaded Linked_3_GCC.pdf (447922 bytes)
+[2026-12-24 00:18:45] [GEM/2026/B/8273681] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:18:48] [GEM/2026/B/8302747] starting
+[GEM/2026/B/8302747] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:19:28] Reading GEM_2026_B_8302747_TenderDoc.pdf
+[2026-12-24 00:19:30]   downloaded Linked_1_1795761628.xlsx (10996 bytes)
+[2026-12-24 00:19:30]   downloaded ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf (1401780 bytes)
+[2026-12-24 00:19:30]   downloaded IntegrityPact_3_IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai_odishabank.bank.in.pdf (290923 bytes)
+[2026-12-24 00:19:32] [GEM/2026/B/8302747] DOWNLOADED (corrigendum: UNKNOWN) corrigendum check: ERROR TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#other-details-10199097").locator("span[onclick*=\"view_representation_mod Gate 1: brand review needed
+[2026-12-24 00:19:35] [GEM/2026/B/8363413] starting
+[GEM/2026/B/8363413] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:01] Reading GEM_2026_B_8363413_TenderDoc.pdf
+[2026-12-24 00:20:02] [GEM/2026/B/8363413] DOWNLOADED (corrigendum: NONE)
+[2026-12-24 00:20:05] [GEM/2026/B/8373874] starting
+[GEM/2026/B/8373874] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:11] Reading GEM_2026_B_8373874_TenderDoc.pdf
+[2026-12-24 00:20:12]   downloaded Linked_1_specbb_2026-12-09-16-22-50_05e65100dcdd17c46bcadb4019bb863f.pdf (187613 bytes)
+[2026-12-24 00:20:12]   downloaded ATC_2_Specbb_ac7a52f7-409b-40c2-8b561796813918211_MMDB3.pdf (187613 bytes)
+[2026-12-24 00:20:13] [GEM/2026/B/8373874] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:20:16] [GEM/2026/B/8407261] starting
+[GEM/2026/B/8407261] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:22] Reading GEM_2026_B_8407261_TenderDoc.pdf
+[2026-12-24 00:20:23]   downloaded Linked_1_specification_battery_2026-12-17-15-07-21_01eb70084b23298c6105e66eafc27089.pdf (133205 bytes)
+[2026-12-24 00:20:25] [GEM/2026/B/8407261] DOWNLOADED (corrigendum: NONE)
+[2026-12-24 00:20:28] [GEM/2026/B/8407876] starting
+[GEM/2026/B/8407876] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:35] Reading GEM_2026_B_8407876_TenderDoc.pdf
+[2026-12-24 00:20:36]   downloaded ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf (253844 bytes)
+[2026-12-24 00:20:36] [GEM/2026/B/8407876] DOWNLOADED (corrigendum: NONE) 1 linked document(s) failed; check tender folder Gate 1: brand review needed
+[2026-12-24 00:20:39] [GEM/2026/B/8410353] starting
+[GEM/2026/B/8410353] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:45] Reading GEM_2026_B_8410353_TenderDoc.pdf
+[2026-12-24 00:20:46]   downloaded ATC_1_ATCBattery_5507c181-ba22-41fa-8e201797580244505_ADMIN_SECTION.pdf (229410 bytes)
+[2026-12-24 00:20:47] [GEM/2026/B/8410353] DOWNLOADED (corrigendum: NONE) 1 linked document(s) failed; check tender folder Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:20:50] [GEM/2026/B/8417909] starting
+[GEM/2026/B/8417909] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:20:56] Reading GEM_2026_B_8417909_TenderDoc.pdf
+[2026-12-24 00:20:56] [GEM/2026/B/8417909] DOWNLOADED (corrigendum: NONE) Gate 2: restricted keyword found; review evidence
+[2026-12-24 00:20:59] [GEM/2026/B/8424872] starting
+[GEM/2026/B/8424872] attempt 1/3: FOUND (mode='Exact Search', cards=1)
+[2026-12-24 00:21:05] Reading GEM_2026_B_8424872_TenderDoc.pdf
+[2026-12-24 00:21:07]   downloaded ATC_1_ATC_6651069c-f2ef-48ee-96571797935727543_107533.pdf (1288719 bytes)
+[2026-12-24 00:21:16] [GEM/2026/B/8424872] DOWNLOADED (corrigendum: NONE) Gate 1: brand review needed
+[2026-12-24 00:21:19] Deep Dive finished.

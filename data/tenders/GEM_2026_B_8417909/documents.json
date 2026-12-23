@@ -1,0 +1,41 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8417909",
+  "processed": "2026-12-24 00:20:56",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8417909_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 6,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 3,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/I1y3RVl8CY-4IUdknU6vNajlPoxoTTv0nb-zJ5d0wsA",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 6,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261220",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [],
+  "summary": {
+    "pages": 6,
+    "ocr_pages": 0,
+    "links_found": 2,
+    "links_downloaded": 0,
+    "links_skipped_by_rule": 2,
+    "links_failed": 0,
+    "flags": 0
+  }
+}

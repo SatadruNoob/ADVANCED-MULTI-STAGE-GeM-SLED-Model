@@ -1,0 +1,69 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8073706",
+  "processed": "2026-11-22 21:32:35",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8073706_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 7,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 3,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 4,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 4,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/PvdvMQAyY7KXvYf--5KfSZ4x-a48EMmWBvLdQjezdck",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 5,
+      "text": "View Uploaded Image",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadBuybackDoc/9935440/1790588916.jpg",
+      "action": "NOT_DOWNLOADED",
+      "reason": "download switched off"
+    },
+    {
+      "page": 6,
+      "text": "Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Sep/GEM_2026_B_8073706/CLM0010/ATC128_acc96525-216a-411f-8d491790589791882_spo_niser.pdf",
+      "action": "NOT_DOWNLOADED",
+      "reason": "download switched off"
+    },
+    {
+      "page": 7,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261007",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [],
+  "summary": {
+    "pages": 7,
+    "ocr_pages": 0,
+    "links_found": 6,
+    "links_downloaded": 0,
+    "links_skipped_by_rule": 4,
+    "links_failed": 0,
+    "flags": 0
+  }
+}

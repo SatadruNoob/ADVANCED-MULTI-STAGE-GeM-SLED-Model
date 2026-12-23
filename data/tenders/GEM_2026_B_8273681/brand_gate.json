@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:18:45",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+  "gate": "Gate 1 Brand",
+  "verdict": "ALTERNATIVES ALLOWED",
+  "evidence": [
+    {
+      "brand": "Godrej Model",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "Scope of Supply and Installation: 1) The firm shall supply and install the following traction Battery 48V DC 550AH rating on to the Electric Battery Operated Fork Lift Truck of capacity 3 Ton (Make : Godrej Model: GX 300 E) after dismantling the existing Traction Battery from the Fork Lift Truck. 2) The firm shall supply the traction battery on Buy Back Basis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shal",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    },
+    {
+      "brand": "Union",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "sis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shall be of reputed make like Union/Exide/Amaron/Equivalent brand ➢ The battery should be same/equivalent/compatible to use in place of old battery (Make: Union 24x10 BT 55 / Exide Type: 24EXILF21/or equivalent ➢ The battery should be compatible to use with Fork Lift Truck-Electric Battery Operated of capacity 3 Ton (Make : Godrej Model: GX 300 E) • The traction battery is being procured on Buy Back Basis. • Warranty shall be given",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": true
+    },
+    {
+      "brand": "Exide",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "ng the existing Traction Battery from the Fork Lift Truck. 2) The firm shall supply the traction battery on Buy Back Basis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shall be of reputed make like Union/Exide/Amaron/Equivalent brand ➢ The battery should be same/equivalent/compatible to use in place of old battery (Make: Union 24x10 BT 55 / Exide Type: 24EXILF21/or equivalent ➢ The battery should be compatible to use with Fork Lift Truck-Electric Battery Operated of capacity 3 Ton (Make : Godrej Model:",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": true
+    },
+    {
+      "brand": "Amaron",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "ng the existing Traction Battery from the Fork Lift Truck. 2) The firm shall supply the traction battery on Buy Back Basis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shall be of reputed make like Union/Exide/Amaron/Equivalent brand ➢ The battery should be same/equivalent/compatible to use in place of old battery (Make: Union 24x10 BT 55 / Exide Type: 24EXILF21/or equivalent ➢ The battery should be compatible to use with Fork Lift Truck-Electric Battery Operated of capacity 3 Ton (Make : Godrej Model:",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": true
+    },
+    {
+      "brand": "Equivalent",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "ng the existing Traction Battery from the Fork Lift Truck. 2) The firm shall supply the traction battery on Buy Back Basis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shall be of reputed make like Union/Exide/Amaron/Equivalent brand ➢ The battery should be same/equivalent/compatible to use in place of old battery (Make: Union 24x10 BT 55 / Exide Type: 24EXILF21/or equivalent ➢ The battery should be compatible to use with Fork Lift Truck-Electric Battery Operated of capacity 3 Ton (Make : Godrej Model:",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": true
+    },
+    {
+      "brand": "Union/Exide/Amaron/Equivalent",
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "page": 1,
+      "quote": "ng the existing Traction Battery from the Fork Lift Truck. 2) The firm shall supply the traction battery on Buy Back Basis. Technical Requirements of the Traction Battery Qty-01 No ➢ The battery should be of 48V DC 550AH rating ➢ The battery shall be of reputed make like Union/Exide/Amaron/Equivalent brand ➢ The battery should be same/equivalent/compatible to use in place of old battery (Make: Union 24x10 BT 55 / Exide Type: 24EXILF21/or equivalent ➢ The battery should be compatible to use with Fork Lift Truck-Electric Battery Operated of capacity 3 Ton (Make : Godrej Model:",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": true
+    },
+    {
+      "brand": "in- India etc. Procurement",
+      "file": "Linked_2_GIT.pdf",
+      "page": 1,
+      "quote": "ng Document (including all sections) is written in reference to Procurement of Goods Tenders. However, this SBD would be utilized for all types of Tenders e.g., EOI, PQB, Rate Contract, Tenders involving Samples, Sale/ Disposal of Scrap Material and Development/ Indigenization/ Make-in- India etc. Procurement of Services etc. Therefore, the construction of all clauses are to be interpreted in the context of particular type of tender beyond the letter of the clause, read with the additional clauses for the specific type of tenders in Part II GIT/ GCC. 1.3 These tender documents have been",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    },
+    {
+      "brand": "One",
+      "file": "Linked_2_GIT.pdf",
+      "page": 11,
+      "quote": "icipated as a consultant in the preparation of the design or technical specifications of the contract that is the subject of the Bid. 13.2. Therefore, one agent cannot represent two suppliers or quote on their behalf in a particular tender enquiry. Such quote has to be rejected. One manufacturer can also authorize only one agent/dealer. There can be only one bid from (i) The principal manufacturer directly or through one Indian agent on his behalf or (ii) The foreign principal or any of its branch/ division or (iii) One Indian/ Foreign Agent on behalf of only one Princi",
+      "confidence": "strong",
+      "relation": "brand_requirement",
+      "alternatives_wording": false
+    }
+  ],
+  "scan_coverage": [
+    {
+      "file": "GEM_2026_B_8273681_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 8,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_specifications_48v_550ah_traction_battery_2026-11-13-17-05-57_b04677cf2f9328653f3d312db80447b4.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "Linked_2_GIT.pdf",
+      "status": "READ",
+      "pages": 36,
+      "notes": []
+    },
+    {
+      "file": "Linked_3_GCC.pdf",
+      "status": "READ",
+      "pages": 22,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Another named brand appears with alternatives wording",
+  "summary": {
+    "files_found": 4,
+    "files_read": 4,
+    "pages_read": 67,
+    "brand_evidence": 8
+  }
+}

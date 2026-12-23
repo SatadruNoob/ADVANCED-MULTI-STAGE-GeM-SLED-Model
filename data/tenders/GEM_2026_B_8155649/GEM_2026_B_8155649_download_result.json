@@ -1,0 +1,35 @@
+{
+  "bid_no": "GEM/2026/B/8155649",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8155649",
+  "search": {
+    "status": "FOUND",
+    "cards": 1,
+    "message": ""
+  },
+  "tender_doc": {
+    "status": "DOWNLOADED",
+    "path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8155649\\GEM_2026_B_8155649_TenderDoc.pdf",
+    "method": "direct",
+    "bytes": 121044,
+    "internal_id": "10029327",
+    "href": "/showbidDocument/10029327",
+    "message": ""
+  },
+  "corrigendum_probe": {
+    "status": "CLICKED",
+    "page_changed": true,
+    "new_tabs": [],
+    "links": [
+      {
+        "text": "GEM/2026/B/8155649",
+        "href": "/showbidDocument/10029327",
+        "onclick": ""
+      },
+      {
+        "text": "Online UPS (?10 KVA) With Batt...",
+        "href": "",
+        "onclick": ""
+      }
+    ]
+  }
+}

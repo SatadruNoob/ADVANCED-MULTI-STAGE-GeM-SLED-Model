@@ -1,0 +1,23 @@
+{
+  "bid_no": "GEM/2026/B/8273681",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681",
+  "search": {
+    "status": "FOUND",
+    "cards": 1,
+    "message": ""
+  },
+  "tender_doc": {
+    "status": "DOWNLOADED",
+    "path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8273681\\GEM_2026_B_8273681_TenderDoc.pdf",
+    "method": "click",
+    "bytes": 110976,
+    "internal_id": "10165268",
+    "href": "/showbidDocument/10165268",
+    "message": "direct fetch: status 200, type 'text/html' (not a PDF); trying click"
+  },
+  "corrigendum_representation": {
+    "status": "NONE",
+    "corrigendum": null,
+    "representation": null
+  }
+}

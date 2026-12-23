@@ -1,0 +1,1200 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-22 22:54:51",
+  "folder": "data\\tenders\\GEM_2026_B_8302553",
+  "gate": "Gate 2 Keywords",
+  "verdict": "BLOCKED",
+  "evidence": [
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "Specification for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "Specification for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "cation for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Battery shall deliver the declared rated capacity when tested in accordance with the applicable standard 7 Design L"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "Specification for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology sui"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "Specification for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Battery sha"
+    },
+    {
+      "keyword": "Sealed Maintenance Free",
+      "matched_text": "Sealed Maintenance Free",
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "page": 1,
+      "quote": "Specification for 12V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Batter"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Item Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Item Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK |"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Item Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK |"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "| Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK |"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "RY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 |"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "| srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "s | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "TERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Item Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 1"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Item Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 |"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "Number | Item Title | Item Description | Item Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V,"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "em Quantity | Unit of Measure | Consignee ID | Delivery Period (In number of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "r of days) 1 | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH,"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "TH BUYBACK | 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK | 378 | Nos | srcro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "ro | 90 2 | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "H BUYBACK | 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK | 300 | Nos | srcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "rcro | 90 3 | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "page": 1,
+      "quote": "WITH BUYBACK | 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK | 40 | Nos | srcro | 90 4 | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK | 200 | Nos | srcro | 90 5 | 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK | 150AH, 12v VRLA SMF BATTERY-WITH BUYBACK | 40 | Nos | srcro | 90"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 1,
+      "quote": "e of Govt. of India and Govt. of Karnataka) GEM PORTAL BID NO: GEM/2026/B/8302553 Buyer Specific ATC Supply, Installation, Testing and Commissioning (SITC) of 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL Bangalore Metro Rail Corporation Ltd., Baiyappanahalli Metro Depot, Near NGEF Signal, Old Madras Road, Bangalore-560038, Karnataka, India."
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 1,
+      "quote": "Govt. of India and Govt. of Karnataka) GEM PORTAL BID NO: GEM/2026/B/8302553 Buyer Specific ATC Supply, Installation, Testing and Commissioning (SITC) of 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL Bangalore Metro Rail Corporation Ltd., Baiyappanahalli Metro Depot, Near NGEF Signal, Old Madras Road, Bangalore-560038, Karnataka, India."
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 5,
+      "quote": "er whose bid is accepted is found to be false, this would be a ground for immediate termination and further legal action in accordance with law. Name of the Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL."
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 5,
+      "quote": "ose bid is accepted is found to be false, this would be a ground for immediate termination and further legal action in accordance with law. Name of the Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL."
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "Section I: Instruction To Bidder P a g e 7 | 44 2.2 Work Experience & Past Performance The Bidder (Manufacturer or Authorized Dealer/Authorized Representative of the OEM) shall have successfully supplied 12V VRLA/SMF Batteries of the capacities specified below to any Central Government/State Government Department, PSU, Indian Railways, Metro Rail Organization or reputed Private Organization during the last five (05) years, ending 28 days prior to the Bid Submission"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "ganization during the last five (05) years, ending 28 days prior to the Bid Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evide"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "05) years, ending 28 days prior to the Bid Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requi"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "the Bid Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requirement. The Bidder shall also furni"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requirement. The Bidder shall also furnish the details in Additional Doc"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "Section I: Instruction To Bidder P a g e 7 | 44 2.2 Work Experience & Past Performance The Bidder (Manufacturer or Authorized Dealer/Authorized Representative of the OEM) shall have successfully supplied 12V VRLA/SMF Batteries of the capacities specified below to any Central Government/State Government Department, PSU, Indian Railways, Metro Rail Organization or reputed Private Organization during the last five (05) years, ending 28 days prior to the Bid Submission Dea"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "ation during the last five (05) years, ending 28 days prior to the Bid Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "ears, ending 28 days prior to the Bid Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requireme"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "id Submission Deadline. The minimum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requirement. The Bidder shall also furnish t"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 7,
+      "quote": "mum qualifying quantity for each battery capacity shall be as indicated below. Sl. No. Battery Rating Minimum Qualifying Quantity (Nos.) 1 12V, 26Ah VRLA/SMF Battery 152 2 12V, 42Ah VRLA/SMF Battery 120 3 12V, 120Ah VRLA/SMF Battery 16 4 12V, 150Ah VRLA/SMF Battery 96 Documentary Evidence: The Bidder shall submit copies of relevant Purchase Orders/Work Orders along with Work Completion Certificates as evidence in support of the above requirement. The Bidder shall also furnish the details in Additional Documen"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "o:GEM/2026/B/8302553 Section I: Instruction To Bidder P a g e 8 | 44 2.5 Mandatory Requirements. a. The Bidder shall submit the OEM Technical Datasheet for each offered 12V VRLA SMF battery of the specified capacities, and the same shall conform to IS 15549 or IEC 60896-21/22, as applicable. b. The Bidder shall submit valid Factory Test Reports for the offered 12V VRLA SMF battery models at the time of supply of batteries to sit"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "shall submit the OEM Technical Datasheet for each offered 12V VRLA SMF battery of the specified capacities, and the same shall conform to IS 15549 or IEC 60896-21/22, as applicable. b. The Bidder shall submit valid Factory Test Reports for the offered 12V VRLA SMF battery models at the time of supply of batteries to site. c. The Bid Scope of Work shall include all required battery trays, inter-battery connectors, terminal links, insulated hardware, fasteners, protective covers and any other accessories necessa"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "e. A valid OEM Warranty Certificate shall be furnished for the batteries supplied under this Contract, clearly indicating the OEM name, model, capacity, serial/batch number and warranty period. e. The Contractor shall supply only brand new and unused 12V VRLA SMF batteries conforming to the Contract specifications. Refurbished, reconditioned, repaired, recycled, second-hand or previously used batteries shall not be accepted. The supplied batteries shall not be older than three (03) months from the date of deliv"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "2026/B/8302553 Section I: Instruction To Bidder P a g e 8 | 44 2.5 Mandatory Requirements. a. The Bidder shall submit the OEM Technical Datasheet for each offered 12V VRLA SMF battery of the specified capacities, and the same shall conform to IS 15549 or IEC 60896-21/22, as applicable. b. The Bidder shall submit valid Factory Test Reports for the offered 12V VRLA SMF battery models at the time of supply of batteries to site. c"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "submit the OEM Technical Datasheet for each offered 12V VRLA SMF battery of the specified capacities, and the same shall conform to IS 15549 or IEC 60896-21/22, as applicable. b. The Bidder shall submit valid Factory Test Reports for the offered 12V VRLA SMF battery models at the time of supply of batteries to site. c. The Bid Scope of Work shall include all required battery trays, inter-battery connectors, terminal links, insulated hardware, fasteners, protective covers and any other accessories necessary f"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 8,
+      "quote": "valid OEM Warranty Certificate shall be furnished for the batteries supplied under this Contract, clearly indicating the OEM name, model, capacity, serial/batch number and warranty period. e. The Contractor shall supply only brand new and unused 12V VRLA SMF batteries conforming to the Contract specifications. Refurbished, reconditioned, repaired, recycled, second-hand or previously used batteries shall not be accepted. The supplied batteries shall not be older than three (03) months from the date of delivery"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 11,
+      "quote": "E&M - 12V VRLA UPS Battery Section II: General Conditions of Contract P a g e 11 | 44 SECTION II: GENERAL CONDITIONS OF CONTRACT (GCC) 1. ACCEPTANCE TESTS 1.1 Factory Acceptance Tests (FAT) ma"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 11,
+      "quote": "justment on any account. 2.2 Payment shall be released as per below Schedules as detailed in the table below: Sl. No. Payment Schedule Description of Activity Documents Required Payment Terms 1 Schedule-A: Supply at Site Supply and delivery of 12V VRLA SMF Batteries of specified capacities, along with battery trays/racks, connectors, terminals and all necessary accessories at the designated BMRCL Central Stores/site, in good condition. Delivery Challan, OEM Technical Datasheet, OEM Factory Test"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 11,
+      "quote": "successful commissioning and Final Acceptance, after adjustment/recovery of Buy-Back value and applicable GST thereon. 3 Schedule-C: Buy-Back of Existing Batteries Dismantling, removal, shifting, inventory verification and buy- back of existing 12V VRLA SMF batteries of various capacities, Dismantling Report, Inventory/Verification Record, Buy-Back Statement, Handover/Taking-Over Buy-Back value shall be adjusted/recovered from the Contractor's payable amount. No separate payment shall be ma"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 11,
+      "quote": "ent on any account. 2.2 Payment shall be released as per below Schedules as detailed in the table below: Sl. No. Payment Schedule Description of Activity Documents Required Payment Terms 1 Schedule-A: Supply at Site Supply and delivery of 12V VRLA SMF Batteries of specified capacities, along with battery trays/racks, connectors, terminals and all necessary accessories at the designated BMRCL Central Stores/site, in good condition. Delivery Challan, OEM Technical Datasheet, OEM Factory Test Cer"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 11,
+      "quote": "ssful commissioning and Final Acceptance, after adjustment/recovery of Buy-Back value and applicable GST thereon. 3 Schedule-C: Buy-Back of Existing Batteries Dismantling, removal, shifting, inventory verification and buy- back of existing 12V VRLA SMF batteries of various capacities, Dismantling Report, Inventory/Verification Record, Buy-Back Statement, Handover/Taking-Over Buy-Back value shall be adjusted/recovered from the Contractor's payable amount. No separate payment shall be made b"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 12,
+      "quote": "E&M - 12V VRLA UPS Battery Section II: General Conditions of Contract P a g e 12 | 44 Sl. No. Payment Schedule Description of Activity Documents Required Payment Terms including safe handling"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "E&M - 12V VRLA UPS Battery Section II: General Conditions of Contract P a g e 13 | 44 4. DEFECT LIABILITY PERIOD 4.1 The Contractor shall provide a comprehensive Defect Liability Period (DLP)/War"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "Section II: General Conditions of Contract P a g e 13 | 44 4. DEFECT LIABILITY PERIOD 4.1 The Contractor shall provide a comprehensive Defect Liability Period (DLP)/Warranty for all supplied 12V VRLA SMF batteries for a period of 24 (Twenty-four) months from the date of commissioning and successful acceptance of the respective battery bank. 4.2 DLP shall cover all the items (Battery Cells & Accessories) supplied as per the Contract. 4.3 During DLP, t"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "remedy the defects noticed in the items supplied as per Contract by Repair / Replacement of such defective items at no additional cost within 2 days from the date of intimation. 5. DRAWINGS 5.1 The Contractor shall submit GA drawings of the proposed 12V VRLA SMF Battery Bank, inter-cell connections and associated accessories to BMRCL for review and approval prior to supply and installation. Supply/manufacturing clearance shall be taken from BMRCL before commencement of supply. 6. INSURANCE 6.1 The Goods su"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "ling and installation of the materials at site. Any loss or damage during transit, storage or handling shall be made good by the Contractor at no additional cost to BMRCL. 7. TRANSPORTATION 7.1 The Contractor shall arrange transportation of all 12V SMF VRLA batteries, accessories and associated materials from the OEM/manufacturer premises to the designated BMRCL Central Stores for inventory verification and inspection, and thereafter to the respective Phase-01 Underground Stations/consignee locations of BMRCL"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "rice. 8. CONTRACT COMPLETION PERIOD The total Contract completion period shall be Three (03) months from the date of issue of Letter of Acceptance (LOA) or Purchase Order. The completion period has been fixed considering the procurement lead time of SMF VRLA batteries, including manufacturing, Factory Acceptance Testing, dispatch and transportation, restrictions on working during revenue service hours at Underground Metro Stations and the requirement for sequential replacement of battery banks to avoid interru"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "Section II: General Conditions of Contract P a g e 13 | 44 4. DEFECT LIABILITY PERIOD 4.1 The Contractor shall provide a comprehensive Defect Liability Period (DLP)/Warranty for all supplied 12V VRLA SMF batteries for a period of 24 (Twenty-four) months from the date of commissioning and successful acceptance of the respective battery bank. 4.2 DLP shall cover all the items (Battery Cells & Accessories) supplied as per the Contract. 4.3 During DLP, the C"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "y the defects noticed in the items supplied as per Contract by Repair / Replacement of such defective items at no additional cost within 2 days from the date of intimation. 5. DRAWINGS 5.1 The Contractor shall submit GA drawings of the proposed 12V VRLA SMF Battery Bank, inter-cell connections and associated accessories to BMRCL for review and approval prior to supply and installation. Supply/manufacturing clearance shall be taken from BMRCL before commencement of supply. 6. INSURANCE 6.1 The Goods suppli"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "handling and installation of the materials at site. Any loss or damage during transit, storage or handling shall be made good by the Contractor at no additional cost to BMRCL. 7. TRANSPORTATION 7.1 The Contractor shall arrange transportation of all 12V SMF VRLA batteries, accessories and associated materials from the OEM/manufacturer premises to the designated BMRCL Central Stores for inventory verification and inspection, and thereafter to the respective Phase-01 Underground Stations/consignee locations of"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 13,
+      "quote": "act Price. 8. CONTRACT COMPLETION PERIOD The total Contract completion period shall be Three (03) months from the date of issue of Letter of Acceptance (LOA) or Purchase Order. The completion period has been fixed considering the procurement lead time of SMF VRLA batteries, including manufacturing, Factory Acceptance Testing, dispatch and transportation, restrictions on working during revenue service hours at Underground Metro Stations and the requirement for sequential replacement of battery banks to avoid i"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 14,
+      "quote": "E&M - 12V VRLA UPS Battery Section II: General Conditions of Contract P a g e 14 | 44 The scope also includes dismantling of existing battery banks, shifting of dismantled batteries to BMRCL Centra"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 14,
+      "quote": "9.1 The Contractor shall provide comprehensive training to the Employer’s designated personnel on operation, routine inspection, safety precautions, preventive maintenance, troubleshooting, charging and discharge procedures, and monitoring of the 12V SMF VRLA battery bank system. The training shall be conducted at site after successful commissioning and shall include both theoretical and hands-on practical sessions. The Contractor shall provide training materials, operation manuals, maintenance schedules, and t"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 14,
+      "quote": "taff 9.1 The Contractor shall provide comprehensive training to the Employer’s designated personnel on operation, routine inspection, safety precautions, preventive maintenance, troubleshooting, charging and discharge procedures, and monitoring of the 12V SMF VRLA battery bank system. The training shall be conducted at site after successful commissioning and shall include both theoretical and hands-on practical sessions. The Contractor shall provide training materials, operation manuals, maintenance schedules,"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 15 | 44 SECTION III: TECHNICAL SPECIFICATIONS AND SCOPE OF WORK 1. SCOPE OF WORK Supply, Installation, Testing and Commis"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "II: Technical Specifications and Scope of Work P a g e 15 | 44 SECTION III: TECHNICAL SPECIFICATIONS AND SCOPE OF WORK 1. SCOPE OF WORK Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. The Contractor shall supply new 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries complete with inter-cell connectors, accessories and all associated hardware required for successf"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "RK 1. SCOPE OF WORK Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. The Contractor shall supply new 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries complete with inter-cell connectors, accessories and all associated hardware required for successful installation and commissioning. The Contractor shall first deliver the new batteries and associated materials to the BMRCL Central Stores"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "existing UPS systems and critical station operations, strictly in accordance with the Tender conditions and instructions of the Engineer-in-Charge. 1.1 Scope of Supply: The Contractor shall supply the required number of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries, along with tinned copper inter-battery/inter-cell connectors, shrouds/insulating covers for protection of live parts, and all other necessary accessories, hardware and fittings required for the complete and safe installation and commissioning"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "echnical Specifications and Scope of Work P a g e 15 | 44 SECTION III: TECHNICAL SPECIFICATIONS AND SCOPE OF WORK 1. SCOPE OF WORK Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. The Contractor shall supply new 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries complete with inter-cell connectors, accessories and all associated hardware required for successful i"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": ". SCOPE OF WORK Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. The Contractor shall supply new 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries complete with inter-cell connectors, accessories and all associated hardware required for successful installation and commissioning. The Contractor shall first deliver the new batteries and associated materials to the BMRCL Central Stores at B"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 15,
+      "quote": "ting UPS systems and critical station operations, strictly in accordance with the Tender conditions and instructions of the Engineer-in-Charge. 1.1 Scope of Supply: The Contractor shall supply the required number of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries, along with tinned copper inter-battery/inter-cell connectors, shrouds/insulating covers for protection of live parts, and all other necessary accessories, hardware and fittings required for the complete and safe installation and commissioning of"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 16,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 16 | 44 by Engineer-In charge for inventory verification and inspection, and thereafter to the respective consignee/station l"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 17,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 17 | 44 The contractor shall conduct controlled discharge testing at rated load conditions, perform capacity verification tes"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 18,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 18 | 44 1.7 Site Details: Break-up for UPS Batteries to be replaced for UPS Systems in Elevated Stations Sl. No. Stat"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 19,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 19 | 44 Existing Battery Make / Model and Dimensions Sl. No. Battery Make / Model Voltage & Capacity Length (mm) Width (mm) H"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 19,
+      "quote": "Note: The delivery locations and quantity of battery banks indicated are tentative and may vary depending upon the operational requirements and decision of the User Department. The Contractor shall deliver the complete battery materials, including 12VSMF VRLA cells, inter-cell connectors, terminal hardware, insulating covers and all associated accessories, to the designated BMRCL Central Stores at Baiyappanahalli Depot or any other location as directed by the Engineer-in-Charge, for inventory verification and"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 20,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 20 | 44 2. PENALTY If the Battery Bank remains out of service or the defects reported during the DLP/Warranty period is n"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter G"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "Specifications and Scope of Work P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "pecification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Battery shall deliver the declared rated capacity when tested in accordance with the applicable standard 7 Design Life"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "k P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Battery shall de"
+    },
+    {
+      "keyword": "Sealed Maintenance Free",
+      "matched_text": "Sealed Maintenance Free",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 21,
+      "quote": "ications and Scope of Work P a g e 21 | 44 3. TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 3.1 Specification for 2V, SMF-VRLA Battery Sl. No. Parameter General Specification 1 Battery Type Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 2 Nominal Voltage 12 V DC 3 Available Capacities 26Ah, 42Ah, 120Ah and 150Ah 4 Technology VRLA technology suitable for stationary standby application 5 Application Suitable for UPS / emergency standby power supply 6 Rated Capacity Battery sha"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 22,
+      "quote": "E&M - 12V VRLA UPS Battery Section III: Technical Specifications and Scope of Work P a g e 22 | 44 Sl. No. Parameter General Specification 22 Make & Model Make and exact model of each offered battery shall be clear"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 23,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 23 | 44 SECTION IV: ADDITIONAL DOCUMENTS AS PER SPECIFIC REQUIREMENT OF BUYER Sl. No. Document No. Description 1 Additional Document"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 24,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 24 | 44 Additional Document – 1 FORMAT OF DECLARATION TOWARDS LITIGATION / ARBITRATION / DEBARMENT / BLACKLISTING (on the Bidder’s Lett"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 25,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 25 | 44 Additional Document – 2 UNDERTAKING (on the Bidder’s Letter Pad) We, M/s …………… [Name of the Bidder] ……………. herein after called"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 26,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 26 | 44 Additional Document – 3 CERTIFICATE FOR COMPLIANCE OF RESTRICTIONS IN REGARD TO PROCUREMENT FROM BIDDERS FROM COUNTRIES SHARIN"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 27,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 27 | 44 Additional Document - 4 FORM OF BID (on the Bidder’s Letter Pad) GeM Bid No: …………………………………….. Description of Work: ………………………"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 28,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 28 | 44 (Signature) (in the capacity of) Duly authorized to sign Bid for and on behalf of “……………………………………………………” (To be submitted d"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 29,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 29 | 44 Additional Document – 5 a) Certification under Preference to “Make in India” In line with Government of India, Public Procuremen"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 30,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 30 | 44 Additional Document – 6 FORM OF BID SECURING DECLARATION (on the Bidder’s Letter Pad in case of Bidder claims MSE exemption)"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 31,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 31 | 44 Additional Document – 7 DETAILS OF BIDDER’s BANK ACCOUNT FOR REFUND OF EMD • Name of the Firm/Bidder: • Contact person: • M"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 32,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 32 | 44 ADDITIONAL DOCUMENT – 8 FORM OF CERTIFICATE OF FINANCIAL TURNOVER (on the CA’s Firm Letter Head) Certifying that the followin"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 33,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 33 | 44 Additional Document – 09 CHECK LIST (A) The following check list is intended to help the Bidders in submitting offer which are"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 34,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 34 | 44 Additional Document – 10 Past Experience of Similar Works (Please see Clause No. 2.2 of Section I - ITB) (To be filled by bidd"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 35,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 35 | 44 Additional Document – 11 DECLARATION REGARDING ‘CORRUPT’ AND ‘FRAUDALENT’ PRACTICES (on the Bidders Letter Head) We, [Company N"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 36 | 44 Additional Document – 12 COMPLIANCE TO TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS The Bidder shall necessarily fill in the e"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "be left blank. Scanned copy shall be uploaded in Technical Bid of the GeM portal. In addition, Catalogue of the offered item detailing the specifications shall also be uploaded. Non submission will lead to rejection of bid. (Technical Specifications – 12V VRLA - SMF Battery) Make & Model No: Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free ("
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "nical Specifications – 12V VRLA - SMF Battery) Make & Model No: Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free (SMF) 4 Nominal Voltage 12 V DC 5 Rated Capacity 26Ah / 42Ah / 120Ah / 150Ah, as applicable 6 Technology VRLA technology suitable for stationary standby application 7 Application Suitable for UPS / emergency"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "ce (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free (SMF) 4 Nominal Voltage 12 V DC 5 Rated Capacity 26Ah / 42Ah / 120Ah / 150Ah, as applicable 6 Technology VRLA technology suitable for stationary standby application 7 Application Suitable for UPS / emergency standby power supply 8 Rated Capacity Test Shall meet the declared rated capacity as per applicable standard 9 Design Life Suitable for lon"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "blank. Scanned copy shall be uploaded in Technical Bid of the GeM portal. In addition, Catalogue of the offered item detailing the specifications shall also be uploaded. Non submission will lead to rejection of bid. (Technical Specifications – 12V VRLA - SMF Battery) Make & Model No: Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free (SMF)"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "- SMF Battery) Make & Model No: Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free (SMF) 4 Nominal Voltage 12 V DC 5 Rated Capacity 26Ah / 42Ah / 120Ah / 150Ah, as applicable 6 Technology VRLA technology suitable for stationary standby application 7 Application Suitable for UPS / emergency standby power supply 8 R"
+    },
+    {
+      "keyword": "Sealed Maintenance Free",
+      "matched_text": "Sealed Maintenance Free",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 36,
+      "quote": "Specifications – 12V VRLA - SMF Battery) Make & Model No: Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 1 Make & OEM To be indicated 2 Model / Part No. To be indicated 3 Battery Type VRLA, Sealed Maintenance Free (SMF) 4 Nominal Voltage 12 V DC 5 Rated Capacity 26Ah / 42Ah / 120Ah / 150Ah, as applicable 6 Technology VRLA technology suitable for stationary standby application 7 Application Suitable for UPS / emergency standby power supply"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 37,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 37 | 44 Sl. No. Parameter BMRCL Specification Vendor’s Offered Specification Compliance (Yes/No) 15 Dimensions The battery dimensi"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 38 | 44 Additional Document – 13 Declaration/Undertaking regarding Original Equipment Manufacturer (OEM) (Applicable only when the OEM"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "&M/O&M), Bangalore Metro Rail Corporation Limited (BMRCL) Bengaluru. Subject: Declaration/Undertaking regarding Original Equipment Manufacturer (OEM) Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. GeM Bid No.: ____________ Sir/Madam, I/We, ______________________________ (Name of Manufacturer with address), having our registered office at _______________________________________"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "_______ (Name of Manufacturer with address), having our registered office at __________________________________________ and manufacturing facility located at __________________________________________, are an established and reputed manufacturer of 12V SMF VRLA Batteries under the brand name _____________ I/We are participating in the above Bid as the Original Equipment Manufacturer (OEM). I/We hereby undertake that the 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF batteries proposed to be supplied under this Bid sh"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "are an established and reputed manufacturer of 12V SMF VRLA Batteries under the brand name _____________ I/We are participating in the above Bid as the Original Equipment Manufacturer (OEM). I/We hereby undertake that the 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF batteries proposed to be supplied under this Bid shall be brand new, unused, genuine OEM products and shall fully comply with the technical specifications and requirements stipulated in the Tender Document. Further, I/We undertake that: 1. The offere"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "M), Bangalore Metro Rail Corporation Limited (BMRCL) Bengaluru. Subject: Declaration/Undertaking regarding Original Equipment Manufacturer (OEM) Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. GeM Bid No.: ____________ Sir/Madam, I/We, ______________________________ (Name of Manufacturer with address), having our registered office at __________________________________________"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "___________ (Name of Manufacturer with address), having our registered office at __________________________________________ and manufacturing facility located at __________________________________________, are an established and reputed manufacturer of 12V SMF VRLA Batteries under the brand name _____________ I/We are participating in the above Bid as the Original Equipment Manufacturer (OEM). I/We hereby undertake that the 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF batteries proposed to be supplied under this B"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 38,
+      "quote": "an established and reputed manufacturer of 12V SMF VRLA Batteries under the brand name _____________ I/We are participating in the above Bid as the Original Equipment Manufacturer (OEM). I/We hereby undertake that the 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF batteries proposed to be supplied under this Bid shall be brand new, unused, genuine OEM products and shall fully comply with the technical specifications and requirements stipulated in the Tender Document. Further, I/We undertake that: 1. The offered ba"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 39,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 39 | 44 Signature & Seal of Authorized Signatory Name: ___________________ Designation: ______________ For and on behalf of: __________"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 40 | 44 Additional Document – 14 AUTHORISED DEALER CERTIFICATE (To be issued by the Original Equipment Manufacturer (OEM) on OEM Letterh"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "Letterhead) To, The General Manager (E&M/O&M), Bangalore Metro Rail Corporation Limited (BMRCL), Bengaluru. Subject: Authorised Dealer Certificate Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. This is to certify that M/s. ________________________________________________, having its office at ________________________________________________________, is our Authorised Dea"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": ". This is to certify that M/s. ________________________________________________, having its office at ________________________________________________________, is our Authorised Dealer / Channel Partner / Authorised Representative for the supply of our VRLA SMF Batteries. The above firm is authorised by us to participate in tenders and undertake supply of our VRLA SMF Batteries. This certificate is issued at the request of the Authorized Dealer for submission to BMRCL. For and on behalf of the OEM Seal & S"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "___________________________________________________, is our Authorised Dealer / Channel Partner / Authorised Representative for the supply of our VRLA SMF Batteries. The above firm is authorised by us to participate in tenders and undertake supply of our VRLA SMF Batteries. This certificate is issued at the request of the Authorized Dealer for submission to BMRCL. For and on behalf of the OEM Seal & Signature of Authorised Signatory Name: ______________________________________ Designation: __________________"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "erhead) To, The General Manager (E&M/O&M), Bangalore Metro Rail Corporation Limited (BMRCL), Bengaluru. Subject: Authorised Dealer Certificate Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. This is to certify that M/s. ________________________________________________, having its office at ________________________________________________________, is our Authorised Dealer"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "is is to certify that M/s. ________________________________________________, having its office at ________________________________________________________, is our Authorised Dealer / Channel Partner / Authorised Representative for the supply of our VRLA SMF Batteries. The above firm is authorised by us to participate in tenders and undertake supply of our VRLA SMF Batteries. This certificate is issued at the request of the Authorized Dealer for submission to BMRCL. For and on behalf of the OEM Seal & Signa"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 40,
+      "quote": "_____________________________________________, is our Authorised Dealer / Channel Partner / Authorised Representative for the supply of our VRLA SMF Batteries. The above firm is authorised by us to participate in tenders and undertake supply of our VRLA SMF Batteries. This certificate is issued at the request of the Authorized Dealer for submission to BMRCL. For and on behalf of the OEM Seal & Signature of Authorised Signatory Name: ______________________________________ Designation: _______________________"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 41,
+      "quote": "E&M - 12V VRLA UPS Battery Section IV: Additional Documents P a g e 41 | 44 Note: The Authorized Dealer Certificate may be submitted in the format prescribed by the respective OEM, if any, instead of the"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 42,
+      "quote": "E&M - 12V VRLA UPS Battery Section V: Price Bid Format P a g e 42 | 44 PAGE INTENTIONALLY LEFT BLANK"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "E&M - 12V VRLA UPS Battery Section V: Price Bid Format P a g e 43 | 44 Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "E&M - 12V VRLA UPS Battery Section V: Price Bid Format P a g e 43 | 44 Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. Sl. No Item name UNIT QTY UNIT RATE (INR) AMOUNT (INR) 1 SITC of 12V, 26Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessar"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. Sl. No Item name UNIT QTY UNIT RATE (INR) AMOUNT (INR) 1 SITC of 12V, 26Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, t"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "cessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, transportation and buyback of existing batteries, complete in all respects. Nos 378 2 SITC of 12V, 42Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, t"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "essories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, transportation and buyback of existing batteries, complete in all respects. Nos 300 3 SITC of 12V, 120Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, t"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "E&M - 12V VRLA UPS Battery Section V: Price Bid Format P a g e 43 | 44 Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. Sl. No Item name UNIT QTY UNIT RATE (INR) AMOUNT (INR) 1 SITC of 12V, 26Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary ha"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "upply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. Sl. No Item name UNIT QTY UNIT RATE (INR) AMOUNT (INR) 1 SITC of 12V, 26Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, trans"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "ries, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, transportation and buyback of existing batteries, complete in all respects. Nos 378 2 SITC of 12V, 42Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, trans"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 43,
+      "quote": "ies, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, transportation and buyback of existing batteries, complete in all respects. Nos 300 3 SITC of 12V, 120Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, trans"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 44,
+      "quote": "E&M - 12V VRLA UPS Battery Section V: Price Bid Format P a g e 44 | 44 Amount in Rs. (In Words): ________________________________________________ Note: 1. The Contractor shall first deliver the new b"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 44,
+      "quote": "suitable new battery racks at no additional cost to BMRCL. The new racks shall be of suitable design according to capacity and shall be complete with all necessary accessories and hardware for proper installation of the battery banks. 4 SITC of 12V, 150Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, t"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "page": 44,
+      "quote": "ble new battery racks at no additional cost to BMRCL. The new racks shall be of suitable design according to capacity and shall be complete with all necessary accessories and hardware for proper installation of the battery banks. 4 SITC of 12V, 150Ah VRLA SMF Batteries, complete with battery trays, inter-cell connectors/links, terminals, necessary hardware and accessories, including cable routing, testing, commissioning and final handover, as per OEM recommendations, including dismantling, removal, trans"
+    },
+    {
+      "keyword": "Tubular",
+      "matched_text": "Tubular",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "CK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Plates Conforming To IS 1651, Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549, Stationary Lead-Acid Cells and Batteries with Plante Positive Plates Conforming To IS 1652, Revolving Chair (V5), traffic signs - bilinker light"
+    },
+    {
+      "keyword": "IS 1651",
+      "matched_text": "IS 1651",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Plates Conforming To IS 1651, Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549, Stationary Lead-Acid Cells and Batteries with Plante Positive Plates Conforming To IS 1652, Revolving Chair (V5), traffic signs - bilinker light, Chair for General Purpose, Auditoriu"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "re Metro Rail Corporation Limited Oandm िशकायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMA"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "ायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back G"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "Grievance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "l.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Ce"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Pl"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "ERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Plates Conforming To IS 1651, Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 1"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "Plates Conforming To IS 1652, Revolving Chair (V5), traffic signs - bilinker light, Chair for General Purpose, Auditorium Chair (V2), 12 Watt White-LED Based Solar Street Lighting System As Per MNRE Specification, LED Signal Baton, Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification अिधसूचना के िलए चयिनत 5ासंिगक (े-णयाँ / Relevant Categories selected for notification General Purpose Lead-Acid Batteries (Valve Regulated Types) Conforming To IS 16220 (Part 1) Stationary Valve Regulated Lead Acid Batterie"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "त 5ासंिगक (े-णयाँ / Relevant Categories selected for notification General Purpose Lead-Acid Batteries (Valve Regulated Types) Conforming To IS 16220 (Part 1) Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549 Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification बीओ8यू शीष%क /BOQ Title 12v VRLA SMF Batteries with Buyback \u0001बड सं:या/Bid Number: GEM/2026/B/8302553 ;दनांक /Dated: 21-11-2026 \u0001बड द'तावेज़ / Bid Document 1 / 11"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "eral Purpose Lead-Acid Batteries (Valve Regulated Types) Conforming To IS 16220 (Part 1) Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549 Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification बीओ8यू शीष%क /BOQ Title 12v VRLA SMF Batteries with Buyback \u0001बड सं:या/Bid Number: GEM/2026/B/8302553 ;दनांक /Dated: 21-11-2026 \u0001बड द'तावेज़ / Bid Document 1 / 11"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "tro Rail Corporation Limited Oandm िशकायत िनवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "नवारण के संपक% \u0001ववरण/ Contact details of Grievance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMAR"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "vance redressal HOD Email id :con21.bmrcl.ka@gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result gene"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "gembuyer.in Buyer Email id: buycon6.bmrcl.ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": ".ka@gembuyer.in कुल मा ा/Total Quantity 958 व'तु (ेणी /Item Category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Plates"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "ITH BUYBACK , 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK , 12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK , 150ah 12V,VRLA SMF BATTERY- WITH BUYBACK GeMARPTS म* खोजी गई -'.ं/स / Searched Strings used in GeMARPTS 12v VRLA SMF batteries with buy back GeMARPTS म* खोजा गया प0रणाम / Searched Result generated in GeMARPTS Stationary Lead-Acid Cells and Batteries with Tubular Positive Plates Conforming To IS 1651, Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 1,
+      "quote": "Purpose Lead-Acid Batteries (Valve Regulated Types) Conforming To IS 16220 (Part 1) Stationary Valve Regulated Lead Acid Batteries (V3) Conforming To IS 15549 Valve Regulated Lead Acid (VRLA) Batteries as per TEC Specification बीओ8यू शीष%क /BOQ Title 12v VRLA SMF Batteries with Buyback \u0001बड सं:या/Bid Number: GEM/2026/B/8302553 ;दनांक /Dated: 21-11-2026 \u0001बड द'तावेज़ / Bid Document 1 / 11"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 2,
+      "quote": "or which Bid would be auto-extended 3 ऑटो ए8सट*शन अिधकतम ;कतनी बार ;कया जाना है। / Number of Auto Extension count 1 \u0001बड से 0रवस% नीलामी स;Jय ;कया/Bid to RA enabled No \u0001बड का 5कार/Type of Bid Two Packet Bid 5ाथिमक उXपाद (ेणी/Primary product category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK तकनीक\u0010 मूYयांकन के दौरान तकनीक\u0010 'प[ीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation 2 Days िनर\u0013\\ण आवRयक (सूचीब] िनर\u0013\\ण 5ािधकरण /जेम के साथ पूव% पंजीकृत एज*िसयL Mारा)/Inspection Required (By Em"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 2,
+      "quote": "ich Bid would be auto-extended 3 ऑटो ए8सट*शन अिधकतम ;कतनी बार ;कया जाना है। / Number of Auto Extension count 1 \u0001बड से 0रवस% नीलामी स;Jय ;कया/Bid to RA enabled No \u0001बड का 5कार/Type of Bid Two Packet Bid 5ाथिमक उXपाद (ेणी/Primary product category 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK तकनीक\u0010 मूYयांकन के दौरान तकनीक\u0010 'प[ीकरण हेतु अनुमत समय /Time allowed for Technical Clarifications during technical evaluation 2 Days िनर\u0013\\ण आवRयक (सूचीब] िनर\u0013\\ण 5ािधकरण /जेम के साथ पूव% पंजीकृत एज*िसयL Mारा)/Inspection Required (By Empane"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 5,
+      "quote": "sment of reasonableness and based on competitive prices received in Bid / RA process. Pre Bid Detail(s) मूYय िभGनता खंड द'तावेज़/Pre-Bid Date and Time 5ी-\u0001बड 'थान/Pre-Bid Venue 30-11-2026 12:00:00 DCO store Admin Building Baiyappanhalli Metro Depot 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 5,
+      "quote": "षती/0रपो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 378 90 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) 5 / 11"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 5,
+      "quote": "of reasonableness and based on competitive prices received in Bid / RA process. Pre Bid Detail(s) मूYय िभGनता खंड द'तावेज़/Pre-Bid Date and Time 5ी-\u0001बड 'थान/Pre-Bid Venue 30-11-2026 12:00:00 DCO store Admin Building Baiyappanhalli Metro Depot 12V, 26AH, VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications Spec"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 5,
+      "quote": "रपो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 378 90 12V, 42AH, VRLA SMF BATTERY- WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) 5 / 11"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 6,
+      "quote": "ती/0रपो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 300 90 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 6,
+      "quote": "पो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 300 90 12V, 120AH, VRLA SMF BATTERY- WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications Spe"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 7,
+      "quote": "12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications"
+    },
+    {
+      "keyword": "VRLA",
+      "matched_text": "VRLA",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 7,
+      "quote": "\u0001षती/0रपो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 200 90 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 7,
+      "quote": "12V, 150AH, VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications Spec"
+    },
+    {
+      "keyword": "SMF",
+      "matched_text": "SMF",
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "page": 7,
+      "quote": "0रपो;टnग अिधकार\u0013 /Consignee Reporting/Officer पता/Address मा ा /Quantity ;डलीवर\u0013 के ;दन/Delivery Days 1 Ramachandra K Nadakarni 560058,BMRCL Metro Rail Peenya Depot , Peenya Industrial Area, Near Ravi Kirloskar Hospital, Bangalore 560058 200 90 150ah 12V,VRLA SMF BATTERY-WITH BUYBACK (Jमशः (ेणी 1 और (ेणी 2 के 'थानीय आपूित%कता% के lप म* अह%ता 5ाm करने के िलए आवRयक/Minimum 50% and 20% Local Content required for qualifying as Class 1 and Class 2 Local Supplier respectively) तकनीक\u0010 \u0001विश\u0001[याँ /Technical Specifications Spec"
+    }
+  ],
+  "excluded_evidence": [],
+  "scan_coverage": [
+    {
+      "file": "BOQ_1_finalspec211126_2026-11-21-12-06-06_c7a2ec30d8f9ea2cd990f0a52c437cfb.pdf",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "BOQ_2_finalpr2_2026-11-21-12-06-06_eb9367b6e0d3e4113603df736ce4deca.csv",
+      "status": "READ",
+      "pages": 1,
+      "notes": []
+    },
+    {
+      "file": "Buyback_3_Final_ATC2_513597b2-2a84-4f00-94ae1795245055845_srcro.pdf",
+      "status": "READ",
+      "pages": 44,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8302553_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 11,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "Restricted battery keyword found",
+  "summary": {
+    "files_found": 4,
+    "files_read": 4,
+    "pages_read": 57,
+    "true_positive_hits": 165,
+    "excluded_hits": 0
+  }
+}

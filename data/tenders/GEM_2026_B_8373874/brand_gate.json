@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-24 00:20:12",
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8373874",
+  "gate": "Gate 1 Brand",
+  "verdict": "PASS",
+  "evidence": [],
+  "scan_coverage": [
+    {
+      "file": "ATC_2_Specbb_ac7a52f7-409b-40c2-8b561796813918211_MMDB3.pdf",
+      "status": "READ",
+      "pages": 3,
+      "notes": []
+    },
+    {
+      "file": "GEM_2026_B_8373874_TenderDoc.pdf",
+      "status": "READ",
+      "pages": 6,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_specbb_2026-12-09-16-22-50_05e65100dcdd17c46bcadb4019bb863f.pdf",
+      "status": "READ",
+      "pages": 3,
+      "notes": []
+    }
+  ],
+  "flags": [],
+  "reason": "No non-RICO named brand found in the readable downloaded documents",
+  "summary": {
+    "files_found": 3,
+    "files_read": 3,
+    "pages_read": 12,
+    "brand_evidence": 0
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747",
+  "processed": "2026-12-24 00:19:28",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8302747_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 10,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "Linked_1_1795761628.xlsx",
+      "role": "Linked",
+      "status": "NOT_READ",
+      "note": ".xlsx files are saved but not read yet"
+    },
+    {
+      "file": "ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "role": "ATC",
+      "status": "READ",
+      "pages": 40,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "IntegrityPact_3_IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai_odishabank.bank.in.pdf",
+      "role": "IntegrityPact",
+      "status": "READ",
+      "pages": 10,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 4,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 5,
+      "text": "OM_No.1_4_2021_PPD_dated_18.05.2023",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadOmppdfile/",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: Public Procurement Policy OM (MSE / Make in India)"
+    },
+    {
+      "page": 5,
+      "text": "1795761628.xlsx",
+      "href": "https://bidplus.gem.gov.in/resources/upload_nas/NovQ426/bidding/excel/bid-10199097/1795761628.xlsx",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\Linked_1_1795761628.xlsx",
+      "bytes": 10996
+    },
+    {
+      "page": 5,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/t8PgHMc2lDr9eEXRVh49oLY4SQc6uLrLy_jbVCG47Ys",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 6,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/Wss-isN_JfEWHgzIT7dVdF3ydQDYDHwLYuCwWyYVnVA",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 8,
+      "text": "Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8302747/CLM0010/ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai@odishabank.bank.in.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\ATC_2_ATCINTR2_03833de9-54c0-4c1c-a9c41795761945651_prafulla.ghadai_odishabank.bank.in.pdf",
+      "bytes": 1401780
+    },
+    {
+      "page": 8,
+      "text": "upload scanned copy of signed integrity pact as per Buyer organizations policy along with bid. Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Nov/GEM_2026_B_8302747/CL10360/IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai@odishabank.bank.in.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8302747\\IntegrityPact_3_IPACT_1cb859d4-578b-4ad2-943f1795761963714_prafulla.ghadai_odishabank.bank.in.pdf",
+      "bytes": 290923
+    },
+    {
+      "page": 10,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261127",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [
+    "Linked_1_1795761628.xlsx: saved but not read (.xlsx)"
+  ],
+  "summary": {
+    "pages": 60,
+    "ocr_pages": 0,
+    "links_found": 8,
+    "links_downloaded": 3,
+    "links_skipped_by_rule": 5,
+    "links_failed": 0,
+    "flags": 1
+  }
+}

@@ -1,0 +1,2387 @@
+
+===== PAGE 1 (text) =====
+P a g e 1 | 44 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BANGALORE METRO RAIL CORPORATION LIMITED 
+[BMRCL] - O&M WING 
+              (A Joint Venture of Govt. of India and Govt. of Karnataka) 
+ 
+      GEM PORTAL BID NO: GEM/2026/B/8302553 
+ 
+  Buyer Specific ATC  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Supply, Installation, Testing and Commissioning (SITC) of 12V (26Ah, 
+42Ah, 120Ah and 150Ah) VRLA SMF Batteries with Buyback at Phase-1 
+Elevated Metro Stations of BMRCL 
+Bangalore Metro Rail Corporation Ltd.,
+Baiyappanahalli Metro Depot, 
+Near NGEF Signal, Old Madras Road, 
+Bangalore-560038, Karnataka, India.
+
+===== PAGE 2 (text) =====
+P a g e 2 | 44 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PAGE INTENTIONALLY LEFT BLANK
+
+===== PAGE 3 (text) =====
+P a g e 3 | 44 
+ 
+Table of Content 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+S. No.
+Section
+Particulars
+Page No.
+1. 
+Section-I 
+Instruction to Bidder 
+5 
+2. 
+Section-II 
+General Terms and Conditions of the Contract 
+(GCC) 
+11 
+3. 
+Section-III 
+Technical Specification and Scope of Work. 
+15 
+4. 
+Section-IV 
+Additional Documents as per Specific 
+requirement of Buyer 
+23 
+5. 
+Schedule-V 
+Sample Price Bid format 
+43
+
+===== PAGE 4 (text) =====
+P a g e 4 | 44 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PAGE INTENTIONALLY LEFT BLANK
+
+===== PAGE 5 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 5 | 44 
+ 
+ 
+SECTION I: INSTRUCTIONS TO BIDDER (ITB) 
+1. 
+ELIGIBLE BIDDERS 
+1.1 
+Bidders shall not be under a declaration of ineligibility for corrupt and fraudulent practices 
+issued by the Govt. of Karnataka or Govt. of India or BMRCL. (The Declaration to be 
+submitted following the format outlined in Additional Document-11 of section-IV 
+“Additional Documents as per Specific Requirement of Buyer”. 
+1.2 
+Bids from Joint ventures are not acceptable. 
+1.3 
+The Bidder should not have been blacklisted / debarred by any Government / Government 
+undertaking / semi-Government / Govt. Controlled Institutions/projects in India, during last 
+five (5) year Also, the Bidder should not have rescinded the Works after award of the 
+Contract during the last five (5) year. The Bidder shall provide an Undertaking as provided 
+at Additional Document-1 of Section-IV “Additional Documents as per Specific 
+Requirement of Buyer” 
+Note: Last five (5) years shall be counted from 28 days prior to the deadline date of 
+submission of the Bid. 
+1.4 
+The Bidder shall provide an Undertaking as provided at Additional Document -2 of 
+Section IV “Additional Documents as per Specific Requirement of Buyer”. 
+1.5 
+Countries sharing land border with India. 
+1.5.1 
+Any Bidder from a country which shares a land border with India will be eligible to bid in 
+this bid, only if the Bidder is registered with the Competent Authority. The Competent 
+Authority for registration will be the Registration Committee constituted by the Department 
+for Promotion of Industry and Internal trade (DPIIT). For details refer to order (Public 
+Procurement No.1) F.No.6/18/2019-PPD dtd.:23/07/2020, MoF, Dept. of Expenditure, 
+PPD and its latest amendments. 
+1.5.2 
+This clause will not apply to Bidders from those countries (even if sharing a land border 
+with India) to which the Government of India has extended lines of credit or in which the 
+Government of India is engaged in development projects. 
+1.5.3 
+All the participating Bidders are mandatorily required to submit a certificate along with the 
+bid regarding their compliance with this clause/order in regard to restrictions of 
+procurement from the Bidders from countries sharing land borders with India as per the 
+format included in Additional Document – 3 of Section-IV “Additional Documents as per 
+Specific Requirement of Buyer”. If such certificate given by the Bidder whose bid is 
+accepted is found to be false, this would be a ground for immediate termination and further 
+legal action in accordance with law. 
+ 
+Name of the Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 
+26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated 
+Metro Stations of BMRCL.
+
+===== PAGE 6 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 6 | 44 
+ 
+ 
+ 
+1.6 
+Local Content & Purchase Preference 
+ 
+Preference to Make in India (MII Order): 
+This Bid shall be governed by the provisions of the Public Procurement (Preference to 
+Make in India) Order, 2017, issued by the Department for Promotion of Industry and 
+Internal Trade (DPIIT), Government of India, as amended from time to time, including 
+subsequent revisions and clarifications. 
+ 
+Bidders shall indicate their status as Class-I Local Supplier, Class-II Local Supplier, or 
+Non-Local Supplier, as defined under the said Order, and specify the percentage of local 
+content in the offered product. 
+ 
+The Bidder shall submit a duly filled and signed Make in India Declaration in the 
+prescribed format as specified in Additional document 5 of Section IV along with 
+supporting documents as required under the MII Order. 
+ 
+Non-submission of the required declaration and supporting documents shall be treated 
+as non-compliance with the Make in India provisions of the Bid. 
+ 
+Further, a Bidder who has been debarred by any procuring entity, for violation of any 
+Procurement Preference Order/Policy, shall not be eligible to participate in this bid 
+process during the period of the debarment. 
+ 
+2. 
+QUALIFICATION REQUIREMENTS OF THE BIDDER 
+2.1 
+Bidders who meet the below specified minimum Qualification Criteria will only be qualified. 
+a) The Bidder shall be either the Original Equipment Manufacturer (OEM) of the 
+batteries offered under this Contract or an Authorized Dealer/Authorized 
+Representative of the OEM. 
+If the Bidder is the OEM, documentary proof of OEM status shall be submitted along 
+with the Bid in the prescribed format provided in Additional Document-13 of 
+Section IV of the Bid Document. 
+ 
+If the Bidder is an Authorized Dealer/Authorized Representative, a valid Authorized 
+dealer certificate issued by the OEM shall be submitted along with the Bid.  
+ 
+The Bidder shall submit the Authorized Dealer Certificate issued by OEM in the 
+prescribed format provided in Additional Document-14 of Section IV of the Bid 
+Document. 
+b) The OEM of the batteries proposed under this Contract shall preferably be listed as 
+an “Approved Vendor” in the latest RDSO Vendor Directory under the category of 
+“Valve Regulated (Sealed) Lead Acid Stationary Batteries”. The Bidder shall submit 
+valid supporting documents such as RDSO approved directory copy, along with the 
+Bid.
+
+===== PAGE 7 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 7 | 44 
+ 
+ 
+ 
+2.2 
+Work Experience & Past Performance 
+The Bidder (Manufacturer or Authorized Dealer/Authorized Representative of the 
+OEM) shall have successfully supplied 12V VRLA/SMF Batteries of the capacities 
+specified below to any Central Government/State Government Department, PSU, 
+Indian Railways, Metro Rail Organization or reputed Private Organization during 
+the last five (05) years, ending 28 days prior to the Bid Submission Deadline. The 
+minimum qualifying quantity for each battery capacity shall be as indicated below. 
+Sl. 
+No.
+Battery Rating 
+Minimum Qualifying 
+Quantity (Nos.)
+1 12V, 26Ah VRLA/SMF Battery 
+152
+2 12V, 42Ah VRLA/SMF Battery 
+120
+3 12V, 120Ah VRLA/SMF Battery
+16
+4 12V, 150Ah VRLA/SMF Battery
+96
+Documentary Evidence: The Bidder shall submit copies of relevant Purchase 
+Orders/Work Orders along with Work Completion Certificates as evidence in 
+support of the above requirement. The Bidder shall also furnish the details in 
+Additional Document-10 of Section IV – Additional Documents as per Specific 
+Requirement of Buyer. 
+For the purpose of evaluation, the experience claimed for each battery 
+specification shall be limited to a maximum of five (05) Purchase Orders/Work 
+Orders. The cumulative executed quantity under such Purchase Orders/Work 
+Orders for the respective battery specification shall be considered for assessing 
+compliance with the above criterion. 
+2.3 
+Financial Standings 
+Financial Turnover 
+Each Bidder, in its own name, shall have achieved a minimum average annual 
+financial turnover of Rs. 17.42 Lakhs during FY 2022-23, FY 2023-24 and FY 
+2024-25. 
+The Bidder shall submit a Chartered Accountant (CA) certified Average Annual 
+Financial Turnover Certificate in support of the above requirement, in the format 
+prescribed under Additional Document-8 of Section IV – "Additional Documents 
+as per Specific Requirement of Buyer". 
+2.4 
+The Bidder shall have an Office / Service Support Centre in Bengaluru for execution of 
+the Contract and for attending to warranty obligations during the warranty period. 
+If the Bidder does not have an existing Office/Service Support Centre in Bengaluru at the 
+time of Bid submission, the Bidder shall submit an undertaking confirming that the same 
+shall be established and made operational within 30 days from the date of issue of the 
+Letter of Acceptance (LOA) and shall be maintained throughout the Contract and warranty 
+period.
+
+===== PAGE 8 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 8 | 44 
+ 
+ 
+ 
+2.5 
+Mandatory Requirements. 
+a. 
+The Bidder shall submit the OEM Technical Datasheet for each offered 12V VRLA 
+SMF battery of the specified capacities, and the same shall conform to IS 15549 or 
+IEC 60896-21/22, as applicable. 
+b. 
+The Bidder shall submit valid Factory Test Reports for the offered 12V VRLA SMF 
+battery models at the time of supply of batteries to site. 
+c. 
+The Bid Scope of Work shall include all required battery trays, inter-battery 
+connectors, terminal links, insulated hardware, fasteners, protective covers and any 
+other accessories necessary for the safe and complete installation and 
+commissioning of the battery banks. In case the offered batteries are not suitable for 
+installation in the existing racks due to differences in dimensions, configuration or any 
+other technical reason, the Successful Bidder shall supply and install suitable new 
+battery racks/trays at no additional cost to BMRCL. The new racks/trays shall be of 
+suitable design and capacity and shall be complete with all necessary accessories 
+and hardware for proper installation of the battery banks 
+d. 
+The Bidder shall ensure that the Original Equipment Manufacturer (OEM) of the 
+batteries supplied under this Contract shall provide a minimum warranty of 24 
+(Twenty-four) months from the date of commissioning/Final Acceptance. A valid OEM 
+Warranty Certificate shall be furnished for the batteries supplied under this Contract, 
+clearly indicating the OEM name, model, capacity, serial/batch number and warranty 
+period. 
+e. 
+The Contractor shall supply only brand new and unused 12V VRLA SMF batteries 
+conforming to the Contract specifications. Refurbished, reconditioned, repaired, 
+recycled, second-hand or previously used batteries shall not be accepted. 
+The supplied batteries shall not be older than three (03) months from the date of delivery 
+and shall bear clear OEM markings indicating the manufacturer/OEM, model, voltage, 
+capacity, manufacturing date/batch number and serial number, as applicable 
+If any refurbished or used batteries are found during inspection, installation, testing or 
+during the warranty period, the same shall be rejected and replaced by the Contractor at 
+no additional cost to the Employer. In addition, BMRCL reserves the right to initiate 
+appropriate contractual action including imposition of penalty, rejection of supplied 
+materials, suspension of further supplies and/or termination of the Contract, as considered 
+appropriate by BMRCL. 
+2.6 
+The Bidder shall furnish all the documents detailed under Section IV: Additional 
+Documents as per Specific Requirement of Buyer. 
+3. 
+FORM OF BID 
+3.1 
+The Bid shall be signed by a person or persons duly authorized to sign on behalf of the 
+Bidder. The authorization letter shall be indicated by written Notarized Power-of-Attorney 
+accompanying the Bid. All pages of the Bid submittals where entries, corrections or 
+amendments have been made shall be initialed by the person signing the Bid. 
+3.2 
+The Bidder shall complete the Form of Bid as provided at Additional Document – 4 of 
+section IV of “Additional Documents as per Specific Requirement of Buyer” and submit duly 
+signed and stamped along with the Bid documents.
+
+===== PAGE 9 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 9 | 44 
+ 
+4. 
+EARNEST MONEY DEPOSIT (EMD) / BID SECURITY 
+4.1 
+The Earnest Money Deposit shall be denominated in Indian Rupees and shall be in any 
+of the form of;  
+(a) 
+Account Payee Demand Draft / Banker’s Cheque in favor of Bangalore Metro Rail 
+Corporation Ltd from an Indian Scheduled Bank (excluding Cooperative Banks) or 
+from a Scheduled Foreign Bank as defined in Section 2(e) of RBI Act 1934 read 
+with Second Schedule, payable at Bengaluru. The bidder has to upload a scanned 
+copy / proof of the DD along with bid and has to ensure delivery of hardcopy to the 
+Buyer within 5 days of Bid End date. 
+(or) 
+(b) 
+An irrevocable Bank Guarantee issued from an Indian Scheduled Bank (excluding 
+Cooperative Banks) or from a Scheduled Foreign Bank as defined in Section 2(e) 
+of RBI Act 1934 read with Second Schedule preferably drawn on and payable & 
+extendable at a designated branch in Bangalore (specify the name of the branch 
+and address). ‘Earnest Money Deposit’ Bank Guarantee format is also available in 
+http://tenderb.bmrc.co.in 
+(or) 
+(c) 
+Micro and Small Enterprises (MSEs) registered under valid UDYAM Registration 
+and eligible as per prevailing Government of India Public Procurement Policy for 
+MSEs and latest GeM GTC guidelines shall be exempted from payment of Earnest 
+Money Deposit (EMD), subject to submission of valid documentary proof along 
+with the Bid. 
+The MSE registration/Udyam certificate shall be valid as on the date of Bid 
+submission and shall cover the goods/services pertaining to the subject Bid. EMD 
+exemption shall be applicable only to eligible MSE manufacturers/service 
+providers and shall not be applicable to traders, distributors or dealers unless 
+specifically permitted under prevailing Government guidelines. 
+ 
+The Bidder seeking EMD exemption shall submit a valid UDYAM Registration 
+Certificate along with a duly signed Bid Securing Declaration in the prescribed 
+format provided under Additional Document-6 of Section IV: Additional 
+Documents as per Specific Requirements of the Buyer, failing which the Bid shall 
+be liable for rejection. 
+ 
+5. 
+PARTICIPATION OF MICRO & SMALL ENTERPRISES (MSEs) 
+Micro and Small Enterprises (MSEs) registered under valid UDYAM Registration and 
+eligible under the prevailing Government of India Public Procurement Policy for MSEs and 
+GeM guidelines are eligible to participate in this Bid subject to submission of valid 
+documentary proof along with the Bid. 
+The MSE registration/Udyam certificate shall cover the goods/services pertaining to the 
+subject Bid. The benefits under the MSE policy shall be applicable only to eligible MSE 
+manufacturers/service providers and not to traders, distributors or dealers, unless 
+otherwise permitted under prevailing Government guidelines.
+
+===== PAGE 10 (text) =====
+GeM Bid No:GEM/2026/B/8302553                                                     Section I: Instruction To Bidder                         
+P a g e 10 | 44 
+ 
+All benefits applicable to MSEs shall be governed by the latest Government of India 
+orders, GeM policies and statutory guidelines prevailing on the date of Bid submission. 
+6. 
+SECURITY DEPOSIT / PERFORMANCE SECURITY 
+6.1 
+The successful Bidder shall furnish a Performance Security Within 20 days of receipt of 
+the Work Order / Purchase Order, for an amount equivalent to 5% of the Contract Price 
+as per Bid Document in the form of DD / BG in accordance with format available in 
+http://tenderb.bmrc.co.in. 
+6.2 
+Failure of the successful Bidder to submit the required Performance Security and 
+Additional Performance Security, if applicable, within the stipulated period shall constitute 
+sufficient grounds for cancellation of the award and initiation of action as per GeM Contract 
+conditions and applicable procurement rules. 
+6.3 
+The Performance Security shall remain valid for a period of Two (02) months beyond the 
+expiry of the Warranty period. The same shall be released after completion of the 
+Warranty period and fulfillment of all contractual obligations, subject to certification by the 
+Employer’s Representative that no dues, defects or pending liabilities exist against the 
+Contractor under the Contract. 
+7. 
+SITE VISIT 
+7.1 
+The Bidder at his own responsibility and risk is encouraged to visit and examine the 
+Installation Site and its surroundings and obtain all information that may be necessary for 
+preparing the Bid and entering into the Contract. The cost of visiting the Site shall be at 
+the Bidder’s own expense. 
+7.2 
+Permission to enter the restricted areas before submission of Bids can be obtained 
+through the BMRCL. Bidders are advised to send prior intimation of their representatives 
+etc., if any, dates and time of their proposed visit so that necessary arrangements may be 
+made by Employer to secure admission. 
+7.3 
+Whether a Bidder visits the site or not he shall be considered to have full knowledge of 
+the restriction of entering into/ exit from and working within the restricted area. 
+---XXX--
+
+===== PAGE 11 (text) =====
+E&M - 12V VRLA UPS Battery                                                  Section II: General Conditions of Contract                        
+P a g e 11 | 44 
+ 
+ 
+SECTION II: GENERAL CONDITIONS OF CONTRACT (GCC) 
+1. 
+ACCEPTANCE TESTS 
+1.1 
+Factory Acceptance Tests (FAT) may be witnessed by BMRCL representatives as per the 
+approved Quality Assurance Plan (QAP) prior to dispatch of materials. The Contractor 
+shall obtain prior approval of the Engineer-in-Charge for the QAP and FAT schedule and 
+shall provide adequate advance notice for arranging inspection/witnessing of the tests. 
+1.2 
+Successful bidder shall supply, install, commission and demonstrate the performance of 
+the Battery Banks at site after delivery, meeting the technical requirements to the 
+satisfaction of buyer. Payment will be made only after carrying out Performance tests in 
+the presence of purchaser’s representatives at site 
+2. 
+PRICE AND TERMS OF PAYMENT 
+2.1 
+The Price quoted by the Contractor shall be fixed for the duration of the Contract and shall 
+not be subject to adjustment on any account. 
+2.2 
+Payment shall be released as per below Schedules as detailed in the table below: 
+Sl. 
+No.
+Payment 
+Schedule 
+Description of 
+Activity 
+Documents Required
+Payment Terms 
+1 Schedule-A: 
+Supply at Site 
+Supply and delivery 
+of 12V VRLA SMF 
+Batteries of specified 
+capacities, along with 
+battery trays/racks, 
+connectors, terminals 
+and all necessary 
+accessories at the 
+designated BMRCL 
+Central Stores/site, in 
+good condition. 
+Delivery Challan, OEM 
+Technical Datasheet, 
+OEM Factory Test 
+Certificates, 
+Inspection/Acceptance 
+Report, Invoice. 
+50% of the Supply Price shall be 
+released upon successful delivery and 
+acceptance of the batteries/materials by 
+BMRCL. 
+2
+Schedule-B: 
+Installation, 
+Testing, 
+Commissioning 
+& Final 
+Acceptance 
+Dismantling of 
+existing batteries, 
+installation of new 
+battery banks, 
+integration with 
+existing UPS system, 
+charging, testing, 
+commissioning, 
+performance/load 
+testing and handing 
+over the system in 
+complete working 
+condition, including 
+submission of all 
+required documents. 
+Installation Report, Test 
+Reports, Commissioning 
+Certificate, Final 
+Acceptance Certificate, 
+As-built Documents, 
+O&M Manuals and 
+Warranty 
+Certificate/Undertaking. 
+Balance 50% of the Supply Price + 
+100% of -
+Installation/Testing/Commissioning 
+Price shall be released upon successful 
+commissioning and Final Acceptance, 
+after adjustment/recovery of Buy-Back 
+value and applicable GST thereon. 
+3
+Schedule-C: 
+Buy-Back of 
+Existing 
+Batteries 
+Dismantling, removal, 
+shifting, inventory 
+verification and buy-
+back of existing 12V 
+VRLA SMF batteries 
+of various capacities, 
+Dismantling Report, 
+Inventory/Verification 
+Record, Buy-Back 
+Statement, 
+Handover/Taking-Over 
+Buy-Back 
+value 
+shall 
+be 
+adjusted/recovered 
+from 
+the 
+Contractor's 
+payable 
+amount. 
+No 
+separate payment shall be made by 
+BMRCL towards Buy-Back.
+
+===== PAGE 12 (text) =====
+E&M - 12V VRLA UPS Battery                                                  Section II: General Conditions of Contract                        
+P a g e 12 | 44 
+ 
+Sl. 
+No.
+Payment 
+Schedule 
+Description of 
+Activity 
+Documents Required
+Payment Terms 
+including safe 
+handling, loading, 
+transportation and 
+taking over of the old 
+batteries by the 
+Contractor as per the 
+Buy-Back provisions 
+of the Contract. 
+Record and relevant 
+transportation documents. 
+ 
+Additional Conditions: 
+ 
+ 
+Payment shall be made against submission of valid tax invoice and after due 
+ 
+The rates quoted under shall be considered to be inclusive of the buyback value of 
+the existing batteries. The Bidder shall duly consider all costs associated with 
+dismantling, inventory verification, handling, transportation, temporary storage at 
+BMRCL Central Stores, buyback and removal of old batteries while quoting the rates. 
+The Contract shall be awarded based on the total quoted value in the GeM Portal. 
+ 
+The Contractor shall raise a tax invoice for the supply, installation, testing and 
+commissioning of new batteries at the Contract price along with applicable GST as 
+per prevailing Government of India regulations. Payment shall be made by the 
+Employer after successful delivery, installation, testing, commissioning and 
+certification by the Engineer-in-Charge as per payment terms. 
+ 
+The buy-back of old batteries shall be treated as a separate transaction between the 
+Employer and the Contractor. The Employer shall issue a scrap sale invoice for the 
+buy-back value along with applicable GST as per prevailing statutory provisions.  
+ 
+The amount payable by the Contractor against the scrap sale invoice, including 
+applicable GST, shall be recovered from the Contractor’s bills.  
+ 
+Statutory deductions such as GST-TDS, IT-TDS and any other applicable recoveries 
+shall be made as per prevailing Government rules and regulations.  
+ 
+No advance payment shall be payable unless specifically provided elsewhere in the 
+Contract.  
+ 
+3. 
+PACKING AND FORWARDING 
+3.1 
+The equipment shall be packed in suitable cases for vertical/ horizontal transport as the 
+case may be and the packing shall be suitable to withstand handling during the transport 
+and outdoor storage during transit. The supplier shall be responsible for any damage to 
+the equipment during transit, due to improper and inadequate packing. The easily 
+damageable materials shall be carefully packed and marked with the appropriate caution 
+symbols. 
+3.2 
+Wherever necessary, proper arrangements for lifting, such as lifting hooks etc., shall be 
+provided. Any material found short inside the packing cases shall be supplied by the 
+supplier without any extra cost. 
+3.3 
+The contractor shall dispose of all the surplus materials, rubbish and debris for which he 
+is responsible to the satisfaction of BMRCL Engineer in charge at his own expenses.
+
+===== PAGE 13 (text) =====
+E&M - 12V VRLA UPS Battery                                                  Section II: General Conditions of Contract                        
+P a g e 13 | 44 
+ 
+4. 
+DEFECT LIABILITY PERIOD 
+4.1 
+The Contractor shall provide a comprehensive Defect Liability Period (DLP)/Warranty for 
+all supplied 12V VRLA SMF batteries for a period of 24 (Twenty-four) months from the 
+date of commissioning and successful acceptance of the respective battery bank. 
+4.2 
+DLP shall cover all the items (Battery Cells & Accessories) supplied as per the Contract. 
+4.3 
+During DLP, the Contractor shall remedy the defects noticed in the items supplied as per 
+Contract by Repair / Replacement of such defective items at no additional cost within 2 
+days from the date of intimation. 
+5. 
+DRAWINGS 
+5.1 
+The Contractor shall submit GA drawings of the proposed 12V VRLA SMF Battery Bank, 
+inter-cell connections and associated accessories to BMRCL for review and approval prior 
+to supply and installation. Supply/manufacturing clearance shall be taken from BMRCL 
+before commencement of supply. 
+6. 
+INSURANCE 
+6.1 
+The Goods supplied under the Contract shall be fully insured in Indian Rupees (INR) 
+against loss, theft, damage or deterioration incidental to manufacture/procurement, 
+packing, loading, transportation, unloading, transit, storage and delivery up to the final 
+installation site. 
+The insurance shall be arranged by the Contractor for an amount not less than 110% of 
+the total value of the goods on “Warehouse to Warehouse” basis covering transit from 
+OEM/manufacturer premises up to BMRCL Central Stores at Baiyapanahalli Depot or as 
+directed by Engineer-in charge and thereafter up to the respective consignee/installation 
+locations. 
+The insurance policy shall remain valid till successful delivery, storage, handling and 
+installation of the materials at site. Any loss or damage during transit, storage or handling 
+shall be made good by the Contractor at no additional cost to BMRCL.  
+7. 
+TRANSPORTATION 
+7.1 
+The Contractor shall arrange transportation of all 12V SMF VRLA batteries, accessories 
+and associated materials from the OEM/manufacturer premises to the designated BMRCL 
+Central Stores for inventory verification and inspection, and thereafter to the respective 
+Phase-01 Underground Stations/consignee locations of BMRCL. The scope shall include 
+loading, unloading, transit insurance, safe handling, temporary storage and delivery of 
+materials up to the final installation locations. All costs towards transportation, insurance, 
+handling and delivery shall be considered to be included in the Contract Price. 
+8. 
+CONTRACT COMPLETION PERIOD 
+The total Contract completion period shall be Three (03) months from the date of issue of 
+Letter of Acceptance (LOA) or Purchase Order. 
+The completion period has been fixed considering the procurement lead time of SMF 
+VRLA batteries, including manufacturing, Factory Acceptance Testing, dispatch and 
+transportation, restrictions on working during revenue service hours at Underground Metro 
+Stations and the requirement for sequential replacement of battery banks to avoid 
+interruption to critical systems.
+
+===== PAGE 14 (text) =====
+E&M - 12V VRLA UPS Battery                                                  Section II: General Conditions of Contract                        
+P a g e 14 | 44 
+ 
+The scope also includes dismantling of existing battery banks, shifting of dismantled 
+batteries to BMRCL Central Stores, installation of new battery banks, charging, testing, 
+commissioning, integration with existing UPS systems, submission of reports/documents 
+and final handing over at designated locations. 
+Accordingly, the Contractor shall complete the entire work in all respects within the 
+stipulated period of Three (03) months. 
+9. 
+Training Course for Departmental staff 
+9.1 
+The Contractor shall provide comprehensive training to the Employer’s designated 
+personnel on operation, routine inspection, safety precautions, preventive maintenance, 
+troubleshooting, charging and discharge procedures, and monitoring of the 12V SMF 
+VRLA battery bank system. 
+The training shall be conducted at site after successful commissioning and shall include 
+both theoretical and hands-on practical sessions. The Contractor shall provide training 
+materials, operation manuals, maintenance schedules, and troubleshooting guidelines in 
+hard and soft copies. The number of trainees, duration of training, and schedule shall be 
+mutually agreed, and the training shall be completed prior to final handover of the system. 
+No additional payment shall be made for the training, and the cost shall be considered 
+included in the contract price 
+10. 
+NOTICES 
+10.1 
+For the purpose of all notices, the following shall be the address of the Employer. 
+General Manager (Traction/E&M) 
+Bangalore Metro Rail Corporation Ltd (O&M Wing),   
+Admin Building, Baiyappanahalli Depot,  
+Near NGEF Signal, Old Madras Road,   
+Bangalore – 560038, Karnataka, India 
+Email: kumard@bmrc.co.in 
+ 
+---XXX-
+
+===== PAGE 15 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 15 | 44 
+ 
+ 
+SECTION III: TECHNICAL SPECIFICATIONS AND SCOPE OF WORK 
+1. 
+SCOPE OF WORK 
+Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 120Ah and 
+150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of BMRCL. 
+ 
+The Contractor shall supply new 12V, 26Ah, 42Ah, 120Ah and 150Ah VRLA SMF Batteries 
+complete with inter-cell connectors, accessories and all associated hardware required for 
+successful installation and commissioning. 
+ 
+The Contractor shall first deliver the new batteries and associated materials to the BMRCL 
+Central Stores at Baiyappanahalli Depot for inventory verification and inspection by Stores 
+Department and the concerned user department. Thereafter, the materials shall be 
+transported 
+and 
+delivered 
+by 
+the 
+Contractor 
+to 
+the 
+respective 
+installation 
+locations/consignee sites as instructed by the Engineer-in-Charge. 
+ 
+The scope shall also include dismantling and safe removal of the existing battery banks from 
+the respective Underground Stations, transportation and shifting of the dismantled batteries 
+to the BMRCL Central Stores at Baiyappanahalli Depot for inventory and verification in the 
+presence of the Engineer-in-Charge and Stores Representative. 
+ 
+After completion of inventory and necessary documentation at BMRCL Central Stores, the 
+Contractor shall take over the old batteries under the buyback arrangement and transport 
+the same to the Contractor's/OEM's authorized facility. 
+ 
+All activities shall be carried out without interruption to the existing UPS systems and critical 
+station operations, strictly in accordance with the Tender conditions and instructions of the 
+Engineer-in-Charge. 
+1.1 
+Scope of Supply: 
+The Contractor shall supply the required number of 12V, 26Ah, 42Ah, 120Ah and 150Ah 
+VRLA SMF Batteries, along with tinned copper inter-battery/inter-cell connectors, 
+shrouds/insulating covers for protection of live parts, and all other necessary accessories, 
+hardware and fittings required for the complete and safe installation and commissioning of 
+the battery banks. The supplied batteries shall be suitable for installation in the existing 
+battery racks available at the respective locations. 
+ 
+The scope shall also include supply of all necessary terminal hardware including nuts, bolts, 
+spring washers and insulating covers, battery identification labels with proper numbering, 
+appropriate warning signage for installation inside the battery room, necessary DC cables 
+for proper connectivity wherever required, and all consumables required for successful 
+installation and commissioning of the battery bank. 
+The Contractor shall arrange transportation of all materials from the OEM/manufacturer 
+premises to the designated BMRCL Central Stores at Baiyapanahalli Depot or as directed
+
+===== PAGE 16 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 16 | 44 
+ 
+by Engineer-In charge for inventory verification and inspection, and thereafter to the 
+respective consignee/station locations. The scope shall include loading, unloading, transit 
+insurance, safe handling, temporary storage and delivery of all materials up to the final 
+installation locations. All such costs shall be considered to be included in the Contract Price. 
+1.2 
+Installation: 
+The contractor shall install new batteries properly aligned on the existing racks as per the 
+approved layout, connect inter-cell links in accordance with approved battery configuration 
+drawings, ensure correct polarity and proper torque tightening of all terminals, provide 
+insulating covers for all battery terminals, and maintain adequate ventilation clearance as 
+per OEM recommendations. 
+The contractor shall clean and prepare the battery room prior to commissioning and apply 
+anti-corrosive compound or protective coating on the terminals after installation. 
+1.3 
+Battery Bank Replacement Methodology 
+At present, each elevated station is provided with two UPS systems, and each UPS system 
+is provided with one independent battery bank, thereby providing redundancy and continuity 
+of power supply to essential loads. During execution of the work, the Contractor shall replace 
+only one battery bank at a time, ensuring that the other UPS system and its associated 
+battery bank remain operational to maintain uninterrupted power supply to critical loads. 
+ 
+The Contractor shall plan and execute the battery replacement works in a phased manner 
+in coordination with the Engineer-in-Charge and Station Maintenance Team, ensuring that 
+essential services such as emergency lighting and other critical systems remain operational 
+during the replacement process. 
+ 
+Simultaneous isolation/removal of the battery banks associated with both UPS systems at 
+any station shall not be permitted under any circumstances, unless specifically authorized 
+in writing by BMRCL. Necessary safety precautions, temporary arrangements, testing 
+procedures and shutdown coordination shall be ensured by the Contractor during execution 
+of the work. 
+ 
+The Contractor shall ensure that changeover, charging, testing and commissioning of the 
+new battery bank are carried out without causing interruption to Metro operations or safety-
+related systems. 
+ 
+1.4 
+Testing & Commissioning: 
+The contractor shall conduct visual inspection of all installed batteries and accessories, 
+measure and record the voltage of individual cells, conduct internal resistance testing of 
+each battery cell, verify torque tightening of all terminal connections, and verify float voltage 
+settings prior to commissioning. 
+ 
+The contractor shall carry out the initial commissioning charge as per OEM guidelines, 
+perform equalization charging wherever required, and monitor and record temperature and 
+voltage parameters during the charging process.
+
+===== PAGE 17 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 17 | 44 
+ 
+The contractor shall conduct controlled discharge testing at rated load conditions, perform 
+capacity verification testing, monitor and record end voltage during discharge testing, and 
+record discharge duration and performance data for submission. 
+ 
+The contractor shall integrate the battery bank with the existing UPS system, simulate power 
+failure conditions for operational testing, and verify backup time under actual load conditions. 
+ 
+The contractor shall submit individual cell test reports, battery bank commissioning reports, 
+discharge test graphs along with performance data, and the final acceptance report upon 
+successful commissioning. 
+1.5     Dismantling, Inventory Verification, Buyback and Shifting of Existing Batteries 
+The work includes dismantling and safe removal of the existing battery banks from the 
+respective elevated stations and shifting the dismantled batteries to the designated BMRCL 
+Central Stores at Baiyappanahalli Depot or any other location as instructed by the Engineer-
+in-Charge. 
+ 
+Prior to dismantling, the Contractor shall jointly verify and record the inventory details of the 
+existing batteries, including battery make, model, quantity, serial numbers and physical 
+condition, in the presence of the concerned User Department Engineer-in-Charge/BMRCL 
+representative. The Contractor shall carefully dismantle, handle, load, transport and unload 
+the batteries without causing damage to the batteries, racks, cables or surrounding 
+equipment. 
+ 
+The Contractor shall shift all dismantled batteries to BMRCL Central Stores at 
+Baiyappanahalli Depot for inventory verification and accounting in the presence of 
+representatives from the User Department, Stores Department and the Contractor. An 
+inventory handover record duly signed by all concerned representatives shall be maintained 
+during handing over and taking over of the dismantled batteries. 
+ 
+After completion of inventory verification and necessary documentation at BMRCL Central 
+Stores, the Contractor shall take over the old batteries under the Buyback arrangement and 
+transport the same to the Contractor's/OEM's authorized facility/recycler location. The 
+Contractor shall ensure that disposal/recycling of the bought-back batteries is carried out 
+only through authorized entities/recyclers in accordance with the applicable Battery Waste 
+Management Rules and other statutory regulations. 
+ 
+The Contractor shall quote the rates considering all activities involved in dismantling, 
+inventory verification, handling, loading, transportation, unloading, temporary storage at 
+BMRCL Central Stores, buyback, and transportation of the old batteries to the 
+Contractor's/OEM's location. No additional payment shall be made on this account 
+1.6 
+Documentation: 
+The contractor shall submit OEM technical datasheets of the supplied batteries, factory 
+test certificates, warranty certificates, calibration certificates of testing instruments, as-built 
+configuration drawings, and the Operation and Maintenance manuals.
+
+===== PAGE 18 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 18 | 44 
+ 
+ 
+1.7 
+Site Details: 
+    Break-up for UPS Batteries to be replaced for UPS Systems in Elevated Stations 
+Sl. No. Station
+UPS Battery Details
+Existing Make 
+No. of Batteries in 
+Each Bank 
+1 
+SPGD UPS-1 12V, 26Ah 
+AMARON QUANTA 
+54 
+2 
+NLC 
+UPS-2 12V, 26Ah 
+AMARON QUANTA 
+54 
+3 
+LBGH 
+UPS-2 12V, 26Ah 
+AMARON QUANTA 
+54 
+4 
+RVRD UPS-1 12V, 26Ah 
+AMARON QUANTA 
+54 
+5 
+RVRD UPS-2 12V, 26Ah 
+AMARON QUANTA 
+54 
+6 
+JYN 
+UPS-1 12V, 26Ah 
+AMARON QUANTA 
+54 
+7 
+JYN 
+UPS-2 12V, 26Ah 
+AMARON QUANTA 
+54 
+8 
+BSNK 
+UPS-1 12V, 42Ah 
+EXIDE 
+36 
+9 
+PUTH 
+UPS-1 12V, 42Ah 
+EXIDE 
+36 
+10 
+NGSA UPS-1 12V, 42Ah 
+AMARON QUANTA
+36 
+11 
+DSH 
+UPS-2 12V, 42Ah 
+AMARON QUANTA
+36 
+12 
+JLHL 
+UPS-1 12V, 42Ah 
+AMARON QUANTA
+36 
+13 
+RJNR 
+UPS-2 12V, 42Ah 
+AMARON QUANTA
+40 
+14 
+KVPR 
+UPS-2 12V, 42Ah 
+AMARON QUANTA
+40 
+15 
+SPRU 
+UPS-1 12V, 42Ah 
+AMARON QUANTA
+40 
+16 
+IDN 
+UPS-1 12V, 120Ah 
+EXIDE 
+40 
+17 
+NYHM UPS-2 12V, 150Ah 
+EXIDE 
+40 
+18 
+RRN 
+UPS-1 12V, 150Ah 
+EXIDE 
+40 
+19 
+RRN 
+UPS-1 12V, 150Ah 
+EXIDE 
+40 
+20 
+PATG 
+UPS-1 12V, 150Ah 
+EXIDE 
+40 
+21 
+MLSD 
+UPS-2 12V, 150Ah 
+EXIDE 
+40 
+22 
+BGUC UPS-2 12V, 150Ah 
+EXIDE 
+40 
+    Summary 
+Sl. 
+No. 
+Item Description 
+Total Banks to be 
+Replaced 
+Batteries 
+per Bank 
+Total Batteries 
+1 
+12V, 26Ah Battery (Amaron 
+Quanta) 
+7 
+54 
+378 
+2 
+12V, 42Ah Battery (02 Banks 
+Exide + 03 Banks Amaron 
+Quanta) 
+5 
+36 
+180 
+3 
+12V, 42Ah Battery (Amaron 
+Quanta) 
+3 
+40 
+120 
+4 
+12V, 120Ah Battery (Exide) 
+1 
+36 
+40 
+5 
+12V, 150Ah Battery (Exide) 
+6 
+40 
+240 
+Total
+ 
+22 Banks
+ 
+958
+
+===== PAGE 19 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 19 | 44 
+ 
+Existing Battery Make / Model and Dimensions 
+Sl. No. Battery Make / Model Voltage & Capacity Length (mm) Width (mm) Height (mm)
+1 
+Exide / EP26-12 
+12V / 26Ah 
+178 
+124 
+179 
+2 
+Exide / EP42-12 
+12V / 42Ah 
+201 
+165 
+181 
+3 
+Amaron Quanta 
+12V / 26Ah 
+167 
+126 
+175 
+4 
+Amaron Quanta 
+12V / 42Ah 
+199 
+167 
+175 
+5 
+Exide / EP120-12 
+12V / 120Ah 
+452 
+172 
+239 
+6 
+Exide / EP150-12 
+12V / 150Ah 
+536 
+186 
+250 
+7 
+Amaron Quanta 
+12V / 120Ah 
+393 
+173 
+240 
+8 
+Amaron Quanta 
+12V / 150Ah 
+453 
+173 
+251 
+ 
+Note: The delivery locations and quantity of battery banks indicated are tentative and may 
+vary depending upon the operational requirements and decision of the User Department. 
+The Contractor shall deliver the complete battery materials, including 12VSMF VRLA 
+cells, inter-cell connectors, terminal hardware, insulating covers and all associated 
+accessories, to the designated BMRCL Central Stores at Baiyappanahalli Depot or any 
+other location as directed by the Engineer-in-Charge, for inventory verification and 
+inspection prior to deployment at site. 
+The inventory verification and inspection shall be carried out jointly by representatives of 
+the BMRCL Stores Department and the concerned User Department/E&M representative. 
+The Contractor shall produce all relevant documents at the time of inspection, including 
+delivery challans, OEM test certificates, packing lists and other documents as required 
+under the Contract. 
+Only after successful completion of inventory verification and inspection at the Central 
+Stores and issuance of clearance by BMRCL, shall the Contractor dispatch the materials 
+to the respective installation locations/stations as specified in the Contractor or as directed 
+by Engineer in charge. The Contractor shall thereafter transport, unload and safely deliver 
+the materials to the designated installation locations. 
+The Contractor shall arrange all loading, unloading, handling equipment, manpower, 
+transportation, transit insurance and safe custody of materials during transportation from 
+the OEM/manufacturer's premises to BMRCL Central Stores and thereafter to the 
+respective installation sites. Any damage, shortage or deterioration noticed during transit, 
+storage or handling shall be made good by the Contractor at no additional cost to BMRCL. 
+The Contractor shall plan the deliveries in consultation with the Stores Department and 
+the Engineer-in-Charge to avoid congestion, improper storage or operational 
+inconvenience at Stores and station locations. No additional payment shall be made 
+towards loading, unloading, transportation, temporary storage, handling, transit insurance 
+or allied activities, and the quoted rates shall be considered to include the same.
+
+===== PAGE 20 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 20 | 44 
+ 
+2. 
+PENALTY  
+If the Battery Bank remains out of service or the defects reported during the DLP/Warranty  
+period is not rectified within the time stipulated under Clause 4 of Section II: GCC, BMRCL 
+shall impose penalty as specified below: 
+ 
+ 
+ 
+ 
+2.1 
+BMRCL has rights to waive off the penalty based on genuine reasons not attributable to 
+Bidder. In such case the Bidder shall write a letter with details reason explaining the inability 
+of Bidder for completion of work within target time. 
+2.2 
+The decision of BMRCL regarding levy of penalty shall be final and binding. However, the 
+maximum amount of penalty leviable shall be 10% of the total contract value. 
+2.3 
+The Employer may deduct Penalty from payments due to the Bidder. Payment of Penalty 
+does not affect the Bidder's liabilities. 
+2.4 
+This penalty shall not relieve the Bidder from his obligation to execute the works or from any 
+other of his obligations and liabilities under the contract. The decision of BMRCL regarding 
+levy of penalty shall be final and binding. 
+ 
+Sl. 
+No.
+Description 
+Penalty 
+I 
+During Installation, Testing & Commissioning 
+ 
+1 
+Delay in restoration/closure of work beyond the approved 
+Permit-to-Work (PTW) period attributable to the Contractor
+Rs. 2,000/- for each 
+occurrence 
+2 
+Interruption/disruption 
+to 
+UPS-supported 
+essential 
+systems, defective workmanship or battery failure within 48 
+hours after commissioning 
+Rs. 5,000/- for each 
+occurrence 
+3 
+Damage caused to existing UPS systems, battery racks, 
+cables, 
+terminals 
+or 
+associated 
+equipment 
+during 
+dismantling, shifting, installation or testing activities 
+attributable to the Contractor 
+Recovery of actual damages 
+in addition to applicable 
+penalty 
+4 
+Failure to shift and hand over dismantled batteries to 
+designated BMRCL Central Stores along with inventory 
+records as per Contract conditions 
+Rs. 2,000/- for each 
+occurrence 
+II 
+During Defect Liability / Warranty Period 
+ 
+5 
+Failure to attend and rectify reported defects/issues within 
+02 days during the Warranty/DLP period 
+Rs. 1,000/- for each 
+occurrence 
+6 
+Failure of supplied battery bank to achieve specified 
+performance/back-up 
+requirements 
+during 
+the 
+Warranty/DLP period attributable to battery defect or poor 
+workmanship 
+Suitable recovery/penalty as 
+determined by BMRCL, 
+including replacement at 
+Contractor’s cost
+
+===== PAGE 21 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 21 | 44 
+ 
+3. 
+TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 
+3.1 
+Specification for 2V, SMF-VRLA Battery 
+Sl. 
+No.
+Parameter 
+General Specification 
+1 Battery Type 
+Valve Regulated Lead Acid (VRLA), Sealed Maintenance Free (SMF) 
+2 Nominal 
+Voltage 
+12 V DC 
+3 Available 
+Capacities 
+26Ah, 42Ah, 120Ah and 150Ah 
+4 Technology 
+VRLA technology suitable for stationary standby application 
+5 Application 
+Suitable for UPS / emergency standby power supply 
+6 Rated Capacity Battery shall deliver the declared rated capacity when tested in accordance with 
+the applicable standard 
+7 Design Life 
+Suitable for long-life stationary standby/float operation; design life shall be 
+declared by the OEM 
+8 Charging 
+Suitable for continuous float charging with the existing UPS/charger 
+9 Standards 
+IS 15549 / IEC 60896-21 & IEC 60896-22, as applicable 
+10 Operating 
+Temperature 
+Suitable for the ambient conditions prevailing at BMRCL elevated stations 
+11 Construction 
+Sealed, maintenance-free construction with suitable pressure-relief/safety valve 
+arrangement 
+12 Terminals 
+Corrosion-resistant terminals suitable for the respective battery capacity 
+13 Dimensions 
+The battery dimensions shall conform to the OEM’s standard specifications and be 
+suitable for installation in the existing battery racks. In case the supplied batteries 
+are not compatible with the existing racks, the Bidder shall supply and install 
+suitable battery racks, including all necessary accessories, at no additional cost to 
+BMRCL. 
+14 Weight 
+As per OEM standard and to be declared in the manufacturer's datasheet 
+15 Identification 
+Each battery shall have clear OEM marking indicating make, model, voltage, 
+capacity, manufacturing date/batch and serial number, as applicable 
+16 Manufacturing 
+Age 
+Battery shall not be more than 03 months old from the date of delivery 
+17 Testing 
+Batteries shall be factory tested and shall comply with the applicable standard 
+and declared performance requirements 
+18 Technical 
+Datasheet 
+OEM technical datasheet shall be submitted for the offered model 
+19 Warranty 
+Minimum 24 months from the date of commissioning and successful acceptance 
+of the respective battery bank 
+20 Accessories 
+All necessary inter-battery/inter-cell connectors, terminal links, insulating 
+shrouds/covers, hardware and other accessories required for complete installation 
+shall be included 
+21 Compatibility 
+Offered batteries shall be compatible with the existing UPS system and battery 
+charging arrangement
+
+===== PAGE 22 (text) =====
+E&M - 12V VRLA UPS Battery                               Section III: Technical Specifications and Scope of Work                        
+P a g e 22 | 44 
+ 
+Sl. 
+No.
+Parameter 
+General Specification 
+22 Make & Model Make and exact model of each offered battery shall be clearly indicated by the 
+Bidder 
+ 
+Note: The Bidder shall duly complete and submit the Technical Specification 
+Compliance Sheet as specified in Additional document 12 of section IV – 
+Additional documents as per specific requirement of buyer. 
+---XXX---
+
+===== PAGE 23 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 23 | 44 
+ 
+SECTION IV: ADDITIONAL DOCUMENTS AS PER SPECIFIC REQUIREMENT OF BUYER 
+Sl. 
+No.
+Document No. 
+Description 
+1 
+Additional 
+Document – 1 
+Format of Declaration towards Litigation / Arbitration / Debarment 
+/ Blacklisting 
+2 
+Additional 
+Document – 2 
+Undertaking 
+3 
+Additional 
+Document – 3 
+Certificate for Compliance of Restrictions in regard to 
+Procurement from Bidders from Countries Sharing Land Borders 
+with India 
+4 
+Additional 
+Document – 4 
+Form of Bid 
+5 
+Additional 
+Document – 5 
+Local Content & Purchase Preference 
+6 
+Additional 
+Document – 6 
+Bid Securing Declaration 
+7 
+Additional 
+Document – 7 
+Details of Bidder Bank Account for Refund of EMD 
+8 
+Additional 
+Document – 8 
+Financial Turnover Certificate 
+9 
+Additional 
+Document – 9 
+Checklist 
+10 
+Additional 
+Document – 10 
+Past Experience of Similar Works 
+11 
+Additional 
+Document – 11 
+Declaration regarding ‘Corrupt’ and ‘Fraudulent’ Practices 
+12 
+Additional 
+Document – 12 
+Compliance to Technical Specifications 
+13 
+Additional 
+Document – 13 
+Declaration/Undertaking regarding Original Equipment 
+Manufacturer (OEM) 
+14 
+Additional 
+Document – 14 
+Proforma for Authorized dealer certificate from OEM
+
+===== PAGE 24 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 24 | 44 
+ 
+Additional Document – 1 
+FORMAT OF DECLARATION TOWARDS LITIGATION / ARBITRATION / DEBARMENT / 
+BLACKLISTING 
+(on the Bidder’s Letter Pad) 
+We, M/s. ................... [Name of the Bidder] ……………, herein after called “the Contractor”, do 
+hereby affirm and declare that we have NOT been involved in any Litigation / Arbitration AND 
+NOT been Black listed /Debarred by any Government / Government undertaking / semi 
+Government / Govt. Controlled Institutions/projects/ Reputed private organizations in India.  
+In case it is found that above statement is not true, any time during effect of this Bid or currency 
+of the Contract entered between the parties based on the above statement, BMRCL reserves its 
+rights to terminate the Contract and forfeit the Bid Security / Performance Security at its discretion.  
+Place: 
+Date: 
+ 
+ 
+ 
+ 
+ 
+ 
+Signature of the Bidder 
+Name: 
+                                Designation: 
+                                               Seal of the Company: 
+                        Phone:
+
+===== PAGE 25 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 25 | 44 
+ 
+Additional Document – 2 
+UNDERTAKING 
+(on the Bidder’s Letter Pad) 
+We, M/s …………… [Name of the Bidder] ……………. herein after called “the Contractor”, do 
+hereby affirm and undertake to abide by all the terms, conditions and specifications given in the 
+Bid document while performing the contractual obligations relating to ……………….(Name of the 
+work) …………….. of BMRCL, Bangalore. We do hereby affirm and undertake to follow all labour 
+laws that are applicable from time to time. 
+We also undertake that the Bid submittals do not contain any deviation or amendment or 
+modification or change of any type whatsoever with Bid conditions and specifications. 
+We, also hereby affirm and declare that we have NOT been under any type of liquidation, court 
+receivership or similar proceedings, not has been bankrupt. 
+In case it is found that above statement is not true, any time during effect of this Bid, BMRCL 
+reserves its rights to reject our Bid. 
+ 
+Place: 
+ 
+Date:  
+ 
+ 
+ 
+                        
+                                                                                  Signature of the Bidder 
+Name: 
+                                Designation: 
+                                               Seal of the Company: 
+                        Phone:
+
+===== PAGE 26 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 26 | 44 
+ 
+Additional Document – 3 
+ 
+CERTIFICATE FOR COMPLIANCE OF RESTRICTIONS IN REGARD TO PROCUREMENT 
+FROM BIDDERS FROM COUNTRIES SHARING LAND BORDERS WITH INDIA 
+ 
+[On the Bidder’s letter Pad] 
+ 
+I/We M/s................... [Name of the Bidder]……………, herein after called “the Contractor”, have 
+read the clause regarding restrictions on procurement from a Bidder of a country which shares a 
+land border with India (Restrictions in regard to procurement from the Bidders from countries 
+sharing land borders with India and in this regard I/We certify that  
+(Please tick either (a) or (b) below as applicable and strike out the option which is not applicable)  
+a. 
+I/We certify that I am not from such a country;  
+(or) 
+b. I/We am from such a country and have been registered with the 
+Competent Authority. I/We hereby certify that I/We fulfil all 
+requirements in this regard and eligible to be considered. Evidence of 
+valid registration by the Competent Authority is attached. 
+ 
+Place:  
+ 
+ 
+ 
+ 
+ 
+ 
+Seal with Signature of the Bidder 
+Date:
+
+===== PAGE 27 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 27 | 44 
+ 
+ 
+Additional Document - 4 
+FORM OF BID 
+(on the Bidder’s Letter Pad) 
+GeM Bid No: …………………………………….. 
+Description of Work: ……………………………. 
+To: 
+The General Manager (E&M / O&M) 
+Bangalore Metro Rail Corporation Ltd (O&M Wing) 
+Baiyappanahalli Depot, Administrative Building, Near NGEF Signal,  
+Old Madras Road, Baiyappanahalli, Bangalore- 560038, Karnataka, India. 
+Dear Sir / Madam,  
+Having examined and understood the Instructions to Bidder, Scope of work, Special Terms and Conditions 
+of Contract, Payment Terms, Additional Documents and any other documents forming part of the Bid 
+document issued under Gem Bid no  ----------------------------- dated--------- including any addendum 
+/amendments, the receipt of which is hereby duly acknowledged, I/We the undersigned, hereby submit the 
+fully completed Bid documents, which includes the following for the said work; 1) Earnest Money Deposit,  
+2) Bid Document and 3) Price Schedule.  
+I/We hereby agree to execute the Contract in conformity with the Specifications & Conditions of Contract 
+enumerated in the Bid Documents, for the sum stated & quoted in the Bid or such other sums as may be 
+ascertained in accordance with the ‘Price Schedule’ which are made part of the Financial Bid.  
+This Bid and your written acceptance of it shall constitute a binding Contract between us. We understand 
+that you are not bound to accept the lowest or any Bid you receive. 
+We undertake that, in competing for (and, if the award is made to us, in executing) the above Contract, we 
+will strictly observe the laws against fraud and corruption in force in India namely “Prevention of Corruption 
+Act 1988”. 
+We hereby confirm that this Bid complies with the Bid validity. 
+We undertake, if our Bid is accepted, to execute the Works in accordance with the program/ Scope of Work.  
+If our Bid is accepted, we will submit the Performance Security for a sum equivalent to Five (05) percent 
+of the Contract Price for the due performance of the Contract, in the format available in 
+http://tenderb.bmrc.co.in 
+We agree to abide by this Bid for the Bid validity period specified in Bid Details and it shall remain binding 
+upon us and may be accepted at any time before the expiration of that period.  
+This Bid, together with your written acceptance thereof and your notification of award, shall constitute a 
+binding Contract between us.  
+We confirm that we comply with the eligibility requirements as per Clause 01 and clause 02 of Instructions 
+to Bidder.  
+Dated this ....... day of ............................ 20 .....  
+Yours faithfully, 
+_________________________________
+
+===== PAGE 28 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 28 | 44 
+ 
+(Signature) (in the capacity of)  
+Duly authorized to sign Bid for and on behalf of  
+“……………………………………………………” 
+ 
+(To be submitted duly printed, signed and stamped by the Bidder on Bidder’s letter pad)
+
+===== PAGE 29 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 29 | 44 
+ 
+Additional Document – 5 
+a) Certification under Preference to “Make in India” 
+In line with Government of India, Public Procurement (Preference to Make in India) Order No. P-
+45021/2/2017-PP (BE-II) dated 04.06.2020 issued by Ministry of Commerce & Industry and subsequent 
+amendment dated 16.09.2020, we hereby certify that M/s. ____________________________ is a Local 
+Supplier meeting the requirement of minimum local content of ______ % (i.e., amount of value addition) as 
+defined in the above Orders, for the item(s) quoted against Bid Enquiry No. ____________________ 
+Details / Break-up of Local Content and Location of Value Addition 
+ 
+Sr. 
+No.
+Description of 
+Item 
+Quant
+ity 
+% of Local Content (to total 
+bid price excluding levies) 
+Details / Full Address of Location(s) 
+where Local Value Addition is Made 
+1
+2
+3
+ 
+We understand that false declarations will be in breach of the Code of Integrity under Rule 175(1)(i)(h) of 
+the General Financial Rules (GFR), for which a bidder or its successors may be debarred up to two years 
+as per Rule 151(iii) of GFR, along with such other actions as permissible under law. 
+We further certify that Transportation, Insurance, Installation, Commissioning, Training, and After-Sales 
+Service Support such as AMC/CMC etc., have not been claimed as Local Value Addition, in compliance 
+with OM No. P-45021/102/2019-BE-II-Part (1) (E-50310) dated 04.03.2021 issued by DPIIT, Ministry of 
+Commerce & Industry. 
+Local Content Definition: 
+Local Content means the amount of value added in India i.e., total value of the item (excluding local 
+taxes) minus the value of imported content in the item (including customs duty), as a proportion of total 
+value of the item, expressed in percentage. 
+b) [Company Name] certifies that it has not been debarred by any procuring 
+entity for violation of any Procurement Preference Order/Policy. 
+ 
+ 
+ 
+ 
+Signature with stamp
+
+===== PAGE 30 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 30 | 44 
+ 
+Additional Document – 6 
+FORM OF BID SECURING DECLARATION 
+(on the Bidder’s Letter Pad in case of Bidder claims MSE exemption) 
+ 
+Bid No.: ________________ 
+Date: ________________ 
+ 
+To:  
+Bangalore Metro Rail Corporation Ltd (O&M Wing) 
+Baiyappanahalli Depot, Administrative Building, 
+Near NGEF Signal, Old Madras Road, Baiyappanahalli, 
+Bangalore- 560038, Karnataka, India. 
+ 
+I/We, the undersigned, declare that: 
+I/We understand that, according to the Bid conditions, Bidders must be submitted with a Bid-Securing 
+Declaration. 
+I/We accept that I/we will automatically be suspended/debarred from participating in the Bidding process 
+in any Bid of BMRCL for the period of two (2) years starting from the day of suspension/ debarment, 
+if I/we am/are in breach of our obligation(s) under the Bid conditions, because I/we: 
+(a) 
+have withdrawn, modified, amended, impaired or derogated our Bid during the period of Bid validity 
+specified in the Form of Bid or any extension thereto provided by us; or 
+(b) 
+do not accept the correction of errors; or 
+(c) 
+having been notified of the acceptance of our Bid by the Employer during the period of Bid validity,  
+(i) fail or refuse to furnish the Performance Security; or  
+(ii) fail or refuse to sign the Contract agreement, if required, 
+ 
+Signed: _________________________________  
+In the capacity of ______________________ 
+Name: ______________________________________________________ 
+ 
+Duly authorized to sign the Bid for and on behalf of: __________________ 
+Dated on ____________ day of __________________, _______ 
+Corporate Seal (where appropriate)
+
+===== PAGE 31 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 31 | 44 
+ 
+Additional Document – 7 
+DETAILS OF BIDDER’s BANK ACCOUNT FOR REFUND OF EMD 
+• 
+Name of the Firm/Bidder: 
+• 
+Contact person: 
+• 
+Mobile No.: 
+• 
+Email ID: 
+• 
+Name of the account to which amount to be remitted: 
+• 
+Complete Address: 
+• 
+Name of the Bank: 
+• 
+Branch: 
+• 
+Address of the Bank Branch: 
+• 
+Account Type: 
+• 
+Account Number: 
+• 
+IFS Code of the Bank Branch: 
+• 
+MICR Code of the Bank Branch: 
+• 
+Whether a cancelled Cheque of the Bidder/Firm is submitted: Yes or No (please tick)  
+ 
+Certified that the information furnished above is correct. 
+ 
+ 
+Seal with Signature of the Bidder
+
+===== PAGE 32 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 32 | 44 
+ 
+ 
+ADDITIONAL DOCUMENT – 8 
+FORM OF CERTIFICATE OF FINANCIAL TURNOVER 
+(on the CA’s Firm Letter Head) 
+Certifying that the following is the Annual Turnover of M/s. [Name of the Company] (PAN 
+No) with registered office at [Company Address].  
+The turnover for the Three (3) years is as follows: 
+ 
+ 
+ 
+ 
+This certificate is issued based on copies of audited financial reports for Profit/Loss 
+Account, Balance Sheet, and income tax return forms. 
+ 
+           Place: 
+           Date:       
+           UDIN:     
+                                                         
+Name of the CA: 
+                                                                         
+Membership No: 
+                                                                                              Seal with Signature: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Requirement
+Financial Year
+Financial turnover for the year
+Financial turnover in 
+the last Three 
+Financial years 
+(in Rs. Lakhs) 
+2022-23 
+ 
+2023-24 
+ 
+2024-25
+
+===== PAGE 33 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 33 | 44 
+ 
+Additional Document – 09 
+CHECK LIST 
+(A) 
+The following check list is intended to help the Bidders in submitting offer which are 
+complete.  An incomplete offer is liable to be rejected. Bidders are advised to go through 
+the Bid documents and the list carefully and take necessary action. 
+(B) 
+Bidders are also required to upload of the checklist, duly marked, along with their offer. 
+ 
+The Bid submittals shall consist of the following: 
+a.
+Earnest Money Deposit.  
+Paid / Not paid 
+b.
+Copy of PAN card. 
+Submitted / Not Submitted 
+c.
+Copy of GST Registration Certificate. 
+Submitted / Not Submitted 
+d.
+Evidence of ‘Tenderer’s Eligibility and Qualification 
+Criteria (Clause 1 & 2 of ITB) 
+Submitted / Not Submitted 
+e.
+Untampered Buyer Specific Bid Document uploaded by 
+BMRCL 
+in 
+GEM-portal 
+(along 
+with 
+Employer’s 
+clarification and addenda, Corrigenda if any, duly signed 
+and stamped on each page) 
+Submitted / Not Submitted 
+f.
+Bangalore office/Service Centre document proof 
+Submitted / Not Submitted 
+g.
+Additional Documents as provided in the Section IV – 
+Additional Documents as per Specific Requirement of 
+Buyer (Total 14) 
+Submitted / Not Submitted 
+Note: - The above list is not exhaustive, any other document/s which are required as per the Bid 
+document shall be submitted. 
+ 
+ 
+ 
+ 
+ 
+ 
+Signature of the Bidder
+
+===== PAGE 34 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 34 | 44 
+ 
+Additional Document – 10 
+Past Experience of Similar Works 
+(Please see Clause No. 2.2 of Section I - ITB)  
+(To be filled by bidder on its letterhead) 
+Details of Similar Work Experience 
+(Shall be submitted separately for each Work Order/Contract claimed for work experience) 
+S. No.
+Details 
+Particulars 
+1 
+Name of Work 
+ 
+2
+Bid / Contract No. 
+ 
+3
+Award Date 
+ 
+4
+Completion Date 
+ 
+5 
+Battery Specification and Quantity 
+successfully supplied under the Contract 
+12V, 26Ah: ______ Nos. 
+12V, 42Ah: ______ Nos. 
+12V, 120Ah: ______ Nos. 
+12V, 150Ah: ______ Nos. 
+Note: 
+Experience 
+for 
+different 
+battery 
+specifications may be claimed under different 
+Work Orders/Contracts. It is not mandatory 
+for all the specified battery capacities to have 
+been 
+executed 
+under 
+a 
+single 
+Work 
+Order/Contract. The quantities shall be 
+considered capacity-wise for assessing the 
+respective qualifying requirement. 
+6 
+Buyer’s / Employer’s Name 
+ 
+7 
+Completed Work Value (excluding GST and 
+other taxes) 
+ 
+8
+Buyer’s / Employer’s Address 
+ 
+9
+Buyer’s / Employer’s Contact / Mobile No. 
+ 
+10
+Buyer’s / Employer’s E-mail 
+ 
+ 
+NOTE:  
+The Bidder shall submit documentary evidence in the form of Work Completion 
+Certificates/Work Experience Certificates and corresponding Purchase Orders 
+(POs)/Work Orders issued by the Employer/Buyer in support of the requisite quantities 
+successfully supplied under the claimed experience. 
+Bidder’s Signature and Date: 
+Name of Authorized Signatory: 
+Bidder’s Seal:
+
+===== PAGE 35 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 35 | 44 
+ 
+Additional Document – 11 
+DECLARATION REGARDING ‘CORRUPT’ AND ‘FRAUDALENT’ PRACTICES 
+(on the Bidders Letter Head) 
+We, [Company Name], located at [Company Address], hereby declare and affirm that we 
+have not been subject to any declaration of ineligibility for corrupt and fraudulent practices 
+issued by the Govt. of Karnataka or Govt. of India or BMRCL. 
+ 
+            Place: 
+Signature of the Bidder 
+            Date: 
+ 
+ 
+                                                                      
+   Name: 
+                                                                      
+   Designation: 
+                                                                            Seal of the Company: 
+                                                      Phone:
+
+===== PAGE 36 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 36 | 44 
+ 
+Additional Document – 12 
+COMPLIANCE TO TECHNICAL SPECIFICATIONS OF BATTERY BANK CELLS 
+The Bidder shall necessarily fill in the entire Bidder’s data as detailed below. No rows / columns 
+shall be left blank. Scanned copy shall be uploaded in Technical Bid of the GeM portal.  
+In addition, Catalogue of the offered item detailing the specifications shall also be uploaded. Non 
+submission will lead to rejection of bid. 
+(Technical Specifications – 12V VRLA - SMF Battery) 
+ 
+ 
+Make & Model No: 
+ 
+Sl. 
+No.
+Parameter 
+BMRCL Specification 
+Vendor’s 
+Offered 
+Specification
+Compliance 
+(Yes/No) 
+1 Make & OEM To be indicated 
+ 
+ 
+2 Model / Part 
+No. 
+To be indicated 
+ 
+ 
+3 Battery Type 
+VRLA, Sealed Maintenance Free (SMF) 
+ 
+ 
+4 Nominal 
+Voltage 
+12 V DC 
+ 
+ 
+5 Rated Capacity 26Ah / 42Ah / 120Ah / 150Ah, as 
+applicable 
+ 
+ 
+6 Technology 
+VRLA technology suitable for stationary 
+standby application 
+ 
+ 
+7 Application 
+Suitable for UPS / emergency standby 
+power supply 
+ 
+ 
+8 Rated Capacity 
+Test 
+Shall meet the declared rated capacity as 
+per applicable standard 
+ 
+ 
+9 Design Life 
+Suitable for long-life stationary 
+standby/float operation; design life to be 
+declared by OEM 
+ 
+ 
+10 Standards 
+IS 15549 / IEC 60896-21 & IEC 60896-22, 
+as applicable 
+ 
+ 
+11 Charging 
+Suitable for continuous float charging with 
+existing UPS/charger 
+ 
+ 
+12 Operating 
+Temperature 
+Suitable for ambient conditions prevailing 
+at BMRCL elevated stations 
+ 
+ 
+13 Construction 
+Sealed, maintenance-free construction with 
+suitable safety/pressure-relief arrangement  
+ 
+14 Terminals 
+Corrosion-resistant terminals suitable for 
+respective battery capacity
+
+===== PAGE 37 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 37 | 44 
+ 
+Sl. 
+No.
+Parameter 
+BMRCL Specification 
+Vendor’s 
+Offered 
+Specification
+Compliance 
+(Yes/No) 
+15 Dimensions 
+The battery dimensions shall conform to 
+the OEM’s standard specifications and be 
+suitable for installation in the existing 
+battery racks. In case the supplied batteries 
+are not compatible with the existing racks, 
+the Bidder shall supply and install suitable 
+battery racks, including all necessary 
+accessories, at no additional cost to 
+BMRCL. 
+ 
+ 
+16 Weight 
+As per OEM standard; to be declared 
+ 
+ 
+17 Identification 
+OEM, model, voltage, capacity, 
+manufacturing date/batch and serial 
+number, as applicable 
+ 
+ 
+18 Manufacturing 
+Age 
+Not more than 03 months from date of 
+delivery 
+ 
+ 
+19 Testing 
+Factory tested and compliant with 
+applicable standards and declared 
+performance 
+ 
+ 
+20 Technical 
+Datasheet 
+OEM technical datasheet shall be 
+submitted 
+ 
+ 
+21 Warranty 
+Minimum 24 months from date of 
+commissioning and successful acceptance 
+ 
+ 
+22 Accessories 
+Inter-battery/inter-cell connectors, terminal 
+links, insulating shrouds/covers, hardware 
+and other accessories required for complete 
+installation 
+ 
+ 
+23 Compatibility Suitable for existing UPS system and 
+battery charging arrangement 
+ 
+ 
+ 
+Note: The offered batteries shall be fully compatible with the existing M/s. Numeric, M/s. Fuji 
+make UPS systems, or any other existing UPS system and the associated DC bus voltage, without 
+requiring any modification to the existing system. 
+. 
+ 
+---XXX--
+
+===== PAGE 38 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 38 | 44 
+ 
+ 
+Additional Document – 13 
+Declaration/Undertaking regarding Original Equipment Manufacturer (OEM) 
+(Applicable only when the OEM participates directly in the Bid and to be submitted in OEM’s 
+Letter Head) 
+ 
+To, 
+The General Manager (E&M/O&M), 
+Bangalore Metro Rail Corporation Limited (BMRCL) 
+Bengaluru. 
+Subject: Declaration/Undertaking regarding Original Equipment Manufacturer (OEM) 
+Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 
+120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of 
+BMRCL. 
+GeM Bid No.: ____________ 
+Sir/Madam, 
+I/We, ______________________________ (Name of Manufacturer with address), having our 
+registered office at __________________________________________ and manufacturing 
+facility located at __________________________________________, are an established and 
+reputed manufacturer of 12V SMF VRLA Batteries under the brand name _____________ 
+I/We are participating in the above Bid as the Original Equipment Manufacturer (OEM). 
+I/We hereby undertake that the 12V (26Ah, 42Ah, 120Ah and 150Ah) VRLA SMF batteries 
+proposed to be supplied under this Bid shall be brand new, unused, genuine OEM products and 
+shall fully comply with the technical specifications and requirements stipulated in the Tender 
+Document. 
+Further, I/We undertake that: 
+1. The offered batteries shall conform to the specified technical standards and shall be 
+supplied along with all applicable OEM routine/factory test certificates and other 
+documents as required under the Tender. 
+2. The batteries supplied shall not be refurbished, reconditioned, repaired, remanufactured 
+or previously used in any manner. 
+3. I/We shall provide all necessary OEM technical support during installation, testing, 
+commissioning and throughout the warranty period for successful execution of the 
+Contract. 
+4. I/We shall ensure availability of original spares/accessories, if required, during the 
+warranty period. 
+5. I/We shall honour all warranty obligations as specified in the Bid Document. 
+I/We further certify that the information furnished above is true and correct. In case any 
+information is found to be false or incorrect, BMRCL shall have the right to reject our Bid and take 
+appropriate action as considered fit.
+
+===== PAGE 39 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 39 | 44 
+ 
+Signature & Seal of Authorized Signatory 
+Name: ___________________ 
+Designation: ______________ 
+For and on behalf of: ___________________ 
+(Manufacturer/OEM) 
+Date: ____________ 
+Place: ____________
+
+===== PAGE 40 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 40 | 44 
+ 
+Additional Document – 14 
+AUTHORISED DEALER CERTIFICATE 
+(To be issued by the Original Equipment Manufacturer (OEM) on OEM Letterhead) 
+To, 
+The General Manager (E&M/O&M), 
+Bangalore Metro Rail Corporation Limited (BMRCL), 
+Bengaluru. 
+Subject: Authorised Dealer Certificate 
+Name of Work: Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 
+120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro Stations of 
+BMRCL. 
+This is to certify that M/s. ________________________________________________, having its 
+office 
+at 
+________________________________________________________, 
+is 
+our 
+Authorised Dealer / Channel Partner / Authorised Representative for the supply of our VRLA SMF 
+Batteries. 
+The above firm is authorised by us to participate in tenders and undertake supply of our VRLA 
+SMF Batteries. 
+This certificate is issued at the request of the Authorized Dealer for submission to BMRCL. 
+For and on behalf of the OEM 
+Seal & Signature of Authorised Signatory 
+Name: ______________________________________ 
+Designation: _________________________________ 
+Name of OEM: ________________________________ 
+Address: ____________________________________ 
+Contact No.: _________________________________ 
+E-mail: ______________________________________ 
+Certificate / Authorization No.: ________________ 
+Date of Issue: ________________________________ 
+Validity: _____________________________________ 
+Place: _______________________________________
+
+===== PAGE 41 (text) =====
+E&M - 12V VRLA UPS Battery                                                               Section IV: Additional Documents 
+ 
+P a g e 41 | 44 
+ 
+ 
+Note: The Authorized Dealer Certificate may be submitted in the format prescribed by the 
+respective OEM, if any, instead of the proforma prescribed by BMRCL, provided that it clearly 
+indicates the name of the OEM, name of the Authorized Dealer/Channel Partner/Authorized 
+Representative.
+
+===== PAGE 42 (text) =====
+E&M - 12V VRLA UPS Battery                                                                Section V: Price Bid Format 
+ 
+P a g e 42 | 44 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PAGE INTENTIONALLY LEFT BLANK
+
+===== PAGE 43 (text) =====
+E&M - 12V VRLA UPS Battery                                                                Section V: Price Bid Format 
+ 
+P a g e 43 | 44 
+ 
+Supply, Installation, Testing and Commissioning (SITC) of 12V, 26Ah, 42Ah, 
+120Ah and 150Ah VRLA SMF Batteries with Buyback at Phase-1 Elevated Metro 
+Stations of BMRCL. 
+Sl. 
+No 
+Item name 
+UNIT 
+QTY 
+UNIT RATE
+(INR)  
+AMOUNT 
+(INR) 
+1 
+SITC of 12V, 26Ah VRLA SMF 
+Batteries, complete with battery trays, 
+inter-cell connectors/links, terminals, 
+necessary hardware and accessories, 
+including 
+cable 
+routing, 
+testing, 
+commissioning and final handover, as 
+per OEM recommendations, including 
+dismantling, removal, transportation 
+and buyback of existing batteries, 
+complete in all respects. 
+Nos 
+378 
+ 
+ 
+2 
+SITC of 12V, 42Ah VRLA SMF 
+Batteries, complete with battery trays, 
+inter-cell connectors/links, terminals, 
+necessary hardware and accessories, 
+including 
+cable 
+routing, 
+testing, 
+commissioning and final handover, as 
+per OEM recommendations, including 
+dismantling, removal, transportation 
+and buyback of existing batteries, 
+complete in all respects. 
+Nos 
+300 
+ 
+ 
+3 
+SITC of 12V, 120Ah VRLA SMF 
+Batteries, complete with battery trays, 
+inter-cell connectors/links, terminals, 
+necessary hardware and accessories, 
+including 
+cable 
+routing, 
+testing, 
+commissioning and final handover, as 
+per OEM recommendations, including 
+dismantling, removal, transportation 
+and buyback of existing batteries, 
+complete in all respects. 
+Nos 
+40 
+ 
+ 
+SECTION V: PRICE BID FORMAT
+
+===== PAGE 44 (text) =====
+E&M - 12V VRLA UPS Battery                                                                Section V: Price Bid Format 
+ 
+P a g e 44 | 44 
+ 
+ 
+Amount in Rs. (In Words): ________________________________________________ 
+ 
+Note: 
+1. The Contractor shall first deliver the new battery materials to the designated BMRCL 
+Central Stores for inventory verification and inspection by the Stores Department and the 
+concerned User Department representatives. Only after clearance from BMRCL shall the 
+materials be transported to the respective station/consignee locations for installation. 
+2. The scope shall include dismantling of the existing battery banks, safe handling, loading, 
+transportation and shifting of the dismantled batteries to the designated BMRCL Central 
+Stores for inventory verification. After completion of inventory verification and 
+documentation, the Contractor shall take over the old batteries under the buyback 
+arrangement and transport them to the Contractor's/OEM's authorized facility. 
+3. The Contractor shall quote rates inclusive of loading, unloading, transportation, transit 
+insurance, handling, temporary storage, inventory verification support, dismantling, 
+buyback, testing, commissioning and all incidental works necessary for successful 
+completion of the Contract. 
+4. No separate payment shall be made towards dismantling, inventory verification, shifting 
+of old batteries, transportation, transit insurance, handling, temporary storage, delivery to 
+BMRCL Central Stores, delivery to station locations, or submission of inventory records. 
+The quoted rates under the respective schedules shall be considered to include all such 
+costs. 
+5. The new batteries supplied under the Contract shall be compatible with and suitable for 
+installation in the existing battery racks available at the respective locations. In case the 
+offered batteries are not suitable for installation in the existing racks due to differences in 
+dimensions, configuration or any other technical reason, the Successful Bidder shall 
+supply and install suitable new battery racks at no additional cost to BMRCL. The new 
+racks shall be of suitable design according to capacity and shall be complete with all 
+necessary accessories and hardware for proper installation of the battery banks. 
+4 
+SITC of 12V, 150Ah VRLA SMF 
+Batteries, complete with battery trays, 
+inter-cell connectors/links, terminals, 
+necessary hardware and accessories, 
+including 
+cable 
+routing, 
+testing, 
+commissioning and final handover, as 
+per OEM recommendations, including 
+dismantling, removal, transportation 
+and buyback of existing batteries, 
+complete in all respects. 
+Nos 
+240 
+ 
+ 
+                                                     Total in INR: 
+Financial Bid must be 
+submitted through GEM 
+Portal

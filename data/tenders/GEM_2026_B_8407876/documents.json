@@ -1,0 +1,67 @@
+{
+  "folder": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876",
+  "processed": "2026-12-24 00:20:35",
+  "documents": [
+    {
+      "file": "GEM_2026_B_8407876_TenderDoc.pdf",
+      "role": "tender",
+      "status": "READ",
+      "pages": 11,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    },
+    {
+      "file": "ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf",
+      "role": "ATC",
+      "status": "READ",
+      "pages": 1,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "notes": []
+    }
+  ],
+  "links": [
+    {
+      "page": 4,
+      "text": "* जेम केटेगर� �विश�� के अनुसार / As per GeM Category Specification",
+      "href": "https://bidplus.gem.gov.in/bidding/bid/showCatalogue/HVMt9WKaJo8WuMWzMrD6w1lptrXHN2AWD5rMduV3zDE",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM category specification"
+    },
+    {
+      "page": 5,
+      "text": "View Uploaded Image",
+      "href": "https://bidplus.gem.gov.in/bidding/downloadBuybackDoc/10320510/1797504338.jpg",
+      "action": "FAILED",
+      "reason": "returned a web page, not a document (login required or link expired?)"
+    },
+    {
+      "page": 6,
+      "text": "Click here to view the file",
+      "href": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH/2026/Dec/GEM_2026_B_8407876/CLM0010/Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase@nitk.pdf",
+      "action": "DOWNLOADED",
+      "saved_path": "C:\\Users\\biswa\\Downloads\\GeM Portal Scraper-20260920T074128Z-1-001\\GeM Portal Scraper\\data\\tenders\\GEM_2026_B_8407876\\ATC_1_Corri_e43a54db-9038-42ad-ba1b1797506409751_spurchase_nitk.pdf",
+      "bytes": 253844
+    },
+    {
+      "page": 10,
+      "text": "यह �बड सामा�य शत� के अंतग�त भी शािसत है /This Bid is also governed by the General Terms and Conditions",
+      "href": "https://admin.gem.gov.in/apis/v1/gtc/pdfByDate/?date=20261217",
+      "action": "SKIPPED_RULE",
+      "reason": "skipped by rule: GeM General Terms and Conditions"
+    }
+  ],
+  "flags": [
+    "linked document not downloaded: 'View Uploaded Image' (p.5) - returned a web page, not a document (login required or link expired?)"
+  ],
+  "summary": {
+    "pages": 12,
+    "ocr_pages": 0,
+    "links_found": 4,
+    "links_downloaded": 1,
+    "links_skipped_by_rule": 2,
+    "links_failed": 1,
+    "flags": 1
+  }
+}
