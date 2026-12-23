@@ -31,7 +31,7 @@ with open(app_debug_path, "w") as f:
     f.write(f"Working directory: {os.getcwd()}\n")
 
 from backend_pipeline import (
-    run_raw_extraction,
+    start_scraper_session,
     prepare_analysis_excel,
     cancel_extraction,
     load_checked_bids,
@@ -350,15 +350,6 @@ if extraction_status in ["RUNNING", "MERGING", "COMPLETED"] or has_active_sessio
     elif extraction_status in ["RUNNING", "MERGING"] or has_active_sessions:
         st.info(f"🔄 **Extraction Status: {extraction_status if extraction_status != 'UNKNOWN' else 'RUNNING'}**")
     
-    # Show progress for each session (only while running)
-    sessions_running = status.get("sessions_running", 0)
-    sessions_completed = status.get("sessions_completed", 0)
-    
-    if sessions_running > 0 and has_active_sessions:
-        progress = sessions_completed / sessions_running
-        st.progress(progress)
-        st.write(f"**Sessions Progress:** {sessions_completed}/{sessions_running} completed")
-    
     # Individual session details - SHOW IF ANY SESSION DATA EXISTS (running or completed)
     st.markdown("### 📋 Session Details")
     cols = st.columns(SESSION_COUNT)
@@ -395,6 +386,10 @@ if extraction_status in ["RUNNING", "MERGING", "COMPLETED"] or has_active_sessio
                 st.metric("Pages", pages)
                 st.metric("New Bids", new_bids)
                 st.metric("Total Seen", total_bids)
+                if session_status == "COMPLETED":
+                    st.progress(1.0, text="Session complete")
+                elif session_status == "RUNNING":
+                    st.progress(0, text=f"Scraping page {pages + 1}")
                 
                 # Show last update time if available
                 if "started" in session_data:
@@ -429,22 +424,29 @@ st.divider()
 dd_run_info = get_deep_dive_run()
 dd_running = dd_run_info.get("status") == "RUNNING"
 
-# Control buttons
-col_btn1, col_btn2, col_btn3, col_btn4 = st.columns(4)
+# Each button starts only its numbered scraper session. Launches are independent
+# and can be staggered manually by clicking them at the desired times.
+session_cols = st.columns(SESSION_COUNT)
+for session_id, session_col in enumerate(session_cols, 1):
+    session_info = status.get(f"session{session_id}_status", {})
+    session_running = session_info.get("status") == "RUNNING" and is_running
+    with session_col:
+        if st.button(
+            f"🚀 Start Session {session_id}",
+            disabled=session_running,
+            type="primary" if session_running else "secondary",
+            key=f"start_scraper_session_{session_id}",
+            help=f"Launch scraper session {session_id} only.",
+        ):
+            try:
+                started, message = start_scraper_session(session_id)
+                (st.success if started else st.info)(message)
+                time.sleep(0.5)
+                st.rerun()
+            except Exception as exc:
+                st.error(f"Could not start Session {session_id}: {exc}")
 
-with col_btn1:
-    if st.button(
-        "🚀 Run 4 Staggered Scraping Sessions",
-        disabled=is_running,
-        type="primary"
-    ):
-        with st.spinner("Starting 4 browser sessions, 20 seconds apart..."):
-            run_raw_extraction()
-            st.success("✅ 4 staggered scraping sessions launched successfully!")
-            time.sleep(1)
-            st.rerun()
-
-with col_btn2:
+with st.container():
     if st.button(
         "🛑 Cancel Extraction",
         disabled=not is_running,
@@ -457,7 +459,7 @@ with col_btn2:
         else:
             st.error("No running sessions to cancel")
 
-with col_btn3:
+with st.container():
     if st.button(
         "📊 Run Analysis",
         disabled=is_running or not CSV_FILE.exists(),
@@ -470,7 +472,7 @@ with col_btn3:
             time.sleep(1)
             st.rerun()
 
-with col_btn4:
+with st.container():
     # Always enabled — lets user escape from any stuck/stale state after a crash
     if st.button(
         "🔄 Reset Status",

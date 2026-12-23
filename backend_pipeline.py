@@ -597,6 +597,215 @@ def merge_and_deduplicate_sessions(progress_cb=None):
 # -------------------------------------------------
 # RAW EXTRACTION (4 STAGGERED SESSIONS)
 # -------------------------------------------------
+def _process_is_running(pid):
+    """Return whether a known scraper PID is still alive."""
+    if not pid:
+        return False
+    try:
+        if sys.platform == "win32":
+            result = subprocess.run(
+                ["tasklist", "/FI", f"PID eq {pid}", "/NH"],
+                capture_output=True, text=True
+            )
+            return str(pid) in result.stdout
+        os.kill(pid, 0)
+        return True
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def _fresh_extraction_status():
+    """Create the status document for a new set of individually launched sessions."""
+    status = {
+        "extraction_started": str(datetime.now()),
+        "extraction_status": "RUNNING",
+        "sessions_running": SESSION_COUNT,
+        "sessions_started": 0,
+        "sessions_completed": 0,
+        # Fixed slots preserve the relationship between a PID and its Session button.
+        "session_pids": [None] * SESSION_COUNT,
+        "monitor_started": False,
+    }
+    status.update({f"session{i}_status": {} for i in range(1, SESSION_COUNT + 1)})
+    return status
+
+
+def _write_fresh_extraction_status():
+    status = _fresh_extraction_status()
+    tmp_path = str(STATUS_FILE) + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump(status, f, indent=2)
+    os.replace(tmp_path, STATUS_FILE)
+    try:
+        Path(str(STATUS_FILE) + ".lock").unlink(missing_ok=True)
+    except Exception:
+        pass
+    return status
+
+
+def _read_extraction_status():
+    try:
+        with open(STATUS_FILE, "rb") as f:
+            return json.loads(f.read().decode("utf-8").strip() or "{}")
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def _start_new_session_batch_if_needed(status):
+    """Prepare a fresh batch while retaining the last visible session summary."""
+    active = any(_process_is_running(pid) for pid in status.get("session_pids", []))
+    if status.get("extraction_status") in {"RUNNING", "MERGING"} and active:
+        return status
+
+    # Keep prior session result dictionaries and counters on screen. New launches
+    # replace only their own slot; the underlying CSV histories remain untouched.
+    prior = status
+    fresh = _fresh_extraction_status()
+    fresh["extraction_started"] = str(datetime.now())
+    fresh["extraction_status"] = "RUNNING"
+    fresh["session_pids"] = [None] * SESSION_COUNT
+    fresh["sessions_started"] = 0
+    fresh["sessions_completed"] = 0
+    for i in range(1, SESSION_COUNT + 1):
+        old = prior.get(f"session{i}_status", {})
+        if old:
+            fresh[f"session{i}_status"] = old
+    return fresh
+
+
+def _monitor_individually_started_sessions():
+    """Merge only after all four user-launched sessions have finished."""
+    completed_sessions = set()
+    while len(completed_sessions) < SESSION_COUNT:
+        time.sleep(3)
+        try:
+            with open(STATUS_FILE, "rb") as f:
+                raw = f.read().decode("utf-8").strip()
+            status = json.loads(raw) if raw else {}
+            if status.get("extraction_status") == "CANCELLED":
+                return
+            pids = status.get("session_pids", [])
+            if len(pids) != SESSION_COUNT or not all(pids):
+                continue
+            for session_id, pid in enumerate(pids, 1):
+                if session_id not in completed_sessions and not _process_is_running(pid):
+                    completed_sessions.add(session_id)
+                    write_status(sessions_completed=len(completed_sessions))
+                    log_backend(f"Session {session_id} completed ({len(completed_sessions)}/{SESSION_COUNT})")
+        except (OSError, json.JSONDecodeError) as exc:
+            log_backend(f"Session monitor error: {type(exc).__name__}")
+
+    write_status(extraction_status="MERGING", extraction_completed=str(datetime.now()))
+    try:
+        merge_and_deduplicate_sessions(progress_cb=None)
+        write_status(
+            extraction_status="COMPLETED",
+            final_status="All individually launched scraping sessions completed and merged successfully"
+        )
+        log_backend("EXTRACTION COMPLETE - all individually launched sessions merged")
+    except Exception as exc:
+        error_msg = f"Merge failed: {str(exc)}"
+        log_backend(error_msg)
+        write_status(extraction_status="MERGE_FAILED", error=error_msg)
+
+
+def start_scraper_session(session_id):
+    """Launch exactly one scraper session from its corresponding UI button.
+
+    Session slots can be launched in any order.  A new click after a completed,
+    cancelled, or failed extraction begins a clean four-slot run; an already
+    running Session button is rejected without disturbing the other sessions.
+    """
+    if session_id not in range(1, SESSION_COUNT + 1):
+        raise ValueError(f"Session must be between 1 and {SESSION_COUNT}")
+
+    status = _read_extraction_status()
+    if status.get("extraction_status") not in {"RUNNING", "MERGING"} or not any(
+        _process_is_running(pid) for pid in status.get("session_pids", [])
+    ):
+        status = _start_new_session_batch_if_needed(status)
+        tmp_path = str(STATUS_FILE) + ".tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(status, f, indent=2)
+        os.replace(tmp_path, STATUS_FILE)
+
+    pids = list(status.get("session_pids", []))
+    if len(pids) != SESSION_COUNT:
+        status = _write_fresh_extraction_status()
+        pids = list(status["session_pids"])
+
+    existing_pid = pids[session_id - 1]
+    if _process_is_running(existing_pid):
+        return False, f"Session {session_id} is already running."
+
+    keyword = SEARCH_KEYWORDS[session_id - 1]
+    csv_file = SESSION_CSV_FILES[session_id - 1]
+    script_path = BASE_DIR / "gem_all_bids_playwright_csv.py"
+    if not script_path.exists():
+        raise RuntimeError(f"Script not found: {script_path}")
+    python_exe = BASE_DIR / ".venv" / "Scripts" / "python.exe"
+    if not python_exe.exists():
+        python_exe = Path(sys.executable)
+
+    clean_env = {
+        "PATH": os.environ.get("PATH", ""),
+        "SYSTEMROOT": os.environ.get("SYSTEMROOT", "C:\\Windows"),
+        "TEMP": os.environ.get("TEMP", ""),
+        "TMP": os.environ.get("TMP", ""),
+        "USERPROFILE": os.environ.get("USERPROFILE", ""),
+        "APPDATA": os.environ.get("APPDATA", ""),
+        "LOCALAPPDATA": os.environ.get("LOCALAPPDATA", ""),
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1",
+    }
+    debug_log = DATA_DIR / f"scraper_session{session_id}_debug.log"
+    output_log = DATA_DIR / f"scraper_session{session_id}_output.log"
+    with open(debug_log, "a", encoding="utf-8") as log:
+        log.write(f"\n[START SESSION {session_id}] {datetime.now()}\nKeyword: {keyword}\nOutput CSV: {csv_file}\n")
+    with open(output_log, "a", encoding="utf-8") as out_f:
+        process = subprocess.Popen(
+            [str(python_exe), str(script_path), "--session-id", str(session_id),
+             "--keyword", keyword, "--output-csv", str(csv_file)],
+            cwd=str(BASE_DIR), stdout=out_f, stderr=subprocess.STDOUT, text=True, env=clean_env
+        )
+    pids[session_id - 1] = process.pid
+    status[f"session{session_id}_status"] = {
+        "keyword": keyword,
+        "output_csv": str(csv_file),
+        "started": str(datetime.now()),
+        "status": "RUNNING",
+        "pages_processed": 0,
+        "new_bids_found": 0,
+        "total_bids_seen": 0,
+        "failed_pages": [],
+    }
+    write_status(
+        session_pids=pids,
+        sessions_started=sum(bool(pid) for pid in pids),
+        **{f"session{session_id}_status": status[f"session{session_id}_status"]},
+        extraction_status="RUNNING",
+    )
+    with open(debug_log, "a", encoding="utf-8") as log:
+        log.write(f"[OK] Subprocess PID: {process.pid}\n")
+    log_backend(f"Launching Session {session_id} - Keyword: '{keyword}'")
+
+    # Start exactly one monitor when every slot has been launched.
+    if all(pids):
+        latest = read_status_file_safe()
+        if not latest.get("monitor_started"):
+            write_status(monitor_started=True)
+            threading.Thread(target=_monitor_individually_started_sessions, daemon=True).start()
+    return True, f"Session {session_id} started."
+
+
+def read_status_file_safe():
+    try:
+        with open(STATUS_FILE, "rb") as f:
+            return json.loads(f.read().decode("utf-8").strip() or "{}")
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
 def run_raw_extraction(progress_cb=None):
     """
     Launch four browser sessions, staggering each launch by 20 seconds to avoid

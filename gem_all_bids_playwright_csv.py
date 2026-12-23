@@ -93,7 +93,7 @@ RUN_DATE = datetime.now().strftime("%Y-%m-%d")
 
 # A modest pause between pagination requests. It can be overridden for a manual
 # diagnostic run only.
-PAGE_DELAY_SEC = float(os.environ.get("GEM_PAGE_DELAY_SEC", "8"))
+PAGE_DELAY_SEC = float(os.environ.get("GEM_PAGE_DELAY_SEC", "2"))
 
 # --- Slow-page tolerance (GeM sometimes takes a long time to load a page) ---
 READY_TIMEOUT_MS = int(os.environ.get("GEM_READY_TIMEOUT_MS", 90_000))  # wait for a page's data to finish loading
